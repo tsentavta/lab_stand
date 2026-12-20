@@ -1,0 +1,3290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\PCB2\PCB2.kicad_sch</source>
+    <date>2026-12-19T23:04:42</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Измерители STM32</title>
+        <company>Электроника    /    Лабораторный стенд</company>
+        <rev>12</rev>
+        <date/>
+        <source>PCB2.kicad_sch</source>
+        <comment number="1" value="Схема электрическая принципиальная"/>
+        <comment number="2" value="Лабораторные работы 1, 2 и 5"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>47u</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C1</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a96930a7-91bc-5ead-b6c4-69143458ccd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C2</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C2"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d14404ec-9429-563b-ba4d-63bf4014b307</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C7</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C7"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4cdac25a-15ba-54c7-ae1c-d0783dee32ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Дифференциальный фильтр.</field>
+        <field name="В исходной схеме">C8</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Дифференциальный фильтр."/>
+      <property name="В исходной схеме" value="C8"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb38ebfa-1bd2-5007-a414-ade5e030bfd9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C9</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C9"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ffcfc3d-b40a-58cf-9371-fd3cbcdbdd05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C10</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C10"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d434ad27-affb-5615-a6ee-33d22b937f4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Дифференциальный фильтр.</field>
+        <field name="В исходной схеме">C11</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Дифференциальный фильтр."/>
+      <property name="В исходной схеме" value="C11"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9105b090-43f7-589d-8fe9-0fe3755c7529</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C12</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C12"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9dc287ea-2e01-563c-9634-8a00ea4430e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Дифференциальный фильтр.</field>
+        <field name="В исходной схеме">C13</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Дифференциальный фильтр."/>
+      <property name="В исходной схеме" value="C13"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b5b2568-782e-551a-b73e-51868eb59992</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C14</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C14"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd1ff436-a163-57f8-87d3-713cc09bf6ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Дифференциальный фильтр.</field>
+        <field name="В исходной схеме">C15</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Дифференциальный фильтр."/>
+      <property name="В исходной схеме" value="C15"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da9f2f4e-8d67-5ac9-8415-5d21cd3815ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C16</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C16"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe4d96cc-d609-5969-a50a-881dda376d6a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C17</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C17"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0534d27d-f795-52f3-82ec-9b3c92f610bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C18</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C18"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d2b3f6e-afd0-5382-82eb-e63841a9ddea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C19</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C19"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e670f6ae-2cc2-51bd-8555-f16a914237ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C20</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C20"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>897ba066-502d-54cc-b189-a029320dcfee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C21</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C21"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c4fe9892-88ea-5e13-849a-eb0673fae8bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C22</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C22"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>129aa530-0fd2-5e45-b3ef-658ceb85f937</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C23</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C23"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>43d005c2-faea-5cdb-ac78-23548bfcb51f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C24</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C24"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42449fac-b7e6-5bd2-8f56-7840e36bbab4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C25</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C25"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67b98279-48e0-51c2-8511-6c6834cddc6a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C26</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C26"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efc292bb-675b-57fc-b0e1-8c569062db0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C27</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C27"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14e8a877-106b-5ed8-834b-fea095a6e732</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C28</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C28"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55cb912d-0ac2-5d8a-9a05-1dc8f7797730</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания.</field>
+        <field name="В исходной схеме">C29</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания."/>
+      <property name="В исходной схеме" value="C29"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>337632ba-e170-57df-8196-bf0b0be37719</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F301">
+      <value>T500m</value>
+      <footprint>Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open</footprint>
+      <fields>
+        <field name="Описание">Плавкая вставка с задержкой, 500 мА.</field>
+        <field name="В исходной схеме">F1</field>
+        <field name="Footprint">Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="F" description=""/>
+      <property name="Описание" value="Плавкая вставка с задержкой, 500 мА."/>
+      <property name="В исходной схеме" value="F1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4698921a-7aec-562d-94bd-bd8388473657</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F302">
+      <value>T500m</value>
+      <footprint>Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open</footprint>
+      <fields>
+        <field name="Описание">Плавкая вставка с задержкой, 500 мА.</field>
+        <field name="В исходной схеме">F2</field>
+        <field name="Footprint">Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="F" description=""/>
+      <property name="Описание" value="Плавкая вставка с задержкой, 500 мА."/>
+      <property name="В исходной схеме" value="F2"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e643abaa-a56b-5b1a-ad07-b4ac115e52f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F303">
+      <value>T500m</value>
+      <footprint>Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open</footprint>
+      <fields>
+        <field name="Описание">Плавкая вставка с задержкой, 500 мА.</field>
+        <field name="В исходной схеме">F3</field>
+        <field name="Footprint">Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="F" description=""/>
+      <property name="Описание" value="Плавкая вставка с задержкой, 500 мА."/>
+      <property name="В исходной схеме" value="F3"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e199b5b4-6949-5b6e-bc90-7ecbcb2563e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J301">
+      <value>5 В</value>
+      <footprint>Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_2-G-5,08_1x02_P5.08mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Вход 5 В от J10</field>
+        <field name="В исходной схеме">J1</field>
+        <field name="Footprint">Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_2-G-5,08_1x02_P5.08mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="J2" description=""/>
+      <property name="Описание" value="Вход 5 В от J10"/>
+      <property name="В исходной схеме" value="J1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f998bb1c-ec1f-58fe-8c8c-af411dd302c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J302">
+      <value>Режим</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Код работы от J4</field>
+        <field name="В исходной схеме">J2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="J4" description=""/>
+      <property name="Описание" value="Код работы от J4"/>
+      <property name="В исходной схеме" value="J2"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>241803d8-d1f9-5cd4-8817-342f018954ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J303">
+      <value>V1</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Описание">V1 до S1 от J5</field>
+        <field name="В исходной схеме">J3</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="J2" description=""/>
+      <property name="Описание" value="V1 до S1 от J5"/>
+      <property name="В исходной схеме" value="J3"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4192b883-4761-5d13-a579-f4474e703318</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J304">
+      <value>V2</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Описание">V2 после S3 от J6</field>
+        <field name="В исходной схеме">J4</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="J2" description=""/>
+      <property name="Описание" value="V2 после S3 от J6"/>
+      <property name="В исходной схеме" value="J4"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dce4312c-d8ab-557e-81bb-f6bfa7bea8cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J305">
+      <value>A1</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Цепь A1 от J7</field>
+        <field name="В исходной схеме">J5</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="J2" description=""/>
+      <property name="Описание" value="Цепь A1 от J7"/>
+      <property name="В исходной схеме" value="J5"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a19b64ae-b023-5a59-b5c7-13c1a539b9cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J306">
+      <value>A2</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Цепь A2 от J8</field>
+        <field name="В исходной схеме">J6</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="J2" description=""/>
+      <property name="Описание" value="Цепь A2 от J8"/>
+      <property name="В исходной схеме" value="J6"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e203413c-42b8-582e-9391-aeb0298c2273</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J307">
+      <value>E2−</value>
+      <footprint>Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm</footprint>
+      <fields>
+        <field name="Описание">Провод от J9 к IGND</field>
+        <field name="В исходной схеме">J7</field>
+        <field name="Footprint">Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="J1" description=""/>
+      <property name="Описание" value="Провод от J9 к IGND"/>
+      <property name="В исходной схеме" value="J7"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ac54364-6732-5da3-a213-d4c3aec8fea2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J308">
+      <value>2 x 5</value>
+      <footprint>Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Разъём с ключом, десять контактов, шаг 2,54 мм. Нумерация по парам 1–2, 3–4, 5–6, 7–8, 9–10.</field>
+        <field name="Footprint">Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AssemblyIO" part="OLED10" description=""/>
+      <property name="Описание" value="Разъём с ключом, десять контактов, шаг 2,54 мм. Нумерация по парам 1–2, 3–4, 5–6, 7–8, 9–10."/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a820dc62-1930-5f01-81c3-b03eed44b0d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="M1">
+      <value>NUCLEO-F401RE</value>
+      <footprint>PCB2:MB1136_Morpho_64</footprint>
+      <fields>
+        <field name="Описание">Модуль STM32F401RE с USB через ST-LINK. Питание E5V.</field>
+        <field name="В исходной схеме">M1</field>
+        <field name="Footprint">PCB2:MB1136_Morpho_64</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="Nucleo" description=""/>
+      <property name="Описание" value="Модуль STM32F401RE с USB через ST-LINK. Питание E5V."/>
+      <property name="В исходной схеме" value="M1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>363e7b18-2425-501e-847c-818078394b13</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7.6"/>
+            <pin num="7.8"/>
+            <pin num="7.16"/>
+            <pin num="7.20"/>
+            <pin num="10.5"/>
+            <pin num="10.3"/>
+            <pin num="7.28"/>
+            <pin num="7.30"/>
+            <pin num="7.32"/>
+            <pin num="7.1"/>
+            <pin num="7.38"/>
+            <pin num="7.2"/>
+            <pin num="10.1"/>
+            <pin num="7.3"/>
+            <pin num="10.2"/>
+            <pin num="7.4"/>
+            <pin num="10.4"/>
+            <pin num="7.5"/>
+            <pin num="10.6"/>
+            <pin num="7.7"/>
+            <pin num="10.7"/>
+            <pin num="7.9"/>
+            <pin num="10.8"/>
+            <pin num="7.10"/>
+            <pin num="10.9"/>
+            <pin num="7.11"/>
+            <pin num="10.10"/>
+            <pin num="7.12"/>
+            <pin num="10.12"/>
+            <pin num="7.13"/>
+            <pin num="10.13"/>
+            <pin num="7.14"/>
+            <pin num="10.14"/>
+            <pin num="7.15"/>
+            <pin num="10.16"/>
+            <pin num="7.17"/>
+            <pin num="10.18"/>
+            <pin num="7.18"/>
+            <pin num="10.20"/>
+            <pin num="7.19"/>
+            <pin num="10.22"/>
+            <pin num="7.21"/>
+            <pin num="10.24"/>
+            <pin num="7.22"/>
+            <pin num="10.25"/>
+            <pin num="7.23"/>
+            <pin num="10.26"/>
+            <pin num="7.24"/>
+            <pin num="10.27"/>
+            <pin num="7.25"/>
+            <pin num="10.28"/>
+            <pin num="7.26"/>
+            <pin num="10.30"/>
+            <pin num="7.27"/>
+            <pin num="10.31"/>
+            <pin num="7.29"/>
+            <pin num="10.32"/>
+            <pin num="7.31"/>
+            <pin num="10.34"/>
+            <pin num="7.33"/>
+            <pin num="10.35"/>
+            <pin num="7.34"/>
+            <pin num="10.36"/>
+            <pin num="7.35"/>
+            <pin num="10.37"/>
+            <pin num="7.36"/>
+            <pin num="10.38"/>
+            <pin num="7.37"/>
+            <pin num="10.11"/>
+            <pin num="10.15"/>
+            <pin num="10.29"/>
+            <pin num="10.33"/>
+            <pin num="10.17"/>
+            <pin num="10.19"/>
+            <pin num="10.21"/>
+            <pin num="10.23"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PS301">
+      <value>TMR 1-0511</value>
+      <footprint>Converter_DCDC:Converter_DCDC_TRACO_TMR-1-xxxx_Single_THT</footprint>
+      <fields>
+        <field name="Описание">Изолированный DC/DC 5 В / 5 В для измерительной группы.</field>
+        <field name="В исходной схеме">PS1</field>
+        <field name="Footprint">Converter_DCDC:Converter_DCDC_TRACO_TMR-1-xxxx_Single_THT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="TMR" description=""/>
+      <property name="Описание" value="Изолированный DC/DC 5 В / 5 В для измерительной группы."/>
+      <property name="В исходной схеме" value="PS1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c774490-e893-576b-9ac0-b2d85ab1fac8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PS302">
+      <value>TMR 1-0511</value>
+      <footprint>Converter_DCDC:Converter_DCDC_TRACO_TMR-1-xxxx_Single_THT</footprint>
+      <fields>
+        <field name="Описание">Изолированный DC/DC 5 В / 5 В для измерительной группы.</field>
+        <field name="В исходной схеме">PS2</field>
+        <field name="Footprint">Converter_DCDC:Converter_DCDC_TRACO_TMR-1-xxxx_Single_THT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="TMR" description=""/>
+      <property name="Описание" value="Изолированный DC/DC 5 В / 5 В для измерительной группы."/>
+      <property name="В исходной схеме" value="PS2"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2519e6c4-8073-5f11-966f-3b5da2d11d1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PS303">
+      <value>TMR 1-0511</value>
+      <footprint>Converter_DCDC:Converter_DCDC_TRACO_TMR-1-xxxx_Single_THT</footprint>
+      <fields>
+        <field name="Описание">Изолированный DC/DC 5 В / 5 В для измерительной группы.</field>
+        <field name="В исходной схеме">PS3</field>
+        <field name="Footprint">Converter_DCDC:Converter_DCDC_TRACO_TMR-1-xxxx_Single_THT</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="TMR" description=""/>
+      <property name="Описание" value="Изолированный DC/DC 5 В / 5 В для измерительной группы."/>
+      <property name="В исходной схеме" value="PS3"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6cc3bcdb-1a68-547e-93a9-f3a36f17bf52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>3k3</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R1</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c20822e-0ba1-5d9e-9c44-19a4693e2671</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R302">
+      <value>3k3</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R2</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R2"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ac75773-8e19-5405-8836-dc2661bc028a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R3</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R3"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7140afe8-f628-5e2b-9a67-577fe4131c32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R304">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R4</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R4"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17aff668-84b2-5bbd-bdcd-347ad623ecae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R305">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R5</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R5"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4780260-6472-5090-b7b2-32ecb948ae1c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R306">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R6</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R6"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc42b3f4-08e9-5745-a0cb-4a2ea6266799</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R307">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R7</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R7"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e919adf3-bea8-5b45-9367-e574feca38a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R308">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R8</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R8"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e9fc6f3-7ed2-5a8b-b703-43998667777d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R309">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R9</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R9"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbbbaeb4-b2fb-503b-a535-d492079ebe1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R310">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R10</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R10"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>275342aa-f029-533c-8a9b-1096a549cbd9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R311">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R11</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R11"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d65bca46-08c1-507b-904f-785f8f658e63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R312">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R12</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R12"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb6b98b3-d03c-5cb0-aa09-e4c137804915</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R313">
+      <value>125k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R13</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R13"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db1de521-7a75-5c79-aa75-5f37864eefa4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R314">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R14</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R14"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3ca24a2-48b8-5a04-9fbf-415b1646662d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R315">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R15</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R15"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55899072-8707-5950-a1f2-b13581aeef5e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R316">
+      <value>125k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R16</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R16"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9048c5a9-76f8-5326-8c2c-8fbff751d7e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R317">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R17</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R17"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b92f39ad-0caf-512a-8fb6-fec33afd57e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R318">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R18</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R18"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f5e716f-490a-5569-b004-64680e6df269</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R319">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R19</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R19"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d06b00de-db65-53d3-90f4-030dcb1025a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R320">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R20</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R20"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>639860a5-bca3-5566-94c0-8bcd49bce4d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R321">
+      <value>125k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R21</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R21"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12d28acb-d587-543d-8ff4-9e855565b362</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R322">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R22</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R22"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>000890eb-c93f-5984-bb4c-b440eb57155e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R323">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R23</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R23"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcd702ce-1858-5e8e-ac7b-88fecb3a35c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R324">
+      <value>125k</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Входной делитель. Допуск 0,05 %, согласованный ТКС.</field>
+        <field name="В исходной схеме">R24</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной делитель. Допуск 0,05 %, согласованный ТКС."/>
+      <property name="В исходной схеме" value="R24"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f48dae91-54c3-5670-8a49-4168ee17d181</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R325">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R25</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R25"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3cb60474-d4f0-57f1-bb70-7e3f8c804bfd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R326">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R26</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R26"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df3a8157-ea6b-5fc8-b542-c9743adc72f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R327">
+      <value>10</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R27</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R27"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02e320ed-5b11-5b56-88ac-28ecefab794b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R328">
+      <value>10</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R28</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R28"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>43fc3115-3394-5392-93b0-f97dcf5bbdee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R329">
+      <value>10</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R29</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R29"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9056219c-7b73-5eb1-aee0-46a13655c95e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R330">
+      <value>10</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Входной фильтр измерителя.</field>
+        <field name="В исходной схеме">R30</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Входной фильтр измерителя."/>
+      <property name="В исходной схеме" value="R30"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>366427f7-02bd-5d14-8d6f-735c36318ab3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R331">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R31</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R31"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f411f359-f56f-5835-95f0-1817ac55ca72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R332">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R32</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R32"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7543e370-7ade-5deb-a266-7a15a6445f79</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R333">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R33</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R33"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7962efee-ff11-5eec-84f8-9aa883ea4199</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R334">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R34</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R34"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39812aa7-a8c0-59ed-9a48-0bb69493ae6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R335">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R35</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R35"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>adb5c6f1-1f66-500e-b824-6074c213027d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R336">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Описание">Подтяжка сигнала к питанию соответствующей группы.</field>
+        <field name="В исходной схеме">R36</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Подтяжка сигнала к питанию соответствующей группы."/>
+      <property name="В исходной схеме" value="R36"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>38e821b7-8f90-55fa-903f-378a84dade73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RS1">
+      <value>0R5</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Описание">Шунт 0,5 Ом, 0,1 %, от 0,125 Вт. Измерительные дорожки от контактных площадок.</field>
+        <field name="В исходной схеме">RS1</field>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Шунт 0,5 Ом, 0,1 %, от 0,125 Вт. Измерительные дорожки от контактных площадок."/>
+      <property name="В исходной схеме" value="RS1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46a03a20-9d90-504e-ac48-c1b2098c100f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RS2">
+      <value>0R5</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Описание">Шунт 0,5 Ом, 0,1 %, от 0,125 Вт. Измерительные дорожки от контактных площадок.</field>
+        <field name="В исходной схеме">RS2</field>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="R" description=""/>
+      <property name="Описание" value="Шунт 0,5 Ом, 0,1 %, от 0,125 Вт. Измерительные дорожки от контактных площадок."/>
+      <property name="В исходной схеме" value="RS2"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e35b9fd4-a99a-5953-9d84-d1c7144305b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>OPA2333AID</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Описание">Двойной повторитель V1</field>
+        <field name="В исходной схеме">U1</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="OPA2333" description=""/>
+      <property name="Описание" value="Двойной повторитель V1"/>
+      <property name="В исходной схеме" value="U1"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>884373b4-66eb-531d-a393-ec2e1a3a2c1c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>ADS1115IDGS</value>
+      <footprint>Package_SO:TSSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Описание">АЦП V1, адрес 0x48</field>
+        <field name="В исходной схеме">U2</field>
+        <field name="Footprint">Package_SO:TSSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="ADS1115" description=""/>
+      <property name="Описание" value="АЦП V1, адрес 0x48"/>
+      <property name="В исходной схеме" value="U2"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57902d29-5354-5af7-8592-758926e46dc7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="1"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>OPA2333AID</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Описание">Двойной повторитель V2</field>
+        <field name="В исходной схеме">U3</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="OPA2333" description=""/>
+      <property name="Описание" value="Двойной повторитель V2"/>
+      <property name="В исходной схеме" value="U3"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94bacc3e-147f-52f9-9f98-b65b551bf430</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>ADS1115IDGS</value>
+      <footprint>Package_SO:TSSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Описание">АЦП V2, адрес 0x49</field>
+        <field name="В исходной схеме">U4</field>
+        <field name="Footprint">Package_SO:TSSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="ADS1115" description=""/>
+      <property name="Описание" value="АЦП V2, адрес 0x49"/>
+      <property name="В исходной схеме" value="U4"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74fecde5-7829-591c-935b-cddc958ca551</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="1"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>INA228AIDGS</value>
+      <footprint>Package_SO:TSSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Описание">Измеритель A1, адрес 0x40</field>
+        <field name="В исходной схеме">U5</field>
+        <field name="Footprint">Package_SO:TSSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="INA228" description=""/>
+      <property name="Описание" value="Измеритель A1, адрес 0x40"/>
+      <property name="В исходной схеме" value="U5"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d09dd4aa-19c8-5d79-8570-1e37af5ce175</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>INA228AIDGS</value>
+      <footprint>Package_SO:TSSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Описание">Измеритель A2, адрес 0x41</field>
+        <field name="В исходной схеме">U6</field>
+        <field name="Footprint">Package_SO:TSSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="INA228" description=""/>
+      <property name="Описание" value="Измеритель A2, адрес 0x41"/>
+      <property name="В исходной схеме" value="U6"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a9f962e-5d7d-5102-80cd-c86b31f888dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>ISO1640BD</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Описание">Изолятор I²C для V1</field>
+        <field name="В исходной схеме">U7</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="ISO1640" description=""/>
+      <property name="Описание" value="Изолятор I²C для V1"/>
+      <property name="В исходной схеме" value="U7"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a3d1754-9864-549a-9bc5-9c8ae2208181</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>ISO1640BD</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Описание">Изолятор I²C для V2</field>
+        <field name="В исходной схеме">U8</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="ISO1640" description=""/>
+      <property name="Описание" value="Изолятор I²C для V2"/>
+      <property name="В исходной схеме" value="U8"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f1e832f-acee-5983-824b-1654e51080e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>ISO1640BD</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Описание">Изолятор I²C для A1 и A2</field>
+        <field name="В исходной схеме">U9</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="ISO1640" description=""/>
+      <property name="Описание" value="Изолятор I²C для A1 и A2"/>
+      <property name="В исходной схеме" value="U9"/>
+      <property name="Sheetname" value="PCB2"/>
+      <property name="Sheetfile" value="PCB2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f25d8e9-e326-59dc-801f-732c9070d0a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="AssemblyIO" part="OLED10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">OLED10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="DGND" type="passive"/>
+        <pin num="3" name="SCK" type="passive"/>
+        <pin num="4" name="MOSI" type="passive"/>
+        <pin num="5" name="DC" type="passive"/>
+        <pin num="6" name="RST" type="passive"/>
+        <pin num="7" name="CS_V1" type="passive"/>
+        <pin num="8" name="CS_V2" type="passive"/>
+        <pin num="9" name="CS_A1" type="passive"/>
+        <pin num="10" name="CS_A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="ADS1115">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ADS1115</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="ADDR" type="passive"/>
+        <pin num="2" name="RDY" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="AIN0" type="passive"/>
+        <pin num="5" name="AIN1" type="passive"/>
+        <pin num="6" name="AIN2" type="passive"/>
+        <pin num="7" name="AIN3" type="passive"/>
+        <pin num="8" name="VDD" type="passive"/>
+        <pin num="9" name="SDA" type="passive"/>
+        <pin num="10" name="SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="F">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">F</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="INA228">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">INA228</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A0" type="passive"/>
+        <pin num="3" name="ALERT" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+        <pin num="5" name="SCL" type="passive"/>
+        <pin num="6" name="VS" type="passive"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="VBUS" type="passive"/>
+        <pin num="9" name="IN−" type="passive"/>
+        <pin num="10" name="IN+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="ISO1640">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ISO1640</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC1" type="passive"/>
+        <pin num="2" name="SDA1" type="passive"/>
+        <pin num="3" name="SCL1" type="passive"/>
+        <pin num="4" name="GND1" type="passive"/>
+        <pin num="5" name="GND2" type="passive"/>
+        <pin num="6" name="SCL2" type="passive"/>
+        <pin num="7" name="SDA2" type="passive"/>
+        <pin num="8" name="VCC2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="Nucleo">
+      <fields>
+        <field name="Reference">M</field>
+        <field name="Value">Nucleo</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="7.1" name="NC" type="no_connect"/>
+        <pin num="7.2" name="NC" type="no_connect"/>
+        <pin num="7.3" name="NC" type="no_connect"/>
+        <pin num="7.4" name="NC" type="no_connect"/>
+        <pin num="7.5" name="NC" type="no_connect"/>
+        <pin num="7.6" name="E5V" type="passive"/>
+        <pin num="7.7" name="NC" type="no_connect"/>
+        <pin num="7.8" name="GND" type="passive"/>
+        <pin num="7.9" name="NC" type="no_connect"/>
+        <pin num="7.10" name="NC" type="no_connect"/>
+        <pin num="7.11" name="NC" type="no_connect"/>
+        <pin num="7.12" name="NC" type="no_connect"/>
+        <pin num="7.13" name="NC" type="no_connect"/>
+        <pin num="7.14" name="NC" type="no_connect"/>
+        <pin num="7.15" name="NC" type="no_connect"/>
+        <pin num="7.16" name="3V3" type="passive"/>
+        <pin num="7.17" name="NC" type="no_connect"/>
+        <pin num="7.18" name="NC" type="no_connect"/>
+        <pin num="7.19" name="NC" type="no_connect"/>
+        <pin num="7.20" name="GND" type="passive"/>
+        <pin num="7.21" name="NC" type="no_connect"/>
+        <pin num="7.22" name="NC" type="no_connect"/>
+        <pin num="7.23" name="NC" type="no_connect"/>
+        <pin num="7.24" name="NC" type="no_connect"/>
+        <pin num="7.25" name="NC" type="no_connect"/>
+        <pin num="7.26" name="NC" type="no_connect"/>
+        <pin num="7.27" name="NC" type="no_connect"/>
+        <pin num="7.28" name="PA0" type="passive"/>
+        <pin num="7.29" name="NC" type="no_connect"/>
+        <pin num="7.30" name="PA1" type="passive"/>
+        <pin num="7.31" name="NC" type="no_connect"/>
+        <pin num="7.32" name="PA4" type="passive"/>
+        <pin num="7.33" name="NC" type="no_connect"/>
+        <pin num="7.34" name="NC" type="no_connect"/>
+        <pin num="7.35" name="NC" type="no_connect"/>
+        <pin num="7.36" name="NC" type="no_connect"/>
+        <pin num="7.37" name="NC" type="no_connect"/>
+        <pin num="7.38" name="NC" type="no_connect"/>
+        <pin num="10.1" name="NC" type="no_connect"/>
+        <pin num="10.2" name="NC" type="no_connect"/>
+        <pin num="10.3" name="PB8" type="passive"/>
+        <pin num="10.4" name="NC" type="no_connect"/>
+        <pin num="10.5" name="PB9" type="passive"/>
+        <pin num="10.6" name="NC" type="no_connect"/>
+        <pin num="10.7" name="NC" type="no_connect"/>
+        <pin num="10.8" name="NC" type="no_connect"/>
+        <pin num="10.9" name="NC" type="no_connect"/>
+        <pin num="10.10" name="NC" type="no_connect"/>
+        <pin num="10.11" name="PA5" type="passive"/>
+        <pin num="10.12" name="NC" type="no_connect"/>
+        <pin num="10.13" name="NC" type="no_connect"/>
+        <pin num="10.14" name="NC" type="no_connect"/>
+        <pin num="10.15" name="PA7" type="passive"/>
+        <pin num="10.16" name="NC" type="no_connect"/>
+        <pin num="10.17" name="PB6" type="passive"/>
+        <pin num="10.18" name="NC" type="no_connect"/>
+        <pin num="10.19" name="PC7" type="passive"/>
+        <pin num="10.20" name="NC" type="no_connect"/>
+        <pin num="10.21" name="PA9" type="passive"/>
+        <pin num="10.22" name="NC" type="no_connect"/>
+        <pin num="10.23" name="PA8" type="passive"/>
+        <pin num="10.24" name="NC" type="no_connect"/>
+        <pin num="10.25" name="NC" type="no_connect"/>
+        <pin num="10.26" name="NC" type="no_connect"/>
+        <pin num="10.27" name="NC" type="no_connect"/>
+        <pin num="10.28" name="NC" type="no_connect"/>
+        <pin num="10.29" name="PB5" type="passive"/>
+        <pin num="10.30" name="NC" type="no_connect"/>
+        <pin num="10.31" name="NC" type="no_connect"/>
+        <pin num="10.32" name="NC" type="no_connect"/>
+        <pin num="10.33" name="PA10" type="passive"/>
+        <pin num="10.34" name="NC" type="no_connect"/>
+        <pin num="10.35" name="NC" type="no_connect"/>
+        <pin num="10.36" name="NC" type="no_connect"/>
+        <pin num="10.37" name="NC" type="no_connect"/>
+        <pin num="10.38" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="OPA2333">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA2333</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_A" type="passive"/>
+        <pin num="2" name="−IN_A" type="passive"/>
+        <pin num="3" name="+IN_A" type="passive"/>
+        <pin num="4" name="V−" type="passive"/>
+        <pin num="5" name="+IN_B" type="passive"/>
+        <pin num="6" name="−IN_B" type="passive"/>
+        <pin num="7" name="OUT_B" type="passive"/>
+        <pin num="8" name="V+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="TMR">
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">TMR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="−Vin" type="passive"/>
+        <pin num="2" name="+Vin" type="passive"/>
+        <pin num="4" name="+Vo" type="passive"/>
+        <pin num="6" name="−Vo" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="AssemblyIO">
+      <uri>${KIPRJMOD}/AssemblyIO.kicad_sym</uri>
+    </library>
+    <library logical="Readout">
+      <uri>${KIPRJMOD}/Readout.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C28" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J308" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="M1" pin="7.16" pinfunction="3V3_7.16" pintype="passive"/>
+      <node ref="R301" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R302" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R303" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R304" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R305" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R306" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R307" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R308" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R309" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R310" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U7" pin="8" pinfunction="VCC2_8" pintype="passive"/>
+      <node ref="U8" pin="8" pinfunction="VCC2_8" pintype="passive"/>
+      <node ref="U9" pin="8" pinfunction="VCC2_8" pintype="passive"/>
+    </net>
+    <net code="2" name="/5V_I" class="Default">
+      <node ref="C14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C27" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C29" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS303" pin="4" pinfunction="+Vo_4" pintype="passive"/>
+      <node ref="R335" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R336" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="VS_6" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="A0_2" pintype="passive"/>
+      <node ref="U6" pin="6" pinfunction="VS_6" pintype="passive"/>
+      <node ref="U9" pin="1" pinfunction="VCC1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/5V_IN" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F301" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F302" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F303" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J301" pin="1" pintype="passive"/>
+      <node ref="M1" pin="7.6" pinfunction="E5V_7.6" pintype="passive"/>
+    </net>
+    <net code="4" name="/5V_V1" class="Default">
+      <node ref="C19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS301" pin="4" pinfunction="+Vo_4" pintype="passive"/>
+      <node ref="R312" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R315" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R331" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R332" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="V+_8" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="VDD_8" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="VCC1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/5V_V2" class="Default">
+      <node ref="C10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C25" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS302" pin="4" pinfunction="+Vo_4" pintype="passive"/>
+      <node ref="R320" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R323" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R333" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R334" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="V+_8" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="ADDR_1" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="VDD_8" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="VCC1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/AN1" class="Default">
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R318" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="AIN1_5" pintype="passive"/>
+    </net>
+    <net code="7" name="/AN2" class="Default">
+      <node ref="C11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R326" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="AIN1_5" pintype="passive"/>
+    </net>
+    <net code="8" name="/AP1" class="Default">
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R317" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="AIN0_4" pintype="passive"/>
+    </net>
+    <net code="9" name="/AP2" class="Default">
+      <node ref="C11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R325" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="AIN0_4" pintype="passive"/>
+    </net>
+    <net code="10" name="/BN1" class="Default">
+      <node ref="R318" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="−IN_B_6" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="OUT_B_7" pintype="passive"/>
+    </net>
+    <net code="11" name="/BN2" class="Default">
+      <node ref="R326" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="−IN_B_6" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="OUT_B_7" pintype="passive"/>
+    </net>
+    <net code="12" name="/BP1" class="Default">
+      <node ref="R317" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="OUT_A_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="−IN_A_2" pintype="passive"/>
+    </net>
+    <net code="13" name="/BP2" class="Default">
+      <node ref="R325" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="OUT_A_1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="−IN_A_2" pintype="passive"/>
+    </net>
+    <net code="14" name="/CS_A1" class="Default">
+      <node ref="J308" pin="9" pinfunction="CS_A1_9" pintype="passive"/>
+      <node ref="M1" pin="10.21" pinfunction="PA9_10.21" pintype="passive"/>
+      <node ref="R309" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="15" name="/CS_A2" class="Default">
+      <node ref="J308" pin="10" pinfunction="CS_A2_10" pintype="passive"/>
+      <node ref="M1" pin="10.23" pinfunction="PA8_10.23" pintype="passive"/>
+      <node ref="R310" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="16" name="/CS_V1" class="Default">
+      <node ref="J308" pin="7" pinfunction="CS_V1_7" pintype="passive"/>
+      <node ref="M1" pin="10.17" pinfunction="PB6_10.17" pintype="passive"/>
+      <node ref="R307" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="17" name="/CS_V2" class="Default">
+      <node ref="J308" pin="8" pinfunction="CS_V2_8" pintype="passive"/>
+      <node ref="M1" pin="10.19" pinfunction="PC7_10.19" pintype="passive"/>
+      <node ref="R308" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="18" name="/DC" class="Default">
+      <node ref="J308" pin="5" pinfunction="DC_5" pintype="passive"/>
+      <node ref="M1" pin="10.29" pinfunction="PB5_10.29" pintype="passive"/>
+    </net>
+    <net code="19" name="/DGND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C24" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C26" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C28" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J301" pin="2" pintype="passive"/>
+      <node ref="J302" pin="1" pintype="passive"/>
+      <node ref="J308" pin="2" pinfunction="DGND_2" pintype="passive"/>
+      <node ref="M1" pin="7.20" pinfunction="GND_7.20" pintype="passive"/>
+      <node ref="M1" pin="7.8" pinfunction="GND_7.8" pintype="passive"/>
+      <node ref="PS301" pin="1" pinfunction="−Vin_1" pintype="passive"/>
+      <node ref="PS302" pin="1" pinfunction="−Vin_1" pintype="passive"/>
+      <node ref="PS303" pin="1" pinfunction="−Vin_1" pintype="passive"/>
+      <node ref="U7" pin="5" pinfunction="GND2_5" pintype="passive"/>
+      <node ref="U8" pin="5" pinfunction="GND2_5" pintype="passive"/>
+      <node ref="U9" pin="5" pinfunction="GND2_5" pintype="passive"/>
+    </net>
+    <net code="20" name="/FET" class="Default">
+      <node ref="J302" pin="3" pintype="passive"/>
+      <node ref="M1" pin="7.30" pinfunction="PA1_7.30" pintype="passive"/>
+      <node ref="R304" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="21" name="/I1N" class="Default">
+      <node ref="J305" pin="2" pintype="passive"/>
+      <node ref="R328" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RS1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="22" name="/I1P" class="Default">
+      <node ref="J305" pin="1" pintype="passive"/>
+      <node ref="R327" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RS1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="/I2N" class="Default">
+      <node ref="J306" pin="2" pintype="passive"/>
+      <node ref="R330" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RS2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="24" name="/I2P" class="Default">
+      <node ref="J306" pin="1" pintype="passive"/>
+      <node ref="R329" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RS2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="25" name="/ICLK" class="Default">
+      <node ref="R336" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="SCL_5" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="SCL_5" pintype="passive"/>
+      <node ref="U9" pin="3" pinfunction="SCL1_3" pintype="passive"/>
+    </net>
+    <net code="26" name="/IDATA" class="Default">
+      <node ref="R335" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="SDA_4" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="SDA_4" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="SDA1_2" pintype="passive"/>
+    </net>
+    <net code="27" name="/IGND" class="Default">
+      <node ref="C14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C27" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C29" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J307" pin="1" pintype="passive"/>
+      <node ref="PS303" pin="6" pinfunction="−Vo_6" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="A0_2" pintype="passive"/>
+      <node ref="U5" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="U5" pin="8" pinfunction="VBUS_8" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U6" pin="7" pinfunction="GND_7" pintype="passive"/>
+      <node ref="U6" pin="8" pinfunction="VBUS_8" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="GND1_4" pintype="passive"/>
+    </net>
+    <net code="28" name="/IN1" class="Default">
+      <node ref="C13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R328" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U5" pin="9" pinfunction="IN−_9" pintype="passive"/>
+    </net>
+    <net code="29" name="/IN2" class="Default">
+      <node ref="C15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R330" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U6" pin="9" pinfunction="IN−_9" pintype="passive"/>
+    </net>
+    <net code="30" name="/INP1" class="Default">
+      <node ref="R311" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R312" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R313" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="+IN_A_3" pintype="passive"/>
+    </net>
+    <net code="31" name="/INP2" class="Default">
+      <node ref="R319" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R320" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R321" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="+IN_A_3" pintype="passive"/>
+    </net>
+    <net code="32" name="/IP1" class="Default">
+      <node ref="C13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R327" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U5" pin="10" pinfunction="IN+_10" pintype="passive"/>
+    </net>
+    <net code="33" name="/IP2" class="Default">
+      <node ref="C15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R329" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U6" pin="10" pinfunction="IN+_10" pintype="passive"/>
+    </net>
+    <net code="34" name="/LAB5" class="Default">
+      <node ref="J302" pin="4" pintype="passive"/>
+      <node ref="M1" pin="7.32" pinfunction="PA4_7.32" pintype="passive"/>
+      <node ref="R305" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="35" name="/MOSI" class="Default">
+      <node ref="J308" pin="4" pinfunction="MOSI_4" pintype="passive"/>
+      <node ref="M1" pin="10.15" pinfunction="PA7_10.15" pintype="passive"/>
+    </net>
+    <net code="36" name="/NEG" class="Default">
+      <node ref="J302" pin="2" pintype="passive"/>
+      <node ref="M1" pin="7.28" pinfunction="PA0_7.28" pintype="passive"/>
+      <node ref="R303" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="37" name="/REF1" class="Default">
+      <node ref="R314" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R315" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R316" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="+IN_B_5" pintype="passive"/>
+    </net>
+    <net code="38" name="/REF2" class="Default">
+      <node ref="R322" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R323" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R324" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="+IN_B_5" pintype="passive"/>
+    </net>
+    <net code="39" name="/RST" class="Default">
+      <node ref="J308" pin="6" pinfunction="RST_6" pintype="passive"/>
+      <node ref="M1" pin="10.33" pinfunction="PA10_10.33" pintype="passive"/>
+      <node ref="R306" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="40" name="/SCK" class="Default">
+      <node ref="J308" pin="3" pinfunction="SCK_3" pintype="passive"/>
+      <node ref="M1" pin="10.11" pinfunction="PA5_10.11" pintype="passive"/>
+    </net>
+    <net code="41" name="/SCL" class="Default">
+      <node ref="M1" pin="10.3" pinfunction="PB8_10.3" pintype="passive"/>
+      <node ref="R302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="SCL2_6" pintype="passive"/>
+      <node ref="U8" pin="6" pinfunction="SCL2_6" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="SCL2_6" pintype="passive"/>
+    </net>
+    <net code="42" name="/SDA" class="Default">
+      <node ref="M1" pin="10.5" pinfunction="PB9_10.5" pintype="passive"/>
+      <node ref="R301" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U7" pin="7" pinfunction="SDA2_7" pintype="passive"/>
+      <node ref="U8" pin="7" pinfunction="SDA2_7" pintype="passive"/>
+      <node ref="U9" pin="7" pinfunction="SDA2_7" pintype="passive"/>
+    </net>
+    <net code="43" name="/V1N" class="Default">
+      <node ref="C19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J303" pin="2" pintype="passive"/>
+      <node ref="PS301" pin="6" pinfunction="−Vo_6" pintype="passive"/>
+      <node ref="R313" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R314" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R316" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="V−_4" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="ADDR_1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="AIN2_6" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="AIN3_7" pintype="passive"/>
+      <node ref="U7" pin="4" pinfunction="GND1_4" pintype="passive"/>
+    </net>
+    <net code="44" name="/V1P" class="Default">
+      <node ref="J303" pin="1" pintype="passive"/>
+      <node ref="R311" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="45" name="/V2N" class="Default">
+      <node ref="C10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J304" pin="2" pintype="passive"/>
+      <node ref="PS302" pin="6" pinfunction="−Vo_6" pintype="passive"/>
+      <node ref="R321" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R322" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R324" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="V−_4" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="AIN2_6" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="AIN3_7" pintype="passive"/>
+      <node ref="U8" pin="4" pinfunction="GND1_4" pintype="passive"/>
+    </net>
+    <net code="46" name="/V2P" class="Default">
+      <node ref="J304" pin="1" pintype="passive"/>
+      <node ref="R319" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="47" name="/VC1" class="Default">
+      <node ref="R332" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="SCL_10" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="SCL1_3" pintype="passive"/>
+    </net>
+    <net code="48" name="/VC2" class="Default">
+      <node ref="R334" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="SCL_10" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="SCL1_3" pintype="passive"/>
+    </net>
+    <net code="49" name="/VD1" class="Default">
+      <node ref="R331" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="SDA_9" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="SDA1_2" pintype="passive"/>
+    </net>
+    <net code="50" name="/VD2" class="Default">
+      <node ref="R333" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="9" pinfunction="SDA_9" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="SDA1_2" pintype="passive"/>
+    </net>
+    <net code="51" name="/VIN1" class="Default">
+      <node ref="C18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F301" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS301" pin="2" pinfunction="+Vin_2" pintype="passive"/>
+    </net>
+    <net code="52" name="/VIN2" class="Default">
+      <node ref="C22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS302" pin="2" pinfunction="+Vin_2" pintype="passive"/>
+    </net>
+    <net code="53" name="/VIN3" class="Default">
+      <node ref="C26" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F303" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS303" pin="2" pinfunction="+Vin_2" pintype="passive"/>
+    </net>
+    <net code="54" name="unconnected-(M1-NC-Pad7.1)" class="Default">
+      <node ref="M1" pin="7.1" pinfunction="NC_7.1" pintype="no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(M1-NC-Pad7.2)" class="Default">
+      <node ref="M1" pin="7.2" pinfunction="NC_7.2" pintype="no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(M1-NC-Pad7.3)" class="Default">
+      <node ref="M1" pin="7.3" pinfunction="NC_7.3" pintype="no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(M1-NC-Pad7.4)" class="Default">
+      <node ref="M1" pin="7.4" pinfunction="NC_7.4" pintype="no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(M1-NC-Pad7.5)" class="Default">
+      <node ref="M1" pin="7.5" pinfunction="NC_7.5" pintype="no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(M1-NC-Pad7.7)" class="Default">
+      <node ref="M1" pin="7.7" pinfunction="NC_7.7" pintype="no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(M1-NC-Pad7.9)" class="Default">
+      <node ref="M1" pin="7.9" pinfunction="NC_7.9" pintype="no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(M1-NC-Pad7.10)" class="Default">
+      <node ref="M1" pin="7.10" pinfunction="NC_7.10" pintype="no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(M1-NC-Pad7.11)" class="Default">
+      <node ref="M1" pin="7.11" pinfunction="NC_7.11" pintype="no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(M1-NC-Pad7.12)" class="Default">
+      <node ref="M1" pin="7.12" pinfunction="NC_7.12" pintype="no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(M1-NC-Pad7.13)" class="Default">
+      <node ref="M1" pin="7.13" pinfunction="NC_7.13" pintype="no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(M1-NC-Pad7.14)" class="Default">
+      <node ref="M1" pin="7.14" pinfunction="NC_7.14" pintype="no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(M1-NC-Pad7.15)" class="Default">
+      <node ref="M1" pin="7.15" pinfunction="NC_7.15" pintype="no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(M1-NC-Pad7.17)" class="Default">
+      <node ref="M1" pin="7.17" pinfunction="NC_7.17" pintype="no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(M1-NC-Pad7.18)" class="Default">
+      <node ref="M1" pin="7.18" pinfunction="NC_7.18" pintype="no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(M1-NC-Pad7.19)" class="Default">
+      <node ref="M1" pin="7.19" pinfunction="NC_7.19" pintype="no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(M1-NC-Pad7.21)" class="Default">
+      <node ref="M1" pin="7.21" pinfunction="NC_7.21" pintype="no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(M1-NC-Pad7.22)" class="Default">
+      <node ref="M1" pin="7.22" pinfunction="NC_7.22" pintype="no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(M1-NC-Pad7.23)" class="Default">
+      <node ref="M1" pin="7.23" pinfunction="NC_7.23" pintype="no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(M1-NC-Pad7.24)" class="Default">
+      <node ref="M1" pin="7.24" pinfunction="NC_7.24" pintype="no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(M1-NC-Pad7.25)" class="Default">
+      <node ref="M1" pin="7.25" pinfunction="NC_7.25" pintype="no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(M1-NC-Pad7.26)" class="Default">
+      <node ref="M1" pin="7.26" pinfunction="NC_7.26" pintype="no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(M1-NC-Pad7.27)" class="Default">
+      <node ref="M1" pin="7.27" pinfunction="NC_7.27" pintype="no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(M1-NC-Pad7.29)" class="Default">
+      <node ref="M1" pin="7.29" pinfunction="NC_7.29" pintype="no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(M1-NC-Pad7.31)" class="Default">
+      <node ref="M1" pin="7.31" pinfunction="NC_7.31" pintype="no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(M1-NC-Pad7.33)" class="Default">
+      <node ref="M1" pin="7.33" pinfunction="NC_7.33" pintype="no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(M1-NC-Pad7.34)" class="Default">
+      <node ref="M1" pin="7.34" pinfunction="NC_7.34" pintype="no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(M1-NC-Pad7.35)" class="Default">
+      <node ref="M1" pin="7.35" pinfunction="NC_7.35" pintype="no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(M1-NC-Pad7.36)" class="Default">
+      <node ref="M1" pin="7.36" pinfunction="NC_7.36" pintype="no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(M1-NC-Pad7.37)" class="Default">
+      <node ref="M1" pin="7.37" pinfunction="NC_7.37" pintype="no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(M1-NC-Pad7.38)" class="Default">
+      <node ref="M1" pin="7.38" pinfunction="NC_7.38" pintype="no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(M1-NC-Pad10.1)" class="Default">
+      <node ref="M1" pin="10.1" pinfunction="NC_10.1" pintype="no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(M1-NC-Pad10.2)" class="Default">
+      <node ref="M1" pin="10.2" pinfunction="NC_10.2" pintype="no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(M1-NC-Pad10.4)" class="Default">
+      <node ref="M1" pin="10.4" pinfunction="NC_10.4" pintype="no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(M1-NC-Pad10.6)" class="Default">
+      <node ref="M1" pin="10.6" pinfunction="NC_10.6" pintype="no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(M1-NC-Pad10.7)" class="Default">
+      <node ref="M1" pin="10.7" pinfunction="NC_10.7" pintype="no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(M1-NC-Pad10.8)" class="Default">
+      <node ref="M1" pin="10.8" pinfunction="NC_10.8" pintype="no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(M1-NC-Pad10.9)" class="Default">
+      <node ref="M1" pin="10.9" pinfunction="NC_10.9" pintype="no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(M1-NC-Pad10.10)" class="Default">
+      <node ref="M1" pin="10.10" pinfunction="NC_10.10" pintype="no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(M1-NC-Pad10.12)" class="Default">
+      <node ref="M1" pin="10.12" pinfunction="NC_10.12" pintype="no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(M1-NC-Pad10.13)" class="Default">
+      <node ref="M1" pin="10.13" pinfunction="NC_10.13" pintype="no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(M1-NC-Pad10.14)" class="Default">
+      <node ref="M1" pin="10.14" pinfunction="NC_10.14" pintype="no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(M1-NC-Pad10.16)" class="Default">
+      <node ref="M1" pin="10.16" pinfunction="NC_10.16" pintype="no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(M1-NC-Pad10.18)" class="Default">
+      <node ref="M1" pin="10.18" pinfunction="NC_10.18" pintype="no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(M1-NC-Pad10.20)" class="Default">
+      <node ref="M1" pin="10.20" pinfunction="NC_10.20" pintype="no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(M1-NC-Pad10.22)" class="Default">
+      <node ref="M1" pin="10.22" pinfunction="NC_10.22" pintype="no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(M1-NC-Pad10.24)" class="Default">
+      <node ref="M1" pin="10.24" pinfunction="NC_10.24" pintype="no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(M1-NC-Pad10.25)" class="Default">
+      <node ref="M1" pin="10.25" pinfunction="NC_10.25" pintype="no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(M1-NC-Pad10.26)" class="Default">
+      <node ref="M1" pin="10.26" pinfunction="NC_10.26" pintype="no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(M1-NC-Pad10.27)" class="Default">
+      <node ref="M1" pin="10.27" pinfunction="NC_10.27" pintype="no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(M1-NC-Pad10.28)" class="Default">
+      <node ref="M1" pin="10.28" pinfunction="NC_10.28" pintype="no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(M1-NC-Pad10.30)" class="Default">
+      <node ref="M1" pin="10.30" pinfunction="NC_10.30" pintype="no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(M1-NC-Pad10.31)" class="Default">
+      <node ref="M1" pin="10.31" pinfunction="NC_10.31" pintype="no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(M1-NC-Pad10.32)" class="Default">
+      <node ref="M1" pin="10.32" pinfunction="NC_10.32" pintype="no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(M1-NC-Pad10.34)" class="Default">
+      <node ref="M1" pin="10.34" pinfunction="NC_10.34" pintype="no_connect"/>
+    </net>
+    <net code="109" name="unconnected-(M1-NC-Pad10.35)" class="Default">
+      <node ref="M1" pin="10.35" pinfunction="NC_10.35" pintype="no_connect"/>
+    </net>
+    <net code="110" name="unconnected-(M1-NC-Pad10.36)" class="Default">
+      <node ref="M1" pin="10.36" pinfunction="NC_10.36" pintype="no_connect"/>
+    </net>
+    <net code="111" name="unconnected-(M1-NC-Pad10.37)" class="Default">
+      <node ref="M1" pin="10.37" pinfunction="NC_10.37" pintype="no_connect"/>
+    </net>
+    <net code="112" name="unconnected-(M1-NC-Pad10.38)" class="Default">
+      <node ref="M1" pin="10.38" pinfunction="NC_10.38" pintype="no_connect"/>
+    </net>
+    <net code="113" name="unconnected-(U2-RDY-Pad2)" class="Default">
+      <node ref="U2" pin="2" pinfunction="RDY_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="114" name="unconnected-(U4-RDY-Pad2)" class="Default">
+      <node ref="U4" pin="2" pinfunction="RDY_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="115" name="unconnected-(U5-ALERT-Pad3)" class="Default">
+      <node ref="U5" pin="3" pinfunction="ALERT_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="116" name="unconnected-(U6-ALERT-Pad3)" class="Default">
+      <node ref="U6" pin="3" pinfunction="ALERT_3" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,53 @@
+* Учебная модель КР198НТ1А. Нумерация VT1–VT4 соответствует рис. 5.2.
+* Параметры при 25 C, общая подложка и саморазогрев не моделируются.
+.model KR_NPN NPN(IS=5e-15 BF=75 BR=2.5 NF=1 NR=1 TNOM=25)
+* Дополнительная ветвь обратного пробоя Б–Э. BV условно принято равным 6,6 В.
+* Только для численного эксперимента. Это не допустимое напряжение прибора.
+.model BE_AV D(IS=1e-22 N=1.3 BV=6.6 IBV=1m RS=2 TNOM=25)
+.subckt CELL198 c b e
+Rc c ci 4
+Rb b bi 8
+Re e ei 0.8
+Qcore ci bi ei KR_NPN
+Drev bi ei BE_AV
+.ends CELL198
+
+.subckt KR198 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14
+Xvt1 p7  p9  p8  CELL198
+Xvt2 p4  p6  p5  CELL198
+Xvt3 p1  p3  p2  CELL198
+Xvt4 p10 p11 p12 CELL198
+Xvt5 p14 p13 p12 CELL198
+* Численная привязка свободных выводов к общему эмиттеру пары.
+Rnf1 p13 p12 1T
+Rnf2 p14 p12 1T
+.ends KR198
+
+* Контакт XP2 соединяет с выводом только одно гнездо.
+.subckt PATCH probe t7 t5 t4 t1_2 t12
+R7 probe t7 {bjt==1 ? .01 : 1T}
+R5 probe t5 {bjt==2 ? .01 : 1T}
+R4 probe t4 {bjt==3 ? .01 : 1T}
+R12a probe t1_2 {bjt==4 ? .01 : 1T}
+R12b probe t12 {bjt==5 ? .01 : 1T}
+.ends PATCH
+
+* Перестановка штекеров XP1 и XP3, только при обнулённом источнике.
+.subckt MOUNT5 h l a k
+Rha h a {rev5==0 ? .01 : 1T}
+Rlk l k {rev5==0 ? .01 : 1T}
+Rhk h k {rev5==1 ? .01 : 1T}
+Rla l a {rev5==1 ? .01 : 1T}
+.ends MOUNT5
+
+
+* Вставка A5 из BJT.cir
+.subckt BJT_BOARD H L
+.if (lab==5 && bjt>=1 && bjt<=5 && (rev5==0 || (rev5==1 && (bjt==2 || bjt==4 || bjt==5))))
+Xleads H L BUS PROBE MOUNT5
+XDA1 P1_2 P1_2 BUS P4 P5 BUS P7 BUS BUS BUS BUS P12 unconnected-_DA1-B5-Pad13_ unconnected-_DA1-C5-Pad14_ KR198
+XP2 PROBE P7 P5 P4 P1_2 P12 PATCH
+.else
+Ropen H L 1T
+.endif
+.ends BJT_BOARD

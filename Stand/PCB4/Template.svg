@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460mm" height="300mm" viewBox="0 0 460 300"><rect x=".1" y=".1" width="459.8" height="299.8" fill="white" stroke="#193b55" stroke-width=".2"/>
+<text x="15" y="14" font-family="Arial" text-anchor="start" font-size="5.4" fill="#193b55">ДНО  /  14     Крепление плат</text>
+<text x="15" y="22" font-family="Arial" text-anchor="start" font-size="3.2" fill="#193b55">Вид изнутри. Размеры в мм. Печать 100 % без подгонки.</text>
+<text x="230" y="14" font-family="Arial" text-anchor="middle" font-size="3.6" fill="#193b55">ЗАДНЯЯ СТЕНКА</text>
+<text x="437" y="14" font-family="Arial" text-anchor="middle" font-size="4.5" fill="#193b55">М 1:1</text>
+<path d="M320 18 L420 18" fill="none" stroke="#193b55" stroke-width="0.22"/>
+<path d="M320 15 L320 21" fill="none" stroke="#193b55" stroke-width="0.22"/>
+<path d="M420 15 L420 21" fill="none" stroke="#193b55" stroke-width="0.22"/>
+<text x="370" y="14" font-family="Arial" text-anchor="middle" font-size="3" fill="#193b55">Контроль 100 мм</text>
+<rect x="29" y="46" width="160" height="108" stroke="#006b6b" fill="none" stroke-width=".25" stroke-dasharray="2,1"/>
+<text x="109.0" y="96.0" font-family="Arial" text-anchor="middle" font-size="5" fill="#006b6b">PCB1   /   Питание</text>
+<text x="109.0" y="105.0" font-family="Arial" text-anchor="middle" font-size="3.2" fill="#006b6b">160 × 108 мм</text>
+<rect x="217" y="62" width="218" height="106" stroke="#006b6b" fill="none" stroke-width=".25" stroke-dasharray="2,1"/>
+<text x="326.0" y="111.0" font-family="Arial" text-anchor="middle" font-size="5" fill="#006b6b">PCB2   /   Измерители и STM32</text>
+<text x="326.0" y="120.0" font-family="Arial" text-anchor="middle" font-size="3.2" fill="#006b6b">218 × 106 мм</text>
+<rect x="130" y="188" width="200" height="94" stroke="#a84c25" fill="none" stroke-width=".25" stroke-dasharray="2,1"/>
+<text x="230.0" y="231.0" font-family="Arial" text-anchor="middle" font-size="5" fill="#a84c25">PCB4   /   Коммутация</text>
+<text x="230.0" y="240.0" font-family="Arial" text-anchor="middle" font-size="3.2" fill="#a84c25">200 × 94 мм</text>
+<circle cx="35" cy="52" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M31.6 52 L38.4 52" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M35 48.6 L35 55.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="42" y="53" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H1</text>
+<circle cx="183" cy="52" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M179.6 52 L186.4 52" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M183 48.6 L183 55.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="176" y="53" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H2</text>
+<circle cx="35" cy="148" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M31.6 148 L38.4 148" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M35 144.6 L35 151.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="42" y="149" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H3</text>
+<circle cx="183" cy="148" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M179.6 148 L186.4 148" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M183 144.6 L183 151.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="176" y="149" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H4</text>
+<circle cx="222" cy="67" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M218.6 67 L225.4 67" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M222 63.6 L222 70.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="229" y="68" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H1</text>
+<circle cx="349" cy="67" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M345.6 67 L352.4 67" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M349 63.6 L349 70.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="356" y="68" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H2</text>
+<circle cx="430" cy="67" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M426.6 67 L433.4 67" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M430 63.6 L430 70.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="423" y="68" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H3</text>
+<circle cx="222" cy="163" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M218.6 163 L225.4 163" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M222 159.6 L222 166.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="229" y="164" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H4</text>
+<circle cx="347" cy="163" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M343.6 163 L350.4 163" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M347 159.6 L347 166.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="354" y="164" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H5</text>
+<circle cx="430" cy="163" r="1.6" stroke="#006b6b" stroke-width=".2" fill="none"/>
+<path d="M426.6 163 L433.4 163" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<path d="M430 159.6 L430 166.4" fill="none" stroke="#006b6b" stroke-width="0.22"/>
+<text x="423" y="164" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#006b6b">H6</text>
+<circle cx="136" cy="194" r="1.6" stroke="#a84c25" stroke-width=".2" fill="none"/>
+<path d="M132.6 194 L139.4 194" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<path d="M136 190.6 L136 197.4" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<text x="143" y="195" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#a84c25">H1</text>
+<circle cx="231" cy="194" r="1.6" stroke="#a84c25" stroke-width=".2" fill="none"/>
+<path d="M227.6 194 L234.4 194" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<path d="M231 190.6 L231 197.4" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<text x="238" y="195" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#a84c25">H2</text>
+<circle cx="324" cy="194" r="1.6" stroke="#a84c25" stroke-width=".2" fill="none"/>
+<path d="M320.6 194 L327.4 194" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<path d="M324 190.6 L324 197.4" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<text x="317" y="195" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#a84c25">H3</text>
+<circle cx="136" cy="276" r="1.6" stroke="#a84c25" stroke-width=".2" fill="none"/>
+<path d="M132.6 276 L139.4 276" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<path d="M136 272.6 L136 279.4" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<text x="143" y="277" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#a84c25">H4</text>
+<circle cx="222" cy="276" r="1.6" stroke="#a84c25" stroke-width=".2" fill="none"/>
+<path d="M218.6 276 L225.4 276" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<path d="M222 272.6 L222 279.4" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<text x="229" y="277" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#a84c25">H5</text>
+<circle cx="324" cy="276" r="1.6" stroke="#a84c25" stroke-width=".2" fill="none"/>
+<path d="M320.6 276 L327.4 276" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<path d="M324 272.6 L324 279.4" fill="none" stroke="#a84c25" stroke-width="0.22"/>
+<text x="317" y="277" font-family="Arial" text-anchor="middle" font-size="2.9" fill="#a84c25">H6</text>
+<text x="15" y="206" font-family="Arial" text-anchor="start" font-size="4.3" fill="#a84c25">Добавить 6 отверстий Ø3,2</text>
+<text x="15" y="215" font-family="Arial" text-anchor="start" font-size="3.5" fill="#193b55">под стойки PCB4 высотой 8 мм.</text>
+<text x="15" y="229" font-family="Arial" text-anchor="start" font-size="3.5" fill="#006b6b">10 отверстий PCB1 и PCB2</text>
+<text x="15" y="236" font-family="Arial" text-anchor="start" font-size="3.5" fill="#006b6b">сохранены из редакции 12.</text>
+<text x="344" y="211" font-family="Arial" text-anchor="start" font-size="4" fill="#193b55">Начало координат</text>
+<text x="344" y="219" font-family="Arial" text-anchor="start" font-size="3.5" fill="#193b55">в левом переднем углу.</text>
+<text x="344" y="231" font-family="Arial" text-anchor="start" font-size="3.5" fill="#193b55">X вправо, Y к задней стенке.</text>
+<text x="230" y="294" font-family="Arial" text-anchor="middle" font-size="3.6" fill="#193b55">ПЕРЕДНЯЯ СТЕНКА    /    ОПЕРАТОР</text>
+<text x="9" y="293" font-family="Arial" text-anchor="middle" font-size="3.2" fill="#193b55">0, 0</text>
+</svg>

@@ -1,0 +1,80 @@
+"""Формирует только проект вставки. Перезапись после ручной правки нежелательна."""
+import draw
+from draw import *
+draw.counter=8000
+draw.doc=uid()
+out=root/'Insert'
+out.mkdir(exist_ok=True)
+sym('Lead','XP',circ(-1,0,1),[('PLUG',3,0,180,3)])
+g=circ(-6,0,.7)+path((-5.3,0),(6.3,-14))
+for i,y in enumerate((-14,0,14),1):
+    g+=circ(7,y,.7)+st(7,y-2.7,str(i),1.5)
+sym('Select','SA',g,[('COM',-10,0,0,3.3),('SI',11,-14,180,3.3),('GE',11,0,180,3.3),('Z',11,14,180,3.3)])
+# Коммутируются только выводы стабилитрона. Показано прямое включение.
+g=path((-13,-9),(-11,-9),(-11,-12),(-6,-12))+path((-11,-9),(-11,12),(-6,12))
+g+=path((-13,9),(-9,9),(-9,6),(-6,6))+path((-9,9),(-9,-6),(-6,-6))
+g+=circ(-11,-9,.35)+circ(-9,9,.35)
+for y in (-9,9):
+    g+=circ(-5.3,y-3,.7)+circ(-5.3,y+3,.7)+circ(6,y,.7)+path((5.3,y),(-4.6,y-3))
+for y in range(-10,8,2):g+=path((0,y),(0,y+1))
+sym('Reverse','SA',g,[('H',-16,-9,0,3),('L',-16,9,0,3),('A',11,-9,180,4.3),('K',11,9,180,4.3)])
+sym('Diode','VD',path((-3,-3),(3,0),(-3,3),(-3,-3))+path((3,-3),(3,3))+path((-3,0),(3,0)),
+    [('A',-8,0,0,5),('K',8,0,180,5)])
+sym('Zener','VD',path((-3,-3),(0,3),(3,-3),(-3,-3))+path((-4,2),(-3,3),(3,3),(4,4))+path((0,-3),(0,3)),
+    [('A',0,-7,270,4),('K',0,7,90,4)])
+
+text(14,15,'Диодная вставка',3.65,navy,True)
+text(14,21,'Лабораторная работа 1     /     Принципиальная схема',1.9)
+text(218,15,'ЭЛЕКТРОНИКА    /    03',2.15,blue,True,'right')
+text(218,21,'К стенду через X11 и X10',1.8,muted,False,'right')
+line(14,26,219,26,navy,.4)
+place('Lead','XP1',22,55,'X11',22,49,'',22,61)
+place('Lead','XP2',22,105,'X10',22,99,'',22,111)
+place('Select','SA1',61,55,'1P3T',53,36,'X PICK',53,40)
+wire((25,55),(51,55))
+label(32,55,'H')
+for i,(y,n,caption,info,model) in enumerate([(41,'SI','Д223','Кремниевый диод','D223_EDU'),(55,'GE','Д9Б','Германиевый диод','D9B_EDU')],1):
+    wire((72,y),(148,y))
+    label(80,y,n)
+    text(95,y-3,info,1.9,blue)
+    place('Diode','VD'+str(i),156,y,caption,156,y-5.7,'D '+model,156,y+5.6)
+    wire((164,y),(202,y))
+wire((202,41),(202,55),(202,105),(101,105),(25,105))
+dot(202,55)
+label(32,105,'L')
+wire((72,69),(84,69),(84,75),(101,75))
+label(78,69,'Z')
+place('Reverse','SA2',117,84,'2P2T',117,65,'X FLIP',117,69)
+wire((101,93),(101,105))
+dot(101,105)
+wire((128,75),(178,75),(178,77))
+wire((128,93),(178,93),(178,91))
+label(137,75,'ZA')
+label(137,93,'ZK')
+place('Zener','VD3',178,84,'Д814Д',171,82,'D D814D_EDU',171,86,'right')
+text(144,69,'Стабилитрон',1.9,blue)
+text(183,79,'А',1.65,blue)
+text(183,90,'К',1.65,blue)
+text(182,33,'К A2 через X10',1.7)
+text(30,81,'SA1   /   Выбор образца',1.85,navy,True)
+text(30,87,'SA2   /   Полярность VD3',1.85,navy,True)
+text(134,100,'Показано прямое включение VD3.',1.74)
+line(14,115,219,115,navy,.35)
+text(15,121,'Режимы    /    lab = 1',1.95,navy,True)
+text(15,127,'dut = 1    Д223       •       dut = 2    Д9Б',1.75)
+text(15,133,'dut = 3    Д814Д, прямо       •       dut = 4    Д814Д, обратно',1.75)
+text(15,139,'Переключать при отключённом E2. Контакты с разрывом до замыкания.',1.68)
+text(15,145,'На стенде оставить R1 = 1 кОм, JP1 и JP2. Убрать нагрузку R2.',1.68)
+text(15,151,'Предел тока E2 — 10 мА. Обратная полярность доступна только для VD3.',1.68,blue)
+header=f'''(kicad_sch (version 20250114) (generator "stand") (uuid "{draw.doc}") (paper "A4")
+(title_block (title "Диодная вставка   /   X11, X10") (rev "03") (company "Электроника")
+(comment 1 "Переключатели SA1 и SA2") (comment 2 "Лабораторная работа 1"))
+'''
+symbols='\n'.join(v.replace('(symbol "'+k+'"','(symbol "Insert:'+k+'"',1) for k,v in lib.items())
+sch=header+'(lib_symbols\n'+symbols+')\n'+'\n'.join(sheet)+'\n(sheet_instances (path "/" (page "1"))) (embedded_fonts no))\n'
+def physical(s):
+    return s.replace('(in_bom no)','(in_bom yes)').replace('(on_board no)','(on_board yes)')
+(out/'Insert.kicad_sch').write_text(physical(sch.replace('lib_id "Stand:', 'lib_id "Insert:').replace('project "Stand"','project "Insert"')),'utf8')
+(out/'Insert.kicad_sym').write_text(physical('(kicad_symbol_lib (version 20241209) (generator "stand")\n'+'\n'.join(lib.values())+')\n'),'utf8')
+(out/'sym-lib-table').write_text('(sym_lib_table (version 7) (lib (name "Insert")(type "KiCad")(uri "$'+'{KIPRJMOD}/Insert.kicad_sym")(options "")(descr "")))\n')
+(out/'Insert.kicad_pro').write_text(json.dumps({'meta':{'filename':'Insert.kicad_pro','version':1},'sheets':[[draw.doc,'Insert']]},indent=2)+'\n','utf8')

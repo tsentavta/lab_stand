@@ -1,0 +1,30 @@
+.title KiCad schematic
+.param lab=5 pol=-1 dut=1
+.param u_e1=0 u_e2=4
+.param i_e1=10m i_e2=10m
+.temp 25
+.options itl1=400 gmin=1e-11
+.param fet=1 rgtest=1Meg rdtest=2k
+.include "FET/fet.lib"
+.param rtest=1500
+.include "Insert/insert.lib"
+.param bjt=1 rev5=0
+.include "BJT/bjt.lib"
+.op
+.include "stand.lib"
+XA4 /GATE /DRAIN /SOURCE FET_BOARD
+XA1 /F_P /DRAIN IMETER
+XV1 /E1_P /E1_N VMETER
+XE1 /E1_P /E1_N CH1
+XS1 /E1_P /E1_N /GATE /SOURCE POLAR
+XV2 /V2_P /V2_N VMETER
+XS3 /V2_P /V2_N /F_P /D_P /SOURCE /SENSE SELECT2
+XE2 /E2_P /E2_N CH2
+XS2 /E2_P /E2_N /F_P /D_P /SOURCE /D_N SELECT2
+XA2 /KAT /SENSE IMETER
+XA3 /ANOD /KAT INSERT
+XA5 /ANOD /KAT BJT_BOARD
+RJP2 /R_RET /D_N 1m
+RJP1 /ANOD /D_P 1m
+R1 /SENSE /R_RET 1k
+.end

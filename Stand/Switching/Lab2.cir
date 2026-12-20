@@ -1,0 +1,132 @@
+.title KiCad schematic
+.param lab=2 pol=-1 dut=1
+.param u_e1=0 u_e2=4
+.param i_e1=10m i_e2=10m
+.temp 25
+.options itl1=400 gmin=1e-11
+.param fet=1 rgtest=1Meg rdtest=2k
+.include "FET/fet.lib"
+.param rtest=1500
+.include "Insert/insert.lib"
+.param bjt=1 rev5=0
+.include "BJT/bjt.lib"
+.op
+.include "stand.lib"
+.options itl1=500 reltol=1e-6 abstol=1e-12 vntol=1e-8
+* Power secondary circuits with the external range contact removed
+* Secondary E1. Floating supply with a numerical DC reference.
+Vh1 h1 net__ps1_com_ 15.0
+Vl1 net__ps1_com_ l1 15.0
+Rref1 l1 0 100G
+R101 h1 ref1 15000
+R102 net__u103_out_ reg1 24.9
+R103 net__u103_set_ net__r103_pad2_ 22100
+R104 net__u103_set_ net__jp101_pad1_ 6190
+R105 net__rv102_w_ e1_n 2200000
+R106 net__rv102_w_ net__u104_in__ 4700
+R107 e1_n fb1 100000
+R108 fb1 reg1 300000
+R111 net__u104_out_ net__d101_k_ 33
+R112 net__sw101_off_ e1_n 100
+C103 h1 net__ps1_com_ 4.7e-06
+C104 net__ps1_com_ l1 4.7e-06
+C105 ref1 e1_n 1e-07
+C106 e1_n l1 1e-07
+C107 h1 l1 1e-07
+C108 net__u104_in__ e1_n 1e-06
+C109 fb1 net__u104_out_ 4.7e-11
+C110 h1 l1 1e-07
+C111 reg1 e1_n 1e-09
+BD101 reg1 net__d101_k_ I=max(0,(v(reg1,net__d101_k_)-.7)/5)
+BD102 e1_n e1_p I=max(0,(v(e1_n,e1_p)-.7)/5)
+Vz11 ref1 e1_n 2.5
+Vz12 e1_n l1 2.048
+Iset1 h1 net__u103_set_ 10u
+Ecs1 net__u103_out_ h1 net__u103_set_ h1 1
+Rcal1 net__r103_pad2_ reg1 2277.1
+Rlow1 net__jp101_pad1_ reg1 1T
+Rpot1a e1_n net__rv102_w_ 1000.0
+Rpot1b net__rv102_w_ ref1 9000.0
+Bamp1 oa1 l1 V=min(29.8,1e6*v(net__u104_in__,fb1))
+Ro1 oa1 net__u104_out_ 10
+Iq1 h1 l1 1m
+Rsw11 e1_p reg1 10m
+Rsw13 e1_p net__sw101_off_ 1T
+* Secondary E2. Floating supply with a numerical DC reference.
+Vh2 h2 net__ps2_com_ 15.0
+Vl2 net__ps2_com_ l2 15.0
+Rref2 l2 0 1Meg
+R201 h2 ref2 15000
+R202 net__u203_out_ reg2 24.9
+R203 net__u203_set_ net__r203_pad2_ 22100
+R204 net__u203_set_ net__jp201_pad1_ 6190
+R205 net__rv202_w_ e2_n 2200000
+R206 net__rv202_w_ net__u204_in__ 4700
+R207 e2_n fb2 100000
+R208 fb2 reg2 300000
+R209 fb2 net__j4_pad1_ 100000
+R210 fb2 net__j4_pad1_ 100000
+R211 net__u204_out_ net__d201_k_ 33
+R212 net__sw201_off_ e2_n 100
+C203 h2 net__ps2_com_ 4.7e-06
+C204 net__ps2_com_ l2 4.7e-06
+C205 ref2 e2_n 1e-07
+C206 e2_n l2 1e-07
+C207 h2 l2 1e-07
+C208 net__u204_in__ e2_n 1e-06
+C209 fb2 net__u204_out_ 4.7e-11
+C210 h2 l2 1e-07
+C211 reg2 e2_n 1e-09
+BD201 reg2 net__d201_k_ I=max(0,(v(reg2,net__d201_k_)-.7)/5)
+BD202 e2_n e2_p I=max(0,(v(e2_n,e2_p)-.7)/5)
+Vz21 ref2 e2_n 2.5
+Vz22 e2_n l2 2.048
+Iset2 h2 net__u203_set_ 10u
+Ecs2 net__u203_out_ h2 net__u203_set_ h2 1
+Rcal2 net__r203_pad2_ reg2 2277.1
+Rlow2 net__jp201_pad1_ reg2 1T
+Rpot2a e2_n net__rv202_w_ 10000.0
+Rpot2b net__rv202_w_ ref2 0.001
+Bamp2 oa2 l2 V=min(29.8,1e6*v(net__u204_in__,fb2))
+Ro2 oa2 net__u204_out_ 10
+Iq2 h2 l2 1m
+Rsw21 e2_p reg2 10m
+Rsw23 e2_p net__sw201_off_ 1T
+RW1_1 e1_p /E1_P 1m
+RW1_2 e1_n /E1_N 1m
+RW2_1 e2_p /E2_P 1m
+RW2_2 e2_n /E2_N 1m
+RW3_1 net__j4_pad1_ /RANGE 1m
+RW3_2 e2_n /RNG_N 1m
+* Break-before-make switches, steady state only
+Vlogic VDD /DGND 3.3
+Rlogic /DGND 0 1Meg
+Rpull2 VDD /NEG 10k
+Rpull3 VDD /FET 10k
+Rpull4 VDD /LAB5 10k
+RS1_C1 /G_SEL /E1_N 0.05
+RS1_C2 /S_SEL /E1_P 0.05
+RS1_C3 /DGND /NEG 0.05
+RS2_C1 /E2_P /F_P 0.05
+RS2_C2 /E2_N /SOURCE 0.05
+RS3_C1 /V2_P /F_P 0.05
+RS3_C2 /V2_N /SOURCE 0.05
+RS3_C3 /PARK /SENSE 0.05
+RS4_C1 /GATE /G_SEL 0.05
+RS4_C2 /SOURCE /S_SEL 0.05
+RS4_C3 /DGND /FET 0.05
+R5 /PARK /E2_N 10k
+R6 /G_OFF /SOURCE 100k
+XV1 /E1_P /E1_N VMETER
+XV2 /V2_P /V2_N VMETER
+XA1 /F_P /DRAIN IMETER
+XA2 /KAT /SENSE IMETER
+RPJP1 /D_P /ANOD 1T
+RPJP2 /R_RET /D_N 1T
+RPR1 /SENSE /R_RET 1T
+XA4 /GATE /DRAIN /SOURCE FET_BOARD
+Rempty1 /ANOD /SENSE 1G
+Rempty2 /D_P /SENSE 1G
+Rempty3 /R_RET /SENSE 1G
+Rempty4 /D_N /SENSE 1G
+.end

@@ -1,0 +1,20 @@
+﻿Панель;Цепь панели;Блок;Разъём блока;Цепь блока
+J1.1;E1_P;Power;J2.1;E1_P
+J1.2;E1_N;Power;J2.2;E1_N
+J2.1;E2_P;Power;J3.1;E2_P
+J2.2;E2_N;Power;J3.2;E2_N
+J3.1;RANGE;Power;J4.1;Net-(J4-Pad1)
+J3.2;RNG_N;Power;J4.2;E2_N
+J4.1;DGND;Readout;J2.1;DGND
+J4.2;NEG;Readout;J2.2;NEG
+J4.3;FET;Readout;J2.3;FET
+J4.4;LAB5;Readout;J2.4;LAB5
+J5.1;E1_P;Readout;J3.1;V1P
+J5.2;E1_N;Readout;J3.2;V1N
+J6.1;V2_P;Readout;J4.1;V2P
+J6.2;V2_N;Readout;J4.2;V2N
+J7.1;F_P;Readout;J5.1;I1P
+J7.2;DRAIN;Readout;J5.2;I1N
+J8.1;KAT;Readout;J6.1;I2P
+J8.2;SENSE;Readout;J6.2;I2N
+J9.1;E2_N;Readout;J7.1;IGND

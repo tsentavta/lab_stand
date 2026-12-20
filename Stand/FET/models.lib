@@ -1,0 +1,23 @@
+* Учебные аппроксимации при 25 C. Не заводские модели.
+.subckt PICK_FET G G1 G2 G3 D D1 D2 D3
+Rg1 G G1 {fet==1 ? 10m : 1T}
+Rg2 G G2 {fet==2 ? 10m : 1T}
+Rg3 G G3 {fet==3 ? 10m : 1T}
+Rd1 D D1 {fet==1 ? 10m : 1T}
+Rd2 D D2 {fet==2 ? 10m : 1T}
+Rd3 D D3 {fet==3 ? 10m : 1T}
+.ends PICK_FET
+
+.subckt J303 D G S
+Jch D G S KP303_EDU
+.model KP303_EDU NJF(VTO=-2.5 BETA=0.8m LAMBDA=.018 IS=1e-14 TNOM=25)
+.ends J303
+.subckt M305 D G S
+Mch D G S S KP305_EDU L=1u W=1u
+.model KP305_EDU NMOS(LEVEL=1 VTO=-2 KP=1m LAMBDA=.015 TNOM=25)
+.ends M305
+.subckt M7000 D G S
+Mch D G S S N7000_EDU L=1u W=1u
+.model N7000_EDU NMOS(LEVEL=1 VTO=1.95 KP=90m LAMBDA=.015 TNOM=25)
+.ends M7000
+

@@ -1,0 +1,59 @@
+* Учебный стенд. Статические модели для ngspice. Только анализ рабочей точки.
+* Ток источника минус ток параллельного регулятора. В режиме CV
+* напряжение падает на 1 мОм, при перегрузке остаётся заданный ток.
+.subckt PSU p n params: setv=0 imax=10m
+* При начальном V(p,raw)=0 решатель начинает с линейного участка CV.
+Vref raw n dc {setv}
+Icap raw p dc {imax}
+Bsh p raw I=max(0,v(p,raw)*1000+{imax})
+Rleak p n 1T
+.ends PSU
+
+* Резисторы к узлу 0 задают только численную опору для плавающих цепей.
+.subckt CH1 p n
+* В положении КП303 не подаём прямое смещение даже при ручной правке pol.
+Xcv p n PSU setv={lab==2 && fet==1 && pol>=0 ? 0 : min(10,max(0,u_e1))}
++ imax={max(0,i_e1)}
+Rref n 0 100G
+.ends CH1
+.subckt CH2 p n
+* V2 при низком напряжении отдаёт в ветвь до 0,5 мкА. Запас ограничивает ток образца.
+Xcv p n PSU setv={min((lab==2 ? 10 : 25),max(0,u_e2))}
++ imax={max(0,(lab==5 && bjt>0 ? min(i_e2,10m)-0.5u : (lab==2 && fet>0 ? i_e2-0.5u : (lab==1 && dut>0 ? min(i_e2,9.9995m) : i_e2))))}
+Rref n 0 1Meg
+.ends CH2
+
+* При знаке -1 затвор подключён к минусу E1. В режиме диода оба полюса разомкнуты.
+.subckt POLAR pos neg g s
+Rng neg g {lab==2 && pol<0 ? 1m : 1T}
+Rps pos s {lab==2 && pol<0 ? 1m : 1T}
+Rpg pos g {lab==2 && pol>=0 ? 1m : 1T}
+Rns neg s {lab==2 && pol>=0 ? 1m : 1T}
+.ends POLAR
+
+* Два полюса с общей уставкой lab для силовой и измерительной цепей.
+.subckt SELECT2 cp cn fp dp fn dn
+Rpf cp fp {lab==2 ? 1m : 1T}
+Rpd cp dp {lab==2 ? 1T : 1m}
+Rnf cn fn {lab==2 ? 1m : 1T}
+Rnd cn dn {lab==2 ? 1T : 1m}
+.ends SELECT2
+
+* Входные цепи OPA2333 и ADS1115. Оба делителя смещены от нуля.
+* Питание каждого вольтметра отсчитывается от его собственного вывода n.
+.subckt VMETER p n
+Vaux supply n 5
+Rhi p ap 1Meg
+Rbias supply ap 1Meg
+Rlo ap n 125k
+Rzero n an 1Meg
+Rbias2 supply an 1Meg
+Rlo2 an n 125k
+Ebuf read 0 ap an 10
+.ends VMETER
+
+* Шунт INA228. Сигнал read численно равен току в мА.
+.subckt IMETER p n
+Rsh p n 0.5
+Ebuf read 0 p n 2000
+.ends IMETER

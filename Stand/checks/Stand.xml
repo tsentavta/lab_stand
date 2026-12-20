@@ -1,0 +1,1065 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\Stand.kicad_sch</source>
+    <date>2026-12-15T10:00:40</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Стенд для исследования полупроводниковых приборов</title>
+        <company>Электроника    /    Лабораторный практикум</company>
+        <rev>05</rev>
+        <date/>
+        <source>Stand.kicad_sch</source>
+        <comment number="1" value="Общая схема   •   Два независимых канала питания"/>
+        <comment number="2" value="Модель DC    /    Вставки A3, A4 и A5"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="A1">
+      <value>mA1</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="IMETER" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Ammeter" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;IMETER&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee440c8a-ff99-51fe-8529-bc8c84e21eb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="A2">
+      <value>mA2</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="IMETER" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="AmmeterL" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;IMETER&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a32627ef-1fe1-5c05-b03b-6b21d70c2f24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="A3">
+      <value>Вставка</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="INSERT" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Insert" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;INSERT&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ed70187-ca38-58e2-b966-43f782b384a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="A4">
+      <value>Вставка</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="FET_BOARD" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="FetBoard" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;FET_BOARD&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>223765d1-f2c9-5a1e-81a1-f87644208d2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="A5">
+      <value>Вставка</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="BJT_BOARD" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Matrix" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;BJT_BOARD&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>970e4537-cf74-5fd7-b59d-7b4764d8cb84</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="E1">
+      <value>0…10 В</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="CH1" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Source" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;CH1&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8e9c00b-fa45-5740-9a2c-931a4bd62a00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="E2">
+      <value>0…25 В</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="CH2" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Source" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;CH2&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4641a7e7-589d-51b2-bf8c-ad45e7034dfd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>Замкнута</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="R" model="1m" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Link" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;R&quot; model=&quot;1m&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58bbbb09-9f51-5223-8938-d6ac1ae5923b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP2">
+      <value>Замкнута</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="R" model="1m" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="LinkV" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;R&quot; model=&quot;1m&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6d16837-9036-53e8-9f5a-ed7ff98cd9fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1 кОм</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="R" model="1k" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="ResistorH" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;R&quot; model=&quot;1k&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f40871e2-d930-58e7-9fa1-319d83861d29</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S1">
+      <value>Полярность</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="POLAR" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Reverse" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;POLAR&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4bd7cdb-9f89-5bd3-96fe-45188928269b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S2">
+      <value>Режим</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="SELECT2" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4 5=5 6=6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Route" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;SELECT2&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4 5=5 6=6"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c711e8f4-0d44-5495-8cc6-529452409032</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S3">
+      <value>Режим</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="SELECT2" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4 5=5 6=6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Route" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;SELECT2&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4 5=5 6=6"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8d47cf0-7c9d-50c0-965b-fe01da3e8bec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="V1">
+      <value>Вход</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="VMETER" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Voltmeter" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;VMETER&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aac6f8c6-0b88-5628-b268-d74ff23baced</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="V2">
+      <value>Выход</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="VMETER" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Voltmeter" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;VMETER&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e4e0a26-ccc1-50e5-88c3-3a751690940b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X1">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b9ad2ab-e32f-5348-af63-1b8117173153</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X2">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7186d578-6f1e-5526-8997-501d3b9c49c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X3">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="SocketB" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14bef7d6-5175-5595-9a0c-ae67f4fc92d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X10">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46005baa-9ed3-51db-930d-f63b4568a0c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X11">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="SocketB" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00cc965e-cd18-58da-9b62-37fc01b26401</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X12">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="SocketB" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8cc3f303-2d6b-5ae2-94a5-04fcb7552bc3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X13">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="SocketB" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69746f42-1710-51fd-a38a-83ec32a15079</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X14">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="SocketB" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51a84a74-4a79-540d-a831-47a85050aaf7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X15">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9896282-9031-561d-8a9d-f4364a82a010</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X16">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c977e1ae-e34c-5ec5-8330-90c083592b1a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X17">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67df0c13-8674-5022-98c2-7bce2865ba92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X18">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33e0d4ec-784f-51ea-886a-0f88ef159ba7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X19">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="Socket" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e20cf8c-7dad-54fe-90ae-b056d1e011f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X20">
+      <value>Гнездо</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Stand" part="SocketB" description=""/>
+      <property name="Sheetname" value="Stand"/>
+      <property name="Sheetfile" value="Stand.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ac8cf1b-66a8-5eff-8716-d252951246ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Stand" part="Ammeter">
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">Ammeter</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="AmmeterL">
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">AmmeterL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="FetBoard">
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">FetBoard</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="X1" type="passive"/>
+        <pin num="2" name="X2" type="passive"/>
+        <pin num="3" name="X3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Insert">
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">Insert</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="X11" type="passive"/>
+        <pin num="2" name="X10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Link">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Link</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="LinkV">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">LinkV</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Matrix">
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">Matrix</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="X11" type="passive"/>
+        <pin num="2" name="X10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="ResistorH">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">ResistorH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Reverse">
+      <fields>
+        <field name="Reference">S</field>
+        <field name="Value">Reverse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="E1+" type="passive"/>
+        <pin num="2" name="E1-" type="passive"/>
+        <pin num="3" name="G" type="passive"/>
+        <pin num="4" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Route">
+      <fields>
+        <field name="Reference">S</field>
+        <field name="Value">Route</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+        <pin num="3" name="F+" type="passive"/>
+        <pin num="4" name="D+" type="passive"/>
+        <pin num="5" name="F-" type="passive"/>
+        <pin num="6" name="D-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Socket">
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">Socket</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="SocketB">
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">SocketB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Source">
+      <fields>
+        <field name="Reference">E</field>
+        <field name="Value">Source</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Stand" part="Voltmeter">
+      <fields>
+        <field name="Reference">V</field>
+        <field name="Value">Voltmeter</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Stand">
+      <uri>${KIPRJMOD}/Stand.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ANOD" class="Default">
+      <node ref="A3" pin="1" pinfunction="X11_1" pintype="passive"/>
+      <node ref="A5" pin="1" pinfunction="X11_1" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X13" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/DRAIN" class="Default">
+      <node ref="A1" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="A4" pin="2" pinfunction="X2_2" pintype="passive"/>
+      <node ref="X2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/D_N" class="Default">
+      <node ref="JP2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S2" pin="6" pinfunction="D-_6" pintype="passive"/>
+      <node ref="X20" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/D_P" class="Default">
+      <node ref="JP1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S2" pin="4" pinfunction="D+_4" pintype="passive"/>
+      <node ref="S3" pin="4" pinfunction="D+_4" pintype="passive"/>
+      <node ref="X14" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/E1_N" class="Default">
+      <node ref="E1" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="S1" pin="2" pinfunction="E1-_2" pintype="passive"/>
+      <node ref="V1" pin="2" pinfunction="-_2" pintype="passive"/>
+    </net>
+    <net code="6" name="/E1_P" class="Default">
+      <node ref="E1" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="S1" pin="1" pinfunction="E1+_1" pintype="passive"/>
+      <node ref="V1" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+    <net code="7" name="/E2_N" class="Default">
+      <node ref="E2" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="S2" pin="2" pinfunction="-_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/E2_P" class="Default">
+      <node ref="E2" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="S2" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+    <net code="9" name="/F_P" class="Default">
+      <node ref="A1" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="S2" pin="3" pinfunction="F+_3" pintype="passive"/>
+      <node ref="S3" pin="3" pinfunction="F+_3" pintype="passive"/>
+    </net>
+    <net code="10" name="/GATE" class="Default">
+      <node ref="A4" pin="1" pinfunction="X1_1" pintype="passive"/>
+      <node ref="S1" pin="3" pinfunction="G_3" pintype="passive"/>
+      <node ref="X1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/KAT" class="Default">
+      <node ref="A2" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="A3" pin="2" pinfunction="X10_2" pintype="passive"/>
+      <node ref="A5" pin="2" pinfunction="X10_2" pintype="passive"/>
+      <node ref="X10" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="12" name="/R_RET" class="Default">
+      <node ref="JP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="X17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X19" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="13" name="/SENSE" class="Default">
+      <node ref="A2" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S3" pin="6" pinfunction="D-_6" pintype="passive"/>
+      <node ref="X15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X16" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="/SOURCE" class="Default">
+      <node ref="A4" pin="3" pinfunction="X3_3" pintype="passive"/>
+      <node ref="S1" pin="4" pinfunction="S_4" pintype="passive"/>
+      <node ref="S2" pin="5" pinfunction="F-_5" pintype="passive"/>
+      <node ref="S3" pin="5" pinfunction="F-_5" pintype="passive"/>
+      <node ref="X3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="15" name="/V2_N" class="Default">
+      <node ref="S3" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="V2" pin="2" pinfunction="-_2" pintype="passive"/>
+    </net>
+    <net code="16" name="/V2_P" class="Default">
+      <node ref="S3" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="V2" pin="1" pinfunction="+_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

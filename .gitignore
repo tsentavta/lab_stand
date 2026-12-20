@@ -1,0 +1,17 @@
+# Локальные каталоги расчётов, временные файлы и записи сеансов
+/tmp/
+/outputs/
+/Stand/records/
+__pycache__/
+*.py[cod]
+*.inspect.ndjson
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+*.lck
+~$*
+*.FCStd[0-9]*
+*.FCBak
+Thumbs.db
+.DS_Store

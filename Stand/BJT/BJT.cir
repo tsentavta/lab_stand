@@ -1,0 +1,4 @@
+.title KiCad schematic
+XDA1 /P1_2 /P1_2 /BUS /P4 /P5 /BUS /P7 /BUS /BUS /BUS /BUS /P12 unconnected-_DA1-B5-Pad13_ unconnected-_DA1-C5-Pad14_ KR198
+XP2 /PROBE /P7 /P5 /P4 /P1_2 /P12 PATCH
+.end

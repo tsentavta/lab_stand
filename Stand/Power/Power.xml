@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\Power\Power.kicad_sch</source>
+    <date>2026-12-15T10:41:14</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Источники E1 и E2</title>
+        <company>Электроника    /    Питание стенда</company>
+        <rev>06</rev>
+        <date/>
+        <source>Power.kicad_sch</source>
+        <comment number="1" value="Схема электрическая принципиальная"/>
+        <comment number="2" value="Лабораторные работы 1, 2 и 5"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C101">
+      <value>10u</value>
+      <fields>
+        <field name="Описание">10 мкФ, X7R, 16 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="10 мкФ, X7R, 16 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a198da9-9b21-51fd-b331-1166cfcdf3aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d46bd12c-31ce-5533-9bfb-ec5391172524</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>4u7</value>
+      <fields>
+        <field name="Описание">4,7 мкФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="4,7 мкФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b76b1c52-a7d1-5fa5-aada-38725d535785</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C104">
+      <value>4u7</value>
+      <fields>
+        <field name="Описание">4,7 мкФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="4,7 мкФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da9db583-3e49-5aeb-a799-ceeb8a43e12a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C105">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75608a7e-d954-567a-96b8-df8f8e5c3249</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C106">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b562781-4020-511d-91ef-4940f8c39513</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C107">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b77da13-d197-54bf-92c3-2d2fa889b21a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C108">
+      <value>1u</value>
+      <fields>
+        <field name="Описание">1 мкФ, X7R, 16 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="1 мкФ, X7R, 16 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>246868b6-ec21-5148-a9e1-a79a3d8e1a6a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C109">
+      <value>47p</value>
+      <fields>
+        <field name="Описание">47 пФ, C0G, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="CH" description=""/>
+      <property name="Описание" value="47 пФ, C0G, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ffc1015-4a74-585f-a08d-8785c1f06813</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C110">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9d8fa07-6606-5e94-906c-81817f120463</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C111">
+      <value>1n</value>
+      <fields>
+        <field name="Описание">1 нФ, C0G, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="1 нФ, C0G, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1df6642f-9094-5037-8256-a7461b4c0296</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C201">
+      <value>10u</value>
+      <fields>
+        <field name="Описание">10 мкФ, X7R, 16 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="10 мкФ, X7R, 16 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89c99e7a-5493-51e1-9e93-a887a10019a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C202">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f0971f7-aac4-59bb-a7a5-e5ff7bb89c1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C203">
+      <value>4u7</value>
+      <fields>
+        <field name="Описание">4,7 мкФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="4,7 мкФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41fb9fe2-8121-5b3a-aeea-ab0456f9a46a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C204">
+      <value>4u7</value>
+      <fields>
+        <field name="Описание">4,7 мкФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="4,7 мкФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1583ee8-1499-5f60-bc2b-e2503a864fe8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C205">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c497438-7d8e-533f-bf6e-a71d92b4490b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C206">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e51b212-e2b2-5cb8-ab7d-a7174b20641c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C207">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e012d35-da81-5d40-96be-fd013c488056</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C208">
+      <value>1u</value>
+      <fields>
+        <field name="Описание">1 мкФ, X7R, 16 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="1 мкФ, X7R, 16 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e40d301-3517-5cf5-aa82-24cea36979ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C209">
+      <value>47p</value>
+      <fields>
+        <field name="Описание">47 пФ, C0G, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="CH" description=""/>
+      <property name="Описание" value="47 пФ, C0G, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>417bccba-6979-552a-9d8d-97e909f02a31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C210">
+      <value>100n</value>
+      <fields>
+        <field name="Описание">100 нФ, X7R, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="100 нФ, X7R, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb97a48b-fd0d-5c85-a260-7a4b33a56e90</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C211">
+      <value>1n</value>
+      <fields>
+        <field name="Описание">1 нФ, C0G, 50 В</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="C" description=""/>
+      <property name="Описание" value="1 нФ, C0G, 50 В"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9be8ab91-f464-50bc-bb3d-4be6449aa091</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D101">
+      <value>1N4148</value>
+      <fields>
+        <field name="Описание">Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Dh" description=""/>
+      <property name="Описание" value="Vishay 1N4148, DO-35. Полоса на корпусе — катод (1)."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d73e73b-cc51-57a9-8918-9cb1efde46e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D102">
+      <value>1N4148</value>
+      <fields>
+        <field name="Описание">Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Dv" description=""/>
+      <property name="Описание" value="Vishay 1N4148, DO-35. Полоса на корпусе — катод (1)."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e47aeec0-17aa-5430-925e-1a1bd3f4d95c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D201">
+      <value>1N4148</value>
+      <fields>
+        <field name="Описание">Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Dh" description=""/>
+      <property name="Описание" value="Vishay 1N4148, DO-35. Полоса на корпусе — катод (1)."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cbcab268-5d31-5adf-8cbb-cf0afe5be060</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D202">
+      <value>1N4148</value>
+      <fields>
+        <field name="Описание">Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Dv" description=""/>
+      <property name="Описание" value="Vishay 1N4148, DO-35. Полоса на корпусе — катод (1)."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85494924-273d-52bd-bd3b-c9cfe7896ef4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>T500mA</value>
+      <fields>
+        <field name="Описание">Плавкая вставка с задержкой, 500 мА, ≥ 32 В DC, с держателем.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Fuse" description=""/>
+      <property name="Описание" value="Плавкая вставка с задержкой, 500 мА, ≥ 32 В DC, с держателем."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be3ec4c4-beb5-525a-9de2-3db46f838a3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F2">
+      <value>T500mA</value>
+      <fields>
+        <field name="Описание">Плавкая вставка с задержкой, 500 мА, ≥ 32 В DC, с держателем.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Fuse" description=""/>
+      <property name="Описание" value="Плавкая вставка с задержкой, 500 мА, ≥ 32 В DC, с держателем."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b73bc923-849a-5e60-84c8-60b9cb8eeb64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>5V IN</value>
+      <fields>
+        <field name="Описание">Двухконтактный разъём с ключом, шаг 5,08 мм. 1 +5 В, 2 возврат.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Input" description=""/>
+      <property name="Описание" value="Двухконтактный разъём с ключом, шаг 5,08 мм. 1 +5 В, 2 возврат."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>80ac8769-8f35-5f72-a73f-0bbd8e76336a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>E1</value>
+      <fields>
+        <field name="Описание">Двухконтактный выходной разъём 5,08 мм. 1 плюс, 2 плавающий минус.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Output" description=""/>
+      <property name="Описание" value="Двухконтактный выходной разъём 5,08 мм. 1 плюс, 2 плавающий минус."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>29e16377-8d54-5dc0-a3c8-5ef6cb2729c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>E2</value>
+      <fields>
+        <field name="Описание">Двухконтактный выходной разъём 5,08 мм. 1 плюс, 2 плавающий минус.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Output" description=""/>
+      <property name="Описание" value="Двухконтактный выходной разъём 5,08 мм. 1 плюс, 2 плавающий минус."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be3b91e3-af20-55a5-aaa7-370777ed9011</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>S2.3</value>
+      <fields>
+        <field name="Описание">Два контакта изолированной секции переключателя. 1 от R209 и R210, 2 E2_N.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Range" description=""/>
+      <property name="Описание" value="Два контакта изолированной секции переключателя. 1 от R209 и R210, 2 E2_N."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>def5340f-fb99-5f7a-b773-05efae34abc6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP101">
+      <value>LOW</value>
+      <fields>
+        <field name="Описание">Штыревой разъём 1×2 с перемычкой. Снята при настройке 10 мА, установлена для ≈ 2 мА.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Jumper" description=""/>
+      <property name="Описание" value="Штыревой разъём 1×2 с перемычкой. Снята при настройке 10 мА, установлена для ≈ 2 мА."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1522f02-3ed9-5c4a-ab08-cab6e326e2f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP201">
+      <value>LOW</value>
+      <fields>
+        <field name="Описание">Штыревой разъём 1×2 с перемычкой. Снята при настройке 10 мА, установлена для ≈ 2 мА.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Jumper" description=""/>
+      <property name="Описание" value="Штыревой разъём 1×2 с перемычкой. Снята при настройке 10 мА, установлена для ≈ 2 мА."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59fcdd54-3f78-5097-bbeb-39acec8e6708</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PS1">
+      <value>TMR 1-0523</value>
+      <fields>
+        <field name="Описание">TRACO Power, SIP-6, изолированный DC/DC, вход 4,5…9 В, выход ±15 В / ±33 мА.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="TMR" description=""/>
+      <property name="Описание" value="TRACO Power, SIP-6, изолированный DC/DC, вход 4,5…9 В, выход ±15 В / ±33 мА."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9cd33ced-daf6-5205-ac9e-da40a7be480a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PS2">
+      <value>TMR 1-0523</value>
+      <fields>
+        <field name="Описание">TRACO Power, SIP-6, изолированный DC/DC, вход 4,5…9 В, выход ±15 В / ±33 мА.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="TMR" description=""/>
+      <property name="Описание" value="TRACO Power, SIP-6, изолированный DC/DC, вход 4,5…9 В, выход ±15 В / ±33 мА."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6c99aad-b6ca-53a8-8f7e-6eb090a126ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3401A</value>
+      <fields>
+        <field name="Описание">P-MOS, SOT-23. Защита от переполюсовки входа.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="PMOS" description=""/>
+      <property name="Описание" value="P-MOS, SOT-23. Защита от переполюсовки входа."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c2ffd50d-2f9d-5154-adc2-8592e2882e7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>15k</value>
+      <fields>
+        <field name="Описание">1 %, 0,25 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="1 %, 0,25 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>532e08dd-edaa-5ac1-921e-1575c4c7a4da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>24R9</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49966ece-7dea-5ccf-a119-f78acbbdf256</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>22k1</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1516286d-9c7f-5e02-b993-41adeaa345ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>6k19</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d65024f-7937-561c-aa5d-e8f979462622</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R105">
+      <value>2M2</value>
+      <fields>
+        <field name="Описание">1 %, 0,125 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="RVrt" description=""/>
+      <property name="Описание" value="1 %, 0,125 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1651a908-c48d-57a4-b3f7-8f6e3197c3f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R106">
+      <value>4k7</value>
+      <fields>
+        <field name="Описание">1 %, 0,125 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="1 %, 0,125 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30a93ee9-9250-5718-8ead-511e9798c108</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R107">
+      <value>100k</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5dc9f703-b0a7-5d5f-a5d5-7ecd2e614570</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R108">
+      <value>300k</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7866bc1a-8f1a-5660-90bf-2893cdb20bd7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R111">
+      <value>33R</value>
+      <fields>
+        <field name="Описание">1 %, 0,125 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="1 %, 0,125 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ea14b9e-6805-58dd-b64a-2d2d77b7293d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R112">
+      <value>100R</value>
+      <fields>
+        <field name="Описание">1 %, 0,25 Вт, импульсостойкий</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="RVrt" description=""/>
+      <property name="Описание" value="1 %, 0,25 Вт, импульсостойкий"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1745f24-7691-50de-b0bd-8887aeaed3c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>15k</value>
+      <fields>
+        <field name="Описание">1 %, 0,25 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="1 %, 0,25 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb8945a5-6015-5500-8787-239614654ac2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R202">
+      <value>24R9</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b5bdb8b7-9a5b-5702-b7f6-564d5b749aa2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R203">
+      <value>22k1</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d12e6642-25b0-5317-84a8-21179aad4291</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R204">
+      <value>6k19</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf3b5a8f-44cc-5fdb-8a3c-c4bde9fdade1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R205">
+      <value>2M2</value>
+      <fields>
+        <field name="Описание">1 %, 0,125 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="RVrt" description=""/>
+      <property name="Описание" value="1 %, 0,125 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81f87601-8400-573c-9df8-a4843f6971f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R206">
+      <value>4k7</value>
+      <fields>
+        <field name="Описание">1 %, 0,125 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="1 %, 0,125 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03494574-860f-575e-8e99-23f2705ae331</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R207">
+      <value>100k</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2449ab47-538a-5e15-8930-9de9201b7cd4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R208">
+      <value>300k</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>031fde34-f88e-5621-9279-1671d9f1bf63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R209">
+      <value>100k</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>397d0576-c8cd-599a-9bc3-28bf9a6f9454</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R210">
+      <value>100k</value>
+      <fields>
+        <field name="Описание">0,1 %, 0,125 Вт, ≤ 25 ppm/°C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="0,1 %, 0,125 Вт, ≤ 25 ppm/°C"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3765672c-65c8-5331-8d0c-537b49e3bb35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R211">
+      <value>33R</value>
+      <fields>
+        <field name="Описание">1 %, 0,125 Вт</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="R" description=""/>
+      <property name="Описание" value="1 %, 0,125 Вт"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de839ed4-2655-5ca4-b2fa-a2a50c9673ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R212">
+      <value>100R</value>
+      <fields>
+        <field name="Описание">1 %, 0,25 Вт, импульсостойкий</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="RVrt" description=""/>
+      <property name="Описание" value="1 %, 0,25 Вт, импульсостойкий"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dbcbfe09-331c-5243-90ca-cbab5e788347</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV101">
+      <value>5k CAL</value>
+      <fields>
+        <field name="Описание">Bourns 3296W-1-502LF, 5 кОм, подстройка тока. Движок соединён с 3.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Trim" description=""/>
+      <property name="Описание" value="Bourns 3296W-1-502LF, 5 кОм, подстройка тока. Движок соединён с 3."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94645901-4b89-5007-b92e-7d05a914ba8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV102">
+      <value>10k LIN</value>
+      <fields>
+        <field name="Описание">Bourns 3590S-2-103L, 10 оборотов, ручная установка напряжения.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="PanelPot" description=""/>
+      <property name="Описание" value="Bourns 3590S-2-103L, 10 оборотов, ручная установка напряжения."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c19156e4-e4c9-59c9-ab29-b50ca70016fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV201">
+      <value>5k CAL</value>
+      <fields>
+        <field name="Описание">Bourns 3296W-1-502LF, 5 кОм, подстройка тока. Движок соединён с 3.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Trim" description=""/>
+      <property name="Описание" value="Bourns 3296W-1-502LF, 5 кОм, подстройка тока. Движок соединён с 3."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6af65c3f-95bd-51c6-994f-66ba614009d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV202">
+      <value>10k LIN</value>
+      <fields>
+        <field name="Описание">Bourns 3590S-2-103L, 10 оборотов, ручная установка напряжения.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="PanelPot" description=""/>
+      <property name="Описание" value="Bourns 3590S-2-103L, 10 оборотов, ручная установка напряжения."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efa213b9-aa8a-555d-b8fa-102590d4b796</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW101">
+      <value>ON / OFF</value>
+      <fields>
+        <field name="Описание">SPDT, разрыв до замыкания, ≥ 36 В DC / 0,1 А. 2 общий, 1 работа, 3 разряд.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Switch" description=""/>
+      <property name="Описание" value="SPDT, разрыв до замыкания, ≥ 36 В DC / 0,1 А. 2 общий, 1 работа, 3 разряд."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a78852cc-e33d-575c-89f5-73e800d7ec82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW201">
+      <value>ON / OFF</value>
+      <fields>
+        <field name="Описание">SPDT, разрыв до замыкания, ≥ 36 В DC / 0,1 А. 2 общий, 1 работа, 3 разряд.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Switch" description=""/>
+      <property name="Описание" value="SPDT, разрыв до замыкания, ≥ 36 В DC / 0,1 А. 2 общий, 1 работа, 3 разряд."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8761e93b-e137-5388-b0f5-fbf5950b26cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U101">
+      <value>LM4040A-2.5</value>
+      <fields>
+        <field name="Описание">LM4040AIM3-2.5/NOPB, SOT-23. Опора 2,500 В.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Ref" description=""/>
+      <property name="Описание" value="LM4040AIM3-2.5/NOPB, SOT-23. Опора 2,500 В."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02d1d0ba-c86b-51b3-8add-cd5325d90850</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U102">
+      <value>LM4040A-2.0</value>
+      <fields>
+        <field name="Описание">LM4040AIM3-2.0/NOPB, SOT-23. Смещение возврата 2,048 В.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Ref" description=""/>
+      <property name="Описание" value="LM4040AIM3-2.0/NOPB, SOT-23. Смещение возврата 2,048 В."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f95d997a-0529-5e4c-a3da-9fcf7b3b02c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U103">
+      <value>LT3092EST</value>
+      <fields>
+        <field name="Описание">LT3092EST#PBF, SOT-223. Теплоотводящий фланец соединить с выводом 2.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="LT3092" description=""/>
+      <property name="Описание" value="LT3092EST#PBF, SOT-223. Теплоотводящий фланец соединить с выводом 2."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c79c72c8-f7b6-5bd6-9138-37d12e1bdbda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U104">
+      <value>OPA197D</value>
+      <fields>
+        <field name="Описание">OPA197ID, SOIC-8. 1, 5 и 8 свободны.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="OPA" description=""/>
+      <property name="Описание" value="OPA197ID, SOIC-8. 1, 5 и 8 свободны."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25064a50-b1e4-58e1-ab31-208f0078b96d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="7"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="8"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U201">
+      <value>LM4040A-2.5</value>
+      <fields>
+        <field name="Описание">LM4040AIM3-2.5/NOPB, SOT-23. Опора 2,500 В.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Ref" description=""/>
+      <property name="Описание" value="LM4040AIM3-2.5/NOPB, SOT-23. Опора 2,500 В."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>16a9f443-79ef-5c1c-9388-37f6c6aa86af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U202">
+      <value>LM4040A-2.0</value>
+      <fields>
+        <field name="Описание">LM4040AIM3-2.0/NOPB, SOT-23. Смещение возврата 2,048 В.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="Ref" description=""/>
+      <property name="Описание" value="LM4040AIM3-2.0/NOPB, SOT-23. Смещение возврата 2,048 В."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40107a9e-d49b-5dbf-8f4c-f122b09c2275</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U203">
+      <value>LT3092EST</value>
+      <fields>
+        <field name="Описание">LT3092EST#PBF, SOT-223. Теплоотводящий фланец соединить с выводом 2.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="LT3092" description=""/>
+      <property name="Описание" value="LT3092EST#PBF, SOT-223. Теплоотводящий фланец соединить с выводом 2."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df1506db-ecae-5a50-8a7f-177787dc2815</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U204">
+      <value>OPA197D</value>
+      <fields>
+        <field name="Описание">OPA197ID, SOIC-8. 1, 5 и 8 свободны.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Power" part="OPA" description=""/>
+      <property name="Описание" value="OPA197ID, SOIC-8. 1, 5 и 8 свободны."/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdf6cb2c-636d-5b15-9c0c-959f16c9afce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="7"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="8"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Power" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="CH">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Dh">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Dh</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Dv">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Dv</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Fuse">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Input">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Input</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Jumper">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Jumper</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="LT3092">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LT3092</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SET" type="passive"/>
+        <pin num="2" name="OUT" type="output"/>
+        <pin num="3" name="IN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="OPA">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC1" type="passive"/>
+        <pin num="2" name="IN-" type="input"/>
+        <pin num="3" name="IN+" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="NC5" type="passive"/>
+        <pin num="6" name="OUT" type="output"/>
+        <pin num="7" name="V+" type="power_in"/>
+        <pin num="8" name="NC8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Output">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Output</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="PMOS">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">PMOS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="PanelPot">
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">PanelPot</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CCW" type="passive"/>
+        <pin num="2" name="W" type="passive"/>
+        <pin num="3" name="CW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="RVrt">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">RVrt</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Range">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Range</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Ref">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Ref</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+        <pin num="3" name="NC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Switch">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">Switch</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RUN" type="passive"/>
+        <pin num="2" name="COM" type="passive"/>
+        <pin num="3" name="OFF" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="TMR">
+      <fields>
+        <field name="Reference">PS</field>
+        <field name="Value">TMR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN-" type="passive"/>
+        <pin num="2" name="VIN+" type="passive"/>
+        <pin num="4" name="OUT+" type="power_out"/>
+        <pin num="5" name="COM" type="power_out"/>
+        <pin num="6" name="OUT-" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power" part="Trim">
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">Trim</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Power">
+      <uri>${KIPRJMOD}/Power.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/E1_N" class="Default">
+      <node ref="C105" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C106" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C108" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C111" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D102" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R105" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R107" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R112" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV102" pin="1" pinfunction="CCW_1" pintype="passive"/>
+      <node ref="U101" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="U102" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/E1_P" class="Default">
+      <node ref="D102" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW101" pin="2" pinfunction="COM_2" pintype="passive"/>
+    </net>
+    <net code="3" name="/E2_N" class="Default">
+      <node ref="C205" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C206" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C208" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C211" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D202" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R205" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R207" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R212" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV202" pin="1" pinfunction="CCW_1" pintype="passive"/>
+      <node ref="U201" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="U202" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/E2_P" class="Default">
+      <node ref="D202" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW201" pin="2" pinfunction="COM_2" pintype="passive"/>
+    </net>
+    <net code="5" name="/FB1" class="Default">
+      <node ref="C109" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R107" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R108" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U104" pin="2" pinfunction="IN-_2" pintype="input"/>
+    </net>
+    <net code="6" name="/FB2" class="Default">
+      <node ref="C209" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R207" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R208" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R209" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R210" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U204" pin="2" pinfunction="IN-_2" pintype="input"/>
+    </net>
+    <net code="7" name="/H1" class="Default">
+      <node ref="C103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C107" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C110" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS1" pin="4" pinfunction="OUT+_4" pintype="power_out"/>
+      <node ref="R101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U103" pin="3" pinfunction="IN_3" pintype="power_in"/>
+      <node ref="U104" pin="7" pinfunction="V+_7" pintype="power_in"/>
+    </net>
+    <net code="8" name="/H2" class="Default">
+      <node ref="C203" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C207" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C210" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS2" pin="4" pinfunction="OUT+_4" pintype="power_out"/>
+      <node ref="R201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U203" pin="3" pinfunction="IN_3" pintype="power_in"/>
+      <node ref="U204" pin="7" pinfunction="V+_7" pintype="power_in"/>
+    </net>
+    <net code="9" name="/L1" class="Default">
+      <node ref="C104" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C106" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C107" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C110" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS1" pin="6" pinfunction="OUT-_6" pintype="power_out"/>
+      <node ref="U102" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="U104" pin="4" pinfunction="V-_4" pintype="power_in"/>
+    </net>
+    <net code="10" name="/L2" class="Default">
+      <node ref="C204" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C206" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C207" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C210" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS2" pin="6" pinfunction="OUT-_6" pintype="power_out"/>
+      <node ref="U202" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="U204" pin="4" pinfunction="V-_4" pintype="power_in"/>
+    </net>
+    <net code="11" name="/P0" class="Default">
+      <node ref="C101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS1" pin="1" pinfunction="VIN-_1" pintype="passive"/>
+      <node ref="PS2" pin="1" pinfunction="VIN-_1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="passive"/>
+    </net>
+    <net code="12" name="/P5" class="Default">
+      <node ref="F1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+    </net>
+    <net code="13" name="/REF1" class="Default">
+      <node ref="C105" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV102" pin="3" pinfunction="CW_3" pintype="passive"/>
+      <node ref="U101" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="14" name="/REF2" class="Default">
+      <node ref="C205" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV202" pin="3" pinfunction="CW_3" pintype="passive"/>
+      <node ref="U201" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="15" name="/REG1" class="Default">
+      <node ref="C111" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D101" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="JP101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R108" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV101" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="SW101" pin="1" pinfunction="RUN_1" pintype="passive"/>
+    </net>
+    <net code="16" name="/REG2" class="Default">
+      <node ref="C211" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D201" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="JP201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R208" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV201" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="SW201" pin="1" pinfunction="RUN_1" pintype="passive"/>
+    </net>
+    <net code="17" name="/VIN" class="Default">
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(D101-K)" class="Default">
+      <node ref="D101" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R111" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(D201-K)" class="Default">
+      <node ref="D201" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R211" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(J4-Pad1)" class="Default">
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R209" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R210" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(JP101-Pad1)" class="Default">
+      <node ref="JP101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R104" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(JP201-Pad1)" class="Default">
+      <node ref="JP201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R204" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(PS1-COM)" class="Default">
+      <node ref="C103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C104" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS1" pin="5" pinfunction="COM_5" pintype="power_out"/>
+    </net>
+    <net code="24" name="Net-(PS1-VIN+)" class="Default">
+      <node ref="C101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS1" pin="2" pinfunction="VIN+_2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(PS2-COM)" class="Default">
+      <node ref="C203" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C204" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS2" pin="5" pinfunction="COM_5" pintype="power_out"/>
+    </net>
+    <net code="26" name="Net-(PS2-VIN+)" class="Default">
+      <node ref="C201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C202" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="PS2" pin="2" pinfunction="VIN+_2" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(R103-Pad2)" class="Default">
+      <node ref="R103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV101" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(R203-Pad2)" class="Default">
+      <node ref="R203" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RV201" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(RV102-W)" class="Default">
+      <node ref="R105" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R106" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RV102" pin="2" pinfunction="W_2" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(RV202-W)" class="Default">
+      <node ref="R205" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R206" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RV202" pin="2" pinfunction="W_2" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(SW101-OFF)" class="Default">
+      <node ref="R112" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW101" pin="3" pinfunction="OFF_3" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(SW201-OFF)" class="Default">
+      <node ref="R212" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW201" pin="3" pinfunction="OFF_3" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(U103-OUT)" class="Default">
+      <node ref="R102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U103" pin="2" pinfunction="OUT_2" pintype="output"/>
+    </net>
+    <net code="34" name="Net-(U103-SET)" class="Default">
+      <node ref="R103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R104" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U103" pin="1" pinfunction="SET_1" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(U104-IN+)" class="Default">
+      <node ref="C108" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R106" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U104" pin="3" pinfunction="IN+_3" pintype="input"/>
+    </net>
+    <net code="36" name="Net-(U104-OUT)" class="Default">
+      <node ref="C109" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R111" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U104" pin="6" pinfunction="OUT_6" pintype="output"/>
+    </net>
+    <net code="37" name="Net-(U203-OUT)" class="Default">
+      <node ref="R202" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U203" pin="2" pinfunction="OUT_2" pintype="output"/>
+    </net>
+    <net code="38" name="Net-(U203-SET)" class="Default">
+      <node ref="R203" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R204" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U203" pin="1" pinfunction="SET_1" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(U204-IN+)" class="Default">
+      <node ref="C208" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R206" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U204" pin="3" pinfunction="IN+_3" pintype="input"/>
+    </net>
+    <net code="40" name="Net-(U204-OUT)" class="Default">
+      <node ref="C209" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R211" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U204" pin="6" pinfunction="OUT_6" pintype="output"/>
+    </net>
+    <net code="41" name="unconnected-(U101-NC-Pad3)" class="Default">
+      <node ref="U101" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U102-NC-Pad3)" class="Default">
+      <node ref="U102" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U104-NC1-Pad1)" class="Default">
+      <node ref="U104" pin="1" pinfunction="NC1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U104-NC5-Pad5)" class="Default">
+      <node ref="U104" pin="5" pinfunction="NC5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U104-NC8-Pad8)" class="Default">
+      <node ref="U104" pin="8" pinfunction="NC8_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U201-NC-Pad3)" class="Default">
+      <node ref="U201" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U202-NC-Pad3)" class="Default">
+      <node ref="U202" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U204-NC1-Pad1)" class="Default">
+      <node ref="U204" pin="1" pinfunction="NC1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U204-NC5-Pad5)" class="Default">
+      <node ref="U204" pin="5" pinfunction="NC5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U204-NC8-Pad8)" class="Default">
+      <node ref="U204" pin="8" pinfunction="NC8_8" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

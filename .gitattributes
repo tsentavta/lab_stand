@@ -1,0 +1,8 @@
+# Сохранять содержимое файлов без пересчёта окончаний строк при выгрузке и клонировании.
+* -text
+*.zip binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.FCStd binary
+*.xlsx binary

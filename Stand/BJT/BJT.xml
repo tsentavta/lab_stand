@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\BJT\BJT.kicad_sch</source>
+    <date>2026-12-15T10:00:31</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>КР198НТ1А   /   Вставка A5</title>
+        <company>Электроника</company>
+        <rev>05</rev>
+        <date/>
+        <source>BJT.kicad_sch</source>
+        <comment number="1" value="Показан выбор вывода 7"/>
+        <comment number="2" value="Лабораторная работа 5"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="DA1">
+      <value>КР198НТ1А</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="KR198" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BJT" part="KR198NT1A" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;KR198&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14"/>
+      <property name="Sheetname" value="BJT"/>
+      <property name="Sheetfile" value="BJT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcbfd3e9-7cfe-54de-a5ac-e01349b5788a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="7"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP1">
+      <value>Анод</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BJT" part="Lead" description=""/>
+      <property name="Sheetname" value="BJT"/>
+      <property name="Sheetfile" value="BJT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>864aad36-0270-562d-8614-56507835e5d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP2">
+      <value>МП</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="PATCH" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4 5=5 6=6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BJT" part="Probe" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;PATCH&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4 5=5 6=6"/>
+      <property name="Sheetname" value="BJT"/>
+      <property name="Sheetfile" value="BJT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21a85f1f-c907-5e68-be9d-e184ca81bf22</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP3">
+      <value>Катод</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BJT" part="Lead" description=""/>
+      <property name="Sheetname" value="BJT"/>
+      <property name="Sheetfile" value="BJT.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca9f6597-ddfa-5488-b8fd-0fb3e9992e63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BJT" part="KR198NT1A">
+      <fields>
+        <field name="Reference">DA</field>
+        <field name="Value">KR198NT1A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C3" type="passive"/>
+        <pin num="2" name="E3" type="passive"/>
+        <pin num="3" name="B3" type="passive"/>
+        <pin num="4" name="C2" type="passive"/>
+        <pin num="5" name="E2" type="passive"/>
+        <pin num="6" name="B2" type="passive"/>
+        <pin num="7" name="C1" type="passive"/>
+        <pin num="8" name="E1" type="passive"/>
+        <pin num="9" name="B1" type="passive"/>
+        <pin num="10" name="C4" type="passive"/>
+        <pin num="11" name="B4" type="passive"/>
+        <pin num="12" name="E45" type="passive"/>
+        <pin num="13" name="B5" type="passive"/>
+        <pin num="14" name="C5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BJT" part="Lead">
+      <fields>
+        <field name="Reference">XP</field>
+        <field name="Value">Lead</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PLUG" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BJT" part="Probe">
+      <fields>
+        <field name="Reference">XP</field>
+        <field name="Value">Probe</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XP3" type="passive"/>
+        <pin num="2" name="P7" type="passive"/>
+        <pin num="3" name="P5" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P1_2" type="passive"/>
+        <pin num="6" name="P12" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BJT">
+      <uri>${KIPRJMOD}/BJT.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BUS" class="Default">
+      <node ref="DA1" pin="10" pinfunction="C4_10" pintype="passive"/>
+      <node ref="DA1" pin="11" pinfunction="B4_11" pintype="passive"/>
+      <node ref="DA1" pin="3" pinfunction="B3_3" pintype="passive"/>
+      <node ref="DA1" pin="6" pinfunction="B2_6" pintype="passive"/>
+      <node ref="DA1" pin="8" pinfunction="E1_8" pintype="passive"/>
+      <node ref="DA1" pin="9" pinfunction="B1_9" pintype="passive"/>
+      <node ref="XP1" pin="1" pinfunction="PLUG_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/P1_2" class="Default">
+      <node ref="DA1" pin="1" pinfunction="C3_1" pintype="passive"/>
+      <node ref="DA1" pin="2" pinfunction="E3_2" pintype="passive"/>
+      <node ref="XP2" pin="5" pinfunction="P1_2_5" pintype="passive"/>
+    </net>
+    <net code="3" name="/P4" class="Default">
+      <node ref="DA1" pin="4" pinfunction="C2_4" pintype="passive"/>
+      <node ref="XP2" pin="4" pinfunction="P4_4" pintype="passive"/>
+    </net>
+    <net code="4" name="/P5" class="Default">
+      <node ref="DA1" pin="5" pinfunction="E2_5" pintype="passive"/>
+      <node ref="XP2" pin="3" pinfunction="P5_3" pintype="passive"/>
+    </net>
+    <net code="5" name="/P7" class="Default">
+      <node ref="DA1" pin="7" pinfunction="C1_7" pintype="passive"/>
+      <node ref="XP2" pin="2" pinfunction="P7_2" pintype="passive"/>
+    </net>
+    <net code="6" name="/P12" class="Default">
+      <node ref="DA1" pin="12" pinfunction="E45_12" pintype="passive"/>
+      <node ref="XP2" pin="6" pinfunction="P12_6" pintype="passive"/>
+    </net>
+    <net code="7" name="/PROBE" class="Default">
+      <node ref="XP2" pin="1" pinfunction="XP3_1" pintype="passive"/>
+      <node ref="XP3" pin="1" pinfunction="PLUG_1" pintype="passive"/>
+    </net>
+    <net code="8" name="unconnected-(DA1-B5-Pad13)" class="Default">
+      <node ref="DA1" pin="13" pinfunction="B5_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="9" name="unconnected-(DA1-C5-Pad14)" class="Default">
+      <node ref="DA1" pin="14" pinfunction="C5_14" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

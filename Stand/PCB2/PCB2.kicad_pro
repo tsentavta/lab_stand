@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "filename": "PCB2.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "b2deb337-d42a-5d10-ba82-1cdda93e8cb8",
+      "PCB2"
+    ]
+  ],
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.16,
+        "min_track_width": 0.18,
+        "min_via_diameter": 0.6,
+        "min_via_annular_width": 0.14,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.5,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.3,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 0.75,
+        "min_text_thickness": 0.12
+      },
+      "track_widths": [
+        0,
+        0.2,
+        0.22,
+        0.25,
+        0.3,
+        0.4,
+        0.55,
+        0.8,
+        1.2
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0,
+          "drill": 0
+        },
+        {
+          "diameter": 0.65,
+          "drill": 0.3
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.18,
+        "track_width": 0.25,
+        "via_diameter": 0.65,
+        "via_drill": 0.3
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  }
+}

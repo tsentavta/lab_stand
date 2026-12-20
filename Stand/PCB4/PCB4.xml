@@ -1,0 +1,846 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\PCB4\PCB4.kicad_sch</source>
+    <date>2026-12-20T00:44:01</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>PCB4   /   Блок коммутации</title>
+        <company>Электроника   /   Стенд</company>
+        <rev>14</rev>
+        <date/>
+        <source>PCB4.kicad_sch</source>
+        <comment number="1" value="Схема электрическая принципиальная"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">E1</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="E1"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>756127e2-12fb-58b2-95c9-973c9ab95e63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">E2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="E2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7186b09f-5f0c-5b5f-a485-210389668eff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Диапазон E2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="Диапазон E2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72b5cf13-46ae-50ed-b91b-b9b6d4070243</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>B4B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Код STM32</field>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH4" description=""/>
+      <property name="Описание" value="Код STM32"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0b56bec-ecf5-5ecb-9b23-619f7fa9f17f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">V1</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="V1"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9268ca94-c150-513c-baba-912f6d84b068</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">V2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="V2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e53b9f45-f6e4-5b06-8978-b3887a02e52b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">A1</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="A1"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f17f1f2-a5b5-53c4-8595-1389f1361c40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">A2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="A2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd744a73-7c85-5aa7-b7f1-154d793ee605</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>IGND</value>
+      <footprint>Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm</footprint>
+      <fields>
+        <field name="Описание">Опора IGND</field>
+        <field name="Footprint">Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="Wire" description=""/>
+      <property name="Описание" value="Опора IGND"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a9d35ce-3708-5b47-89f7-cc76caa50b0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J501">
+      <value>B6B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Полярность E1</field>
+        <field name="Footprint">Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH6" description=""/>
+      <property name="Описание" value="Полярность E1"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46632d10-31dc-519e-bbc2-e1cc85d783ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J502">
+      <value>B6B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Затвор и исток</field>
+        <field name="Footprint">Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH6" description=""/>
+      <property name="Описание" value="Затвор и исток"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d505cb70-99e2-5c59-9590-9b829f0768af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J503">
+      <value>B2B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Знак для STM32</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH2" description=""/>
+      <property name="Описание" value="Знак для STM32"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fc29ad0-b039-52b7-9262-7d7a94ae132c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J504">
+      <value>B3B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Код работы</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH3" description=""/>
+      <property name="Описание" value="Код работы"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efa225b3-86dc-5ade-8a84-92d7930a92b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J505">
+      <value>B8B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Подача E2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH8" description=""/>
+      <property name="Описание" value="Подача E2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c9af146-8c06-51c1-a4cc-b275d77cffcb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J506">
+      <value>B3B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Диапазон E2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH3" description=""/>
+      <property name="Описание" value="Диапазон E2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b3b4c44-def0-59b9-a053-07e225685ebd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J507">
+      <value>B8B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Измерение V2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH8" description=""/>
+      <property name="Описание" value="Измерение V2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a204615-57cb-55ad-9bad-e02350f8c21e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J508">
+      <value>B4B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Свободный шунт</field>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH4" description=""/>
+      <property name="Описание" value="Свободный шунт"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea096caf-11a3-5be4-9af0-59132a556f1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J510">
+      <value>B3B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Вставка A4</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH3" description=""/>
+      <property name="Описание" value="Вставка A4"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3882eb96-fa62-56c1-a261-51213c238e38</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J511">
+      <value>B5B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Вставки A3, A5 и JP1</field>
+        <field name="Footprint">Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH5" description=""/>
+      <property name="Описание" value="Вставки A3, A5 и JP1"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>caf3017f-38d7-59aa-915b-c6a4a815fcfb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J512">
+      <value>B6B-XH-A</value>
+      <footprint>Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">R1 и JP2</field>
+        <field name="Footprint">Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="XH6" description=""/>
+      <property name="Описание" value="R1 и JP2"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1f36a54-062f-58cf-ada9-ba726fdd1d9c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <fields>
+        <field name="Описание">10k</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="R" description=""/>
+      <property name="Описание" value="10k"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90c96e4f-78e8-557e-9155-6ff1292320b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <fields>
+        <field name="Описание">100k</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PCB4" part="R" description=""/>
+      <property name="Описание" value="100k"/>
+      <property name="Sheetname" value="PCB4"/>
+      <property name="Sheetfile" value="PCB4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42d33b1c-b1bc-5977-962b-2eccd6bd2855</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="PCB4" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCB4" part="Wire">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Wire</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCB4" part="XH2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XH2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCB4" part="XH3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XH3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCB4" part="XH4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XH4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCB4" part="XH5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XH5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCB4" part="XH6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XH6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCB4" part="XH8">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XH8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="PCB4">
+      <uri>${KIPRJMOD}/PCB4.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ANOD" class="Default">
+      <node ref="J511" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J511" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J511" pin="4" pinfunction="4_4" pintype="passive"/>
+    </net>
+    <net code="2" name="/DGND" class="Default">
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J503" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J504" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/DRAIN" class="Default">
+      <node ref="J510" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="4" name="/D_N" class="Default">
+      <node ref="J505" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="J505" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="J512" pin="6" pinfunction="6_6" pintype="passive"/>
+    </net>
+    <net code="5" name="/D_P" class="Default">
+      <node ref="J505" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J505" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J507" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J507" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J511" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="6" name="/E1_N" class="Default">
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J501" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J501" pin="4" pinfunction="4_4" pintype="passive"/>
+    </net>
+    <net code="7" name="/E1_P" class="Default">
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J501" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J501" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/E2_N" class="Default">
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J505" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="9" name="/E2_P" class="Default">
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J505" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="10" name="/FET" class="Default">
+      <node ref="J4" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J504" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="11" name="/F_P" class="Default">
+      <node ref="J505" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J507" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J508" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J508" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="12" name="/GATE" class="Default">
+      <node ref="J502" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J510" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="13" name="/G_OFF" class="Default">
+      <node ref="J502" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J502" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="/G_SEL" class="Default">
+      <node ref="J501" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="J502" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="15" name="/KAT" class="Default">
+      <node ref="J511" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="16" name="/LAB5" class="Default">
+      <node ref="J4" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J504" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="17" name="/NEG" class="Default">
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J503" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="18" name="/PARK" class="Default">
+      <node ref="J508" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="/RANGE" class="Default">
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J506" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="20" name="/RNG_N" class="Default">
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J506" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J506" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="21" name="/R_RET" class="Default">
+      <node ref="J512" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J512" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J512" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="22" name="/SENSE" class="Default">
+      <node ref="J507" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="J507" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="J508" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="J512" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J512" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="23" name="/SOURCE" class="Default">
+      <node ref="J502" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="J505" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J507" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J510" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="24" name="/S_SEL" class="Default">
+      <node ref="J501" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="J502" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="25" name="/V2_N" class="Default">
+      <node ref="J507" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="26" name="/V2_P" class="Default">
+      <node ref="J507" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

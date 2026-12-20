@@ -1,0 +1,4 @@
+XML KiCad. Проверено компонентов — 73, выводов — 177. Три раздельные группы цепей на схеме питания.
+Net-(PS1-VIN+) Net-(PS2-VIN+) P0 P5 VIN
+E1_N E1_P FB1 H1 L1 Net-(D101-K) Net-(JP101-Pad1) Net-(PS1-COM) Net-(R103-Pad2) Net-(RV102-W) Net-(SW101-OFF) Net-(U103-OUT) Net-(U103-SET) Net-(U104-IN+) Net-(U104-OUT) REF1 REG1
+E2_N E2_P FB2 H2 L2 Net-(D201-K) Net-(J4-Pad1) Net-(JP201-Pad1) Net-(PS2-COM) Net-(R203-Pad2) Net-(RV202-W) Net-(SW201-OFF) Net-(U203-OUT) Net-(U203-SET) Net-(U204-IN+) Net-(U204-OUT) REF2 REG2

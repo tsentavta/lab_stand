@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\PCB3\PCB3.kicad_sch</source>
+    <date>2026-12-20T00:10:05</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Индикация</title>
+        <company>Электроника    /    Лабораторный стенд</company>
+        <rev>13</rev>
+        <date/>
+        <source>PCB3.kicad_sch</source>
+        <comment number="1" value="Схема электрическая принципиальная"/>
+        <comment number="2" value="Лабораторные работы 1, 2 и 5"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C3">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания у DS1.</field>
+        <field name="В исходной схеме">C3</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания у DS1."/>
+      <property name="В исходной схеме" value="C3"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63056f67-72b8-541a-9570-e464b8395d39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания у DS2.</field>
+        <field name="В исходной схеме">C4</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания у DS2."/>
+      <property name="В исходной схеме" value="C4"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a809567-d944-5979-8bd9-b6a8a88cfe6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания у DS3.</field>
+        <field name="В исходной схеме">C5</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания у DS3."/>
+      <property name="В исходной схеме" value="C5"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a13d7d7-aefe-570d-9694-8ac510929f07</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Описание">Развязка питания у DS4.</field>
+        <field name="В исходной схеме">C6</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="C" description=""/>
+      <property name="Описание" value="Развязка питания у DS4."/>
+      <property name="В исходной схеме" value="C6"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af99690c-b422-5985-a4c9-fb3529800cd4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DS1">
+      <value>OLED  /  V1</value>
+      <footprint>PCB3:Waveshare_OLED_096_D</footprint>
+      <fields>
+        <field name="Описание">Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна.</field>
+        <field name="В исходной схеме">DS1</field>
+        <field name="Footprint">PCB3:Waveshare_OLED_096_D</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="OLED" description=""/>
+      <property name="Описание" value="Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна."/>
+      <property name="В исходной схеме" value="DS1"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a41860a-1905-5a72-bf52-ae8fe585e59a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DS2">
+      <value>OLED  /  V2</value>
+      <footprint>PCB3:Waveshare_OLED_096_D</footprint>
+      <fields>
+        <field name="Описание">Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна.</field>
+        <field name="В исходной схеме">DS2</field>
+        <field name="Footprint">PCB3:Waveshare_OLED_096_D</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="OLED" description=""/>
+      <property name="Описание" value="Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна."/>
+      <property name="В исходной схеме" value="DS2"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41c76ff5-0e8a-5387-bb63-3ad9b4659700</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DS3">
+      <value>OLED  /  A1</value>
+      <footprint>PCB3:Waveshare_OLED_096_D</footprint>
+      <fields>
+        <field name="Описание">Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна.</field>
+        <field name="В исходной схеме">DS3</field>
+        <field name="Footprint">PCB3:Waveshare_OLED_096_D</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="OLED" description=""/>
+      <property name="Описание" value="Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна."/>
+      <property name="В исходной схеме" value="DS3"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f99ee365-5598-516b-8710-3dcfca06d76d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DS4">
+      <value>OLED  /  A2</value>
+      <footprint>PCB3:Waveshare_OLED_096_D</footprint>
+      <fields>
+        <field name="Описание">Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна.</field>
+        <field name="В исходной схеме">DS4</field>
+        <field name="Footprint">PCB3:Waveshare_OLED_096_D</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Readout" part="OLED" description=""/>
+      <property name="Описание" value="Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Контакт 1 VCC справа со стороны окна."/>
+      <property name="В исходной схеме" value="DS4"/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a321adb5-8e0d-5e96-b317-6a25a9c4102b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J401">
+      <value>2 x 5</value>
+      <footprint>Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Описание">Разъём с ключом, десять контактов, шаг 2,54 мм. Нумерация по парам 1–2, 3–4, 5–6, 7–8, 9–10.</field>
+        <field name="Footprint">Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AssemblyIO" part="OLED10" description=""/>
+      <property name="Описание" value="Разъём с ключом, десять контактов, шаг 2,54 мм. Нумерация по парам 1–2, 3–4, 5–6, 7–8, 9–10."/>
+      <property name="Sheetname" value="PCB3"/>
+      <property name="Sheetfile" value="PCB3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1dd142f4-57a3-5534-9c58-6ff6b3e3b0a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="AssemblyIO" part="OLED10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">OLED10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="DGND" type="passive"/>
+        <pin num="3" name="SCK" type="passive"/>
+        <pin num="4" name="MOSI" type="passive"/>
+        <pin num="5" name="DC" type="passive"/>
+        <pin num="6" name="RST" type="passive"/>
+        <pin num="7" name="CS_V1" type="passive"/>
+        <pin num="8" name="CS_V2" type="passive"/>
+        <pin num="9" name="CS_A1" type="passive"/>
+        <pin num="10" name="CS_A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Readout" part="OLED">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">OLED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="DIN" type="passive"/>
+        <pin num="4" name="CLK" type="passive"/>
+        <pin num="5" name="CS" type="passive"/>
+        <pin num="6" name="DC" type="passive"/>
+        <pin num="7" name="RES" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="AssemblyIO">
+      <uri>${KIPRJMOD}/AssemblyIO.kicad_sym</uri>
+    </library>
+    <library logical="Readout">
+      <uri>${KIPRJMOD}/Readout.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="DS1" pin="1" pinfunction="VCC_1" pintype="passive"/>
+      <node ref="DS2" pin="1" pinfunction="VCC_1" pintype="passive"/>
+      <node ref="DS3" pin="1" pinfunction="VCC_1" pintype="passive"/>
+      <node ref="DS4" pin="1" pinfunction="VCC_1" pintype="passive"/>
+      <node ref="J401" pin="1" pinfunction="3V3_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/CS_A1" class="Default">
+      <node ref="DS3" pin="5" pinfunction="CS_5" pintype="passive"/>
+      <node ref="J401" pin="9" pinfunction="CS_A1_9" pintype="passive"/>
+    </net>
+    <net code="3" name="/CS_A2" class="Default">
+      <node ref="DS4" pin="5" pinfunction="CS_5" pintype="passive"/>
+      <node ref="J401" pin="10" pinfunction="CS_A2_10" pintype="passive"/>
+    </net>
+    <net code="4" name="/CS_V1" class="Default">
+      <node ref="DS1" pin="5" pinfunction="CS_5" pintype="passive"/>
+      <node ref="J401" pin="7" pinfunction="CS_V1_7" pintype="passive"/>
+    </net>
+    <net code="5" name="/CS_V2" class="Default">
+      <node ref="DS2" pin="5" pinfunction="CS_5" pintype="passive"/>
+      <node ref="J401" pin="8" pinfunction="CS_V2_8" pintype="passive"/>
+    </net>
+    <net code="6" name="/DC" class="Default">
+      <node ref="DS1" pin="6" pinfunction="DC_6" pintype="passive"/>
+      <node ref="DS2" pin="6" pinfunction="DC_6" pintype="passive"/>
+      <node ref="DS3" pin="6" pinfunction="DC_6" pintype="passive"/>
+      <node ref="DS4" pin="6" pinfunction="DC_6" pintype="passive"/>
+      <node ref="J401" pin="5" pinfunction="DC_5" pintype="passive"/>
+    </net>
+    <net code="7" name="/DGND" class="Default">
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="DS1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="DS2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="DS3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="DS4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J401" pin="2" pinfunction="DGND_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/MOSI" class="Default">
+      <node ref="DS1" pin="3" pinfunction="DIN_3" pintype="passive"/>
+      <node ref="DS2" pin="3" pinfunction="DIN_3" pintype="passive"/>
+      <node ref="DS3" pin="3" pinfunction="DIN_3" pintype="passive"/>
+      <node ref="DS4" pin="3" pinfunction="DIN_3" pintype="passive"/>
+      <node ref="J401" pin="4" pinfunction="MOSI_4" pintype="passive"/>
+    </net>
+    <net code="9" name="/RST" class="Default">
+      <node ref="DS1" pin="7" pinfunction="RES_7" pintype="passive"/>
+      <node ref="DS2" pin="7" pinfunction="RES_7" pintype="passive"/>
+      <node ref="DS3" pin="7" pinfunction="RES_7" pintype="passive"/>
+      <node ref="DS4" pin="7" pinfunction="RES_7" pintype="passive"/>
+      <node ref="J401" pin="6" pinfunction="RST_6" pintype="passive"/>
+    </net>
+    <net code="10" name="/SCK" class="Default">
+      <node ref="DS1" pin="4" pinfunction="CLK_4" pintype="passive"/>
+      <node ref="DS2" pin="4" pinfunction="CLK_4" pintype="passive"/>
+      <node ref="DS3" pin="4" pinfunction="CLK_4" pintype="passive"/>
+      <node ref="DS4" pin="4" pinfunction="CLK_4" pintype="passive"/>
+      <node ref="J401" pin="3" pinfunction="SCK_3" pintype="passive"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,203 @@
+﻿Лист;Обозначение;Номинал или тип;В перечне, шт.;Символ;Исходный проект;Старое обозначение;Описание
+1;J10;5 V;1;AssemblyIO:In5;;;Ввод стенда. Двухконтактный разъём с ключом, 5 В, не менее 3 А. 1 плюс, 2 возврат.
+2;C101;10u;1;Power:C;Power;C101;10 мкФ, X7R, 16 В
+2;C102;100n;1;Power:C;Power;C102;100 нФ, X7R, 50 В
+2;C103;4u7;1;Power:C;Power;C103;4,7 мкФ, X7R, 50 В
+2;C104;4u7;1;Power:C;Power;C104;4,7 мкФ, X7R, 50 В
+2;C105;100n;1;Power:C;Power;C105;100 нФ, X7R, 50 В
+2;C106;100n;1;Power:C;Power;C106;100 нФ, X7R, 50 В
+2;C107;100n;1;Power:C;Power;C107;100 нФ, X7R, 50 В
+2;C108;1u;1;Power:C;Power;C108;1 мкФ, X7R, 16 В
+2;C109;47p;1;Power:CH;Power;C109;47 пФ, C0G, 50 В
+2;C110;100n;1;Power:C;Power;C110;100 нФ, X7R, 50 В
+2;C111;1n;1;Power:C;Power;C111;1 нФ, C0G, 50 В
+2;C201;10u;1;Power:C;Power;C201;10 мкФ, X7R, 16 В
+2;C202;100n;1;Power:C;Power;C202;100 нФ, X7R, 50 В
+2;C203;4u7;1;Power:C;Power;C203;4,7 мкФ, X7R, 50 В
+2;C204;4u7;1;Power:C;Power;C204;4,7 мкФ, X7R, 50 В
+2;C205;100n;1;Power:C;Power;C205;100 нФ, X7R, 50 В
+2;C206;100n;1;Power:C;Power;C206;100 нФ, X7R, 50 В
+2;C207;100n;1;Power:C;Power;C207;100 нФ, X7R, 50 В
+2;C208;1u;1;Power:C;Power;C208;1 мкФ, X7R, 16 В
+2;C209;47p;1;Power:CH;Power;C209;47 пФ, C0G, 50 В
+2;C210;100n;1;Power:C;Power;C210;100 нФ, X7R, 50 В
+2;C211;1n;1;Power:C;Power;C211;1 нФ, C0G, 50 В
+2;D101;1N4148;1;Power:Dh;Power;D101;Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).
+2;D102;1N4148;1;Power:Dv;Power;D102;Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).
+2;D201;1N4148;1;Power:Dh;Power;D201;Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).
+2;D202;1N4148;1;Power:Dv;Power;D202;Vishay 1N4148, DO-35. Полоса на корпусе — катод (1).
+2;F1;T500mA;1;Power:Fuse;Power;F1;Плавкая вставка с задержкой, 500 мА, ≥ 32 В DC, с держателем.
+2;F2;T500mA;1;Power:Fuse;Power;F2;Плавкая вставка с задержкой, 500 мА, ≥ 32 В DC, с держателем.
+2;J101;5V IN;1;Power:Input;Power;J1;Двухконтактный разъём с ключом, шаг 5,08 мм. 1 +5 В, 2 возврат.
+2;J102;E1;1;Power:Output;Power;J2;Двухконтактный выходной разъём 5,08 мм. 1 плюс, 2 плавающий минус.
+2;J103;E2;1;Power:Output;Power;J3;Двухконтактный выходной разъём 5,08 мм. 1 плюс, 2 плавающий минус.
+2;J104;S2.C3;1;Power:Range;Power;J4;Два контакта изолированной секции переключателя. 1 от R209 и R210, 2 E2_N.
+2;JP101;LOW;1;Power:Jumper;Power;JP101;Штыревой разъём 1×2 с перемычкой. Снята при настройке 10 мА, установлена для ≈ 2 мА.
+2;JP201;LOW;1;Power:Jumper;Power;JP201;Штыревой разъём 1×2 с перемычкой. Снята при настройке 10 мА, установлена для ≈ 2 мА.
+2;PS1;TMR 1-0523;1;Power:TMR;Power;PS1;TRACO Power, SIP-6, изолированный DC/DC, вход 4,5…9 В, выход ±15 В / ±33 мА.
+2;PS2;TMR 1-0523;1;Power:TMR;Power;PS2;TRACO Power, SIP-6, изолированный DC/DC, вход 4,5…9 В, выход ±15 В / ±33 мА.
+2;Q1;AO3401A;1;Power:PMOS;Power;Q1;P-MOS, SOT-23. Защита от переполюсовки входа.
+2;R101;15k;1;Power:R;Power;R101;1 %, 0,25 Вт
+2;R102;24R9;1;Power:R;Power;R102;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R103;22k1;1;Power:R;Power;R103;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R104;6k19;1;Power:R;Power;R104;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R105;2M2;1;Power:RVrt;Power;R105;1 %, 0,125 Вт
+2;R106;4k7;1;Power:R;Power;R106;1 %, 0,125 Вт
+2;R107;100k;1;Power:R;Power;R107;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R108;300k;1;Power:R;Power;R108;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R111;33R;1;Power:R;Power;R111;1 %, 0,125 Вт
+2;R112;100R;1;Power:RVrt;Power;R112;1 %, 0,25 Вт, импульсостойкий
+2;R201;15k;1;Power:R;Power;R201;1 %, 0,25 Вт
+2;R202;24R9;1;Power:R;Power;R202;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R203;22k1;1;Power:R;Power;R203;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R204;6k19;1;Power:R;Power;R204;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R205;2M2;1;Power:RVrt;Power;R205;1 %, 0,125 Вт
+2;R206;4k7;1;Power:R;Power;R206;1 %, 0,125 Вт
+2;R207;100k;1;Power:R;Power;R207;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R208;300k;1;Power:R;Power;R208;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R209;100k;1;Power:R;Power;R209;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R210;100k;1;Power:R;Power;R210;0,1 %, 0,125 Вт, ≤ 25 ppm/°C
+2;R211;33R;1;Power:R;Power;R211;1 %, 0,125 Вт
+2;R212;100R;1;Power:RVrt;Power;R212;1 %, 0,25 Вт, импульсостойкий
+2;RV101;5k CAL;1;Power:Trim;Power;RV101;Bourns 3296W-1-502LF, 5 кОм, подстройка тока. Движок соединён с 3.
+2;RV102;10k LIN;1;Power:PanelPot;Power;RV102;Bourns 3590S-2-103L, 10 оборотов, ручная установка напряжения.
+2;RV201;5k CAL;1;Power:Trim;Power;RV201;Bourns 3296W-1-502LF, 5 кОм, подстройка тока. Движок соединён с 3.
+2;RV202;10k LIN;1;Power:PanelPot;Power;RV202;Bourns 3590S-2-103L, 10 оборотов, ручная установка напряжения.
+2;SW101;ON / OFF;1;Power:Switch;Power;SW101;SPDT, разрыв до замыкания, ≥ 36 В DC / 0,1 А. 2 общий, 1 работа, 3 разряд.
+2;SW201;ON / OFF;1;Power:Switch;Power;SW201;SPDT, разрыв до замыкания, ≥ 36 В DC / 0,1 А. 2 общий, 1 работа, 3 разряд.
+2;U101;LM4040A-2.5;1;Power:Ref;Power;U101;LM4040AIM3-2.5/NOPB, SOT-23. Опора 2,500 В.
+2;U102;LM4040A-2.0;1;Power:Ref;Power;U102;LM4040AIM3-2.0/NOPB, SOT-23. Смещение возврата 2,048 В.
+2;U103;LT3092EST;1;Power:LT3092;Power;U103;LT3092EST#PBF, SOT-223. Теплоотводящий фланец соединить с выводом 2.
+2;U104;OPA197D;1;Power:OPA;Power;U104;OPA197ID, SOIC-8. 1, 5 и 8 свободны.
+2;U201;LM4040A-2.5;1;Power:Ref;Power;U201;LM4040AIM3-2.5/NOPB, SOT-23. Опора 2,500 В.
+2;U202;LM4040A-2.0;1;Power:Ref;Power;U202;LM4040AIM3-2.0/NOPB, SOT-23. Смещение возврата 2,048 В.
+2;U203;LT3092EST;1;Power:LT3092;Power;U203;LT3092EST#PBF, SOT-223. Теплоотводящий фланец соединить с выводом 2.
+2;U204;OPA197D;1;Power:OPA;Power;U204;OPA197ID, SOIC-8. 1, 5 и 8 свободны.
+3;J1;E1;1;Switching:Jack2;Switching;J1;2 конт. • Питание J102. 1 E1_P, 2 E1_N
+3;J2;E2;1;Switching:Jack2;Switching;J2;2 конт. • Питание J103. 1 E2_P, 2 E2_N
+3;J3;S2.C3;1;Switching:Jack2;Switching;J3;2 конт. • Питание J104. 1 RANGE, 2 RNG_N
+3;J4;Режим;1;Switching:Jack4;Switching;J4;4 конт. • STM32 J302. 1 DGND, 2 NEG, 3 FET, 4 LAB5
+3;J5;V1;1;Switching:Jack2;Switching;J5;2 конт. • STM32 J303. 1 E1_P, 2 E1_N
+3;J6;V2;1;Switching:Jack2;Switching;J6;2 конт. • STM32 J304. 1 V2_P, 2 V2_N
+3;J7;A1;1;Switching:Jack2;Switching;J7;2 конт. • STM32 J305. 1 F_P, 2 DRAIN
+3;J8;A2;1;Switching:Jack2;Switching;J8;2 конт. • STM32 J306. 1 KAT, 2 SENSE
+3;J9;IGND;1;Switching:Jack1;Switching;J9;1 конт. • STM32 J307. 1 E2_N
+3;JP1;LINK;1;Switching:Cord;Switching;JP1;Съёмная перемычка X14–X13. Два штекера 4 мм.
+3;JP2;LINK;1;Switching:Cord;Switching;JP2;Съёмная перемычка X19–X20. Два штекера 4 мм.
+3;R1;1k;1;Switching:Resistor;Switching;R1;Съёмный резистор 1 кОм, 0,1 %, 0,5 Вт между X16 и X17.
+3;R5;10k;1;Switching:Resistor;Switching;R5;10 кОм, 1 %, 0,25 Вт. К неактивному шунту через S3.3.
+3;R6;100k;1;Switching:Resistor;Switching;R6;100 кОм, 1 %, 0,125 Вт. Между X1 и X3 только в работах 1 и 5.
+3;S1;71A30-01-3-02N;1;Switching:Rotary2;Switching;S1;Отдельный вал. 3 полюса, 2 положения. Выводы 3, 4, 7, 8, 11, 12 резерв.
+3;S2;71A30-03-3-03N;1;Switching:Rotary3;Switching;S2;Один переключатель Grayhill с тремя галетами S2, S3, S4. 9 полюсов, 3 положения.
+3;S3;71A30-03-3-03N;0;Switching:Rotary3;Switching;S3;Средняя галета S2–S4. Переключение V2 и привязка неактивного шунта через R5. Входит в S2.
+3;S4;71A30-03-3-03N;0;Switching:Rotary3;Switching;S4;Задняя галета S2–S4. Подключение E1 и выбор номера работы. Входит в S2.
+3;X1;4 mm;1;Switching:Socket;Switching;X1;Изолированное гнездо 4 мм. Цепь GATE.
+3;X2;4 mm;1;Switching:Socket;Switching;X2;Изолированное гнездо 4 мм. Цепь DRAIN.
+3;X3;4 mm;1;Switching:Socket;Switching;X3;Изолированное гнездо 4 мм. Цепь SOURCE.
+3;X10;4 mm;1;Switching:Socket;Switching;X10;Изолированное гнездо 4 мм. Цепь KAT.
+3;X11;4 mm;1;Switching:Socket;Switching;X11;Изолированное гнездо 4 мм. Цепь ANOD.
+3;X12;4 mm;1;Switching:Socket;Switching;X12;Изолированное гнездо 4 мм. Цепь ANOD.
+3;X13;4 mm;1;Switching:Socket;Switching;X13;Изолированное гнездо 4 мм. Цепь ANOD.
+3;X14;4 mm;1;Switching:Socket;Switching;X14;Изолированное гнездо 4 мм. Цепь D_P.
+3;X15;4 mm;1;Switching:Socket;Switching;X15;Изолированное гнездо 4 мм. Цепь SENSE.
+3;X16;4 mm;1;Switching:Socket;Switching;X16;Изолированное гнездо 4 мм. Цепь SENSE.
+3;X17;4 mm;1;Switching:Socket;Switching;X17;Изолированное гнездо 4 мм. Цепь R_RET.
+3;X18;4 mm;1;Switching:Socket;Switching;X18;Изолированное гнездо 4 мм. Цепь R_RET.
+3;X19;4 mm;1;Switching:Socket;Switching;X19;Изолированное гнездо 4 мм. Цепь R_RET.
+3;X20;4 mm;1;Switching:Socket;Switching;X20;Изолированное гнездо 4 мм. Цепь D_N.
+4;C1;47u;1;Readout:C;Readout;C1;Развязка питания.
+4;C2;4u7;1;Readout:C;Readout;C2;Развязка питания.
+4;C7;100n;1;Readout:C;Readout;C7;Развязка питания.
+4;C8;100n;1;Readout:C;Readout;C8;Дифференциальный фильтр.
+4;C9;100n;1;Readout:C;Readout;C9;Развязка питания.
+4;C10;100n;1;Readout:C;Readout;C10;Развязка питания.
+4;C11;100n;1;Readout:C;Readout;C11;Дифференциальный фильтр.
+4;C12;100n;1;Readout:C;Readout;C12;Развязка питания.
+4;C13;100n;1;Readout:C;Readout;C13;Дифференциальный фильтр.
+4;C14;100n;1;Readout:C;Readout;C14;Развязка питания.
+4;C15;100n;1;Readout:C;Readout;C15;Дифференциальный фильтр.
+4;C16;100n;1;Readout:C;Readout;C16;Развязка питания.
+4;C17;1u;1;Readout:C;Readout;C17;Развязка питания.
+4;C18;4u7;1;Readout:C;Readout;C18;Развязка питания.
+4;C19;4u7;1;Readout:C;Readout;C19;Развязка питания.
+4;C20;100n;1;Readout:C;Readout;C20;Развязка питания.
+4;C21;100n;1;Readout:C;Readout;C21;Развязка питания.
+4;C22;4u7;1;Readout:C;Readout;C22;Развязка питания.
+4;C23;4u7;1;Readout:C;Readout;C23;Развязка питания.
+4;C24;100n;1;Readout:C;Readout;C24;Развязка питания.
+4;C25;100n;1;Readout:C;Readout;C25;Развязка питания.
+4;C26;4u7;1;Readout:C;Readout;C26;Развязка питания.
+4;C27;4u7;1;Readout:C;Readout;C27;Развязка питания.
+4;C28;100n;1;Readout:C;Readout;C28;Развязка питания.
+4;C29;100n;1;Readout:C;Readout;C29;Развязка питания.
+4;F301;T500m;1;Readout:F;Readout;F1;Плавкая вставка с задержкой, 500 мА.
+4;F302;T500m;1;Readout:F;Readout;F2;Плавкая вставка с задержкой, 500 мА.
+4;F303;T500m;1;Readout:F;Readout;F3;Плавкая вставка с задержкой, 500 мА.
+4;J301;5 В;1;Readout:J2;Readout;J1;Вход 5 В от J310
+4;J302;Режим;1;Readout:J4;Readout;J2;Код работы от J304
+4;J303;V1;1;Readout:J2;Readout;J3;V1 до S1 от J305
+4;J304;V2;1;Readout:J2;Readout;J4;V2 после S3 от J306
+4;J305;A1;1;Readout:J2;Readout;J5;Цепь A1 от J307
+4;J306;A2;1;Readout:J2;Readout;J6;Цепь A2 от J308
+4;J307;E2−;1;Readout:J1;Readout;J7;Провод от J309 к IGND
+4;J308;2 x 5;1;AssemblyIO:OLED10;;;Разъём с ключом, десять контактов, шаг 2,54 мм. Нумерация по парам 1–2, 3–4, 5–6, 7–8, 9–10.
+4;M1;NUCLEO-F401RE;1;Readout:Nucleo;Readout;M1;Модуль STM32F401RE с USB через ST-LINK. Питание E5V.
+4;PS301;TMR 1-0511;1;Readout:TMR;Readout;PS1;Изолированный DC/DC 5 В / 5 В для измерительной группы.
+4;PS302;TMR 1-0511;1;Readout:TMR;Readout;PS2;Изолированный DC/DC 5 В / 5 В для измерительной группы.
+4;PS303;TMR 1-0511;1;Readout:TMR;Readout;PS3;Изолированный DC/DC 5 В / 5 В для измерительной группы.
+4;R301;3k3;1;Readout:R;Readout;R1;Подтяжка сигнала к питанию соответствующей группы.
+4;R302;3k3;1;Readout:R;Readout;R2;Подтяжка сигнала к питанию соответствующей группы.
+4;R303;10k;1;Readout:R;Readout;R3;Подтяжка сигнала к питанию соответствующей группы.
+4;R304;10k;1;Readout:R;Readout;R4;Подтяжка сигнала к питанию соответствующей группы.
+4;R305;10k;1;Readout:R;Readout;R5;Подтяжка сигнала к питанию соответствующей группы.
+4;R306;10k;1;Readout:R;Readout;R6;Подтяжка сигнала к питанию соответствующей группы.
+4;R307;10k;1;Readout:R;Readout;R7;Подтяжка сигнала к питанию соответствующей группы.
+4;R308;10k;1;Readout:R;Readout;R8;Подтяжка сигнала к питанию соответствующей группы.
+4;R309;10k;1;Readout:R;Readout;R9;Подтяжка сигнала к питанию соответствующей группы.
+4;R310;10k;1;Readout:R;Readout;R10;Подтяжка сигнала к питанию соответствующей группы.
+4;R311;1M;1;Readout:R;Readout;R11;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R312;1M;1;Readout:R;Readout;R12;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R313;125k;1;Readout:R;Readout;R13;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R314;1M;1;Readout:R;Readout;R14;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R315;1M;1;Readout:R;Readout;R15;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R316;125k;1;Readout:R;Readout;R16;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R317;100;1;Readout:R;Readout;R17;Входной фильтр измерителя.
+4;R318;100;1;Readout:R;Readout;R18;Входной фильтр измерителя.
+4;R319;1M;1;Readout:R;Readout;R19;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R320;1M;1;Readout:R;Readout;R20;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R321;125k;1;Readout:R;Readout;R21;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R322;1M;1;Readout:R;Readout;R22;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R323;1M;1;Readout:R;Readout;R23;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R324;125k;1;Readout:R;Readout;R24;Входной делитель. Допуск 0,05 %, согласованный ТКС.
+4;R325;100;1;Readout:R;Readout;R25;Входной фильтр измерителя.
+4;R326;100;1;Readout:R;Readout;R26;Входной фильтр измерителя.
+4;R327;10;1;Readout:R;Readout;R27;Входной фильтр измерителя.
+4;R328;10;1;Readout:R;Readout;R28;Входной фильтр измерителя.
+4;R329;10;1;Readout:R;Readout;R29;Входной фильтр измерителя.
+4;R330;10;1;Readout:R;Readout;R30;Входной фильтр измерителя.
+4;R331;4k7;1;Readout:R;Readout;R31;Подтяжка сигнала к питанию соответствующей группы.
+4;R332;4k7;1;Readout:R;Readout;R32;Подтяжка сигнала к питанию соответствующей группы.
+4;R333;4k7;1;Readout:R;Readout;R33;Подтяжка сигнала к питанию соответствующей группы.
+4;R334;4k7;1;Readout:R;Readout;R34;Подтяжка сигнала к питанию соответствующей группы.
+4;R335;4k7;1;Readout:R;Readout;R35;Подтяжка сигнала к питанию соответствующей группы.
+4;R336;4k7;1;Readout:R;Readout;R36;Подтяжка сигнала к питанию соответствующей группы.
+4;RS1;0R5;1;Readout:R;Readout;RS1;Шунт 0,5 Ом, 0,1 %, от 0,125 Вт. Измерительные дорожки от контактных площадок.
+4;RS2;0R5;1;Readout:R;Readout;RS2;Шунт 0,5 Ом, 0,1 %, от 0,125 Вт. Измерительные дорожки от контактных площадок.
+4;U1;OPA2333AID;1;Readout:OPA2333;Readout;U1;Двойной повторитель V1
+4;U2;ADS1115IDGS;1;Readout:ADS1115;Readout;U2;АЦП V1, адрес 0x48
+4;U3;OPA2333AID;1;Readout:OPA2333;Readout;U3;Двойной повторитель V2
+4;U4;ADS1115IDGS;1;Readout:ADS1115;Readout;U4;АЦП V2, адрес 0x49
+4;U5;INA228AIDGS;1;Readout:INA228;Readout;U5;Измеритель A1, адрес 0x40
+4;U6;INA228AIDGS;1;Readout:INA228;Readout;U6;Измеритель A2, адрес 0x41
+4;U7;ISO1640BD;1;Readout:ISO1640;Readout;U7;Изолятор I²C для V1
+4;U8;ISO1640BD;1;Readout:ISO1640;Readout;U8;Изолятор I²C для V2
+4;U9;ISO1640BD;1;Readout:ISO1640;Readout;U9;Изолятор I²C для A1 и A2
+5;C3;1u;1;Readout:C;Readout;C3;Развязка питания у DS1.
+5;C4;1u;1;Readout:C;Readout;C4;Развязка питания у DS2.
+5;C5;1u;1;Readout:C;Readout;C5;Развязка питания у DS3.
+5;C6;1u;1;Readout:C;Readout;C6;Развязка питания у DS4.
+5;DS1;OLED  /  V1;1;Readout:OLED;Readout;DS1;Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Номера относятся к жгуту.
+5;DS2;OLED  /  V2;1;Readout:OLED;Readout;DS2;Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Номера относятся к жгуту.
+5;DS3;OLED  /  A1;1;Readout:OLED;Readout;DS3;Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Номера относятся к жгуту.
+5;DS4;OLED  /  A2;1;Readout:OLED;Readout;DS4;Waveshare OLED 0,96 дюйма, SSD1315, 128 × 64, 4-wire SPI. Номера относятся к жгуту.
+5;J401;2 x 5;1;AssemblyIO:OLED10;;;Разъём с ключом, десять контактов, шаг 2,54 мм. Нумерация по парам 1–2, 3–4, 5–6, 7–8, 9–10.

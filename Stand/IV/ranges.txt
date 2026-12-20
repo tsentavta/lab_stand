@@ -1,0 +1,1 @@
+OK. 10324 operating points. E2 = 0...25 V, 0.01 V steps at 10 mA and selected limits at 10 voltages.

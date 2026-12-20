@@ -1,0 +1,16 @@
+* Учебные аппроксимации при 25 °C. Не паспортные модели.
+.model D223_EDU D(Is=1.6n N=1.85 Rs=2 Tnom=25)
+.model D9B_EDU D(Is=0.5u N=1.5 Rs=6 Eg=0.67 Tnom=25)
+.model D814D_EDU D(Is=0.8n N=1.8 Rs=3.5 BV=12.78 IBV=5m Tnom=25)
+* Выбор одной ветви. При подключённой A5 цепи A3 и R2 отключены.
+.subckt PICK h si ge z
+Rsi h si {lab==1 && dut==1 ? 0.01 : 1T}
+Rge h ge {lab==1 && dut==2 ? 0.01 : 1T}
+Rz h z {lab==1 && dut>=3 ? 0.01 : 1T}
+.ends PICK
+.subckt FLIP h l a k
+Rha h a {dut==4 ? 1T : 0.01}
+Rlk l k {dut==4 ? 1T : 0.01}
+Rhk h k {dut==4 ? 0.01 : 1T}
+Rla l a {dut==4 ? 0.01 : 1T}
+.ends FLIP

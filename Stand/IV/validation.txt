@@ -1,0 +1,1 @@
+OK. 2749 sweep points, 24 table rows. D814D at 5 mA: 12.797503 V.

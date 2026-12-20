@@ -1,0 +1,23 @@
+﻿Позиция;Тип;Количество;Назначение;Посадочное место
+J1;JST B2B-XH-A;1;E1;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J2;JST B2B-XH-A;1;E2;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J3;JST B2B-XH-A;1;Диапазон E2;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J4;JST B4B-XH-A;1;Код STM32;Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J5;JST B2B-XH-A;1;V1;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J6;JST B2B-XH-A;1;V2;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J7;JST B2B-XH-A;1;A1;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J8;JST B2B-XH-A;1;A2;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J9;Пайка провода 0,5 мм²;1;Опора IGND;Connector_Wire:SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm
+J501;JST B6B-XH-A;1;Полярность E1;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical
+J502;JST B6B-XH-A;1;Затвор и исток;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical
+J503;JST B2B-XH-A;1;Знак для STM32;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J504;JST B3B-XH-A;1;Код работы;Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J505;JST B8B-XH-A;1;Подача E2;Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical
+J506;JST B3B-XH-A;1;Диапазон E2;Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J507;JST B8B-XH-A;1;Измерение V2;Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical
+J508;JST B4B-XH-A;1;Свободный шунт;Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J510;JST B3B-XH-A;1;Вставка A4;Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J511;JST B5B-XH-A;1;Вставки A3, A5 и JP1;Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical
+J512;JST B6B-XH-A;1;R1 и JP2;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical
+R5;10 кОм, 1 %, 0,25 Вт, DIN0207;1;10k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R6;100 кОм, 1 %, 0,25 Вт, DIN0207;1;100k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal

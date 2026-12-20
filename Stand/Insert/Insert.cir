@@ -1,0 +1,7 @@
+.title KiCad schematic
+DVD2 /GE /L D9B_EDU
+DVD1 /SI /L D223_EDU
+DVD3 /ZA /ZK D814D_EDU
+XSA1 /H /SI /GE /Z PICK
+XSA2 /Z /L /ZA /ZK FLIP
+.end

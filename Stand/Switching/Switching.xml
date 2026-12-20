@@ -1,0 +1,1139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\Switching\Switching.kicad_sch</source>
+    <date>2026-12-17T02:03:00</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Коммутация стенда</title>
+        <company>Электроника    /    Панель</company>
+        <rev>07</rev>
+        <date/>
+        <source>Switching.kicad_sch</source>
+        <comment number="1" value="Схема электрическая принципиальная"/>
+        <comment number="2" value="Лабораторные работы 1, 2 и 5"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>E1</value>
+      <fields>
+        <field name="Описание">2 конт. • Power J2. 1 E1_P, 2 E1_N</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack2" description=""/>
+      <property name="Описание" value="2 конт. • Power J2. 1 E1_P, 2 E1_N"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>081ef5a5-162c-59ed-87ff-c5c206ee67b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>E2</value>
+      <fields>
+        <field name="Описание">2 конт. • Power J3. 1 E2_P, 2 E2_N</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack2" description=""/>
+      <property name="Описание" value="2 конт. • Power J3. 1 E2_P, 2 E2_N"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d51be2f1-907c-56ad-8d9c-9f34cc6140dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>S2.C3</value>
+      <fields>
+        <field name="Описание">2 конт. • Power J4. 1 RANGE, 2 RNG_N</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack2" description=""/>
+      <property name="Описание" value="2 конт. • Power J4. 1 RANGE, 2 RNG_N"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca426485-bc58-57f4-bafa-8ba84545c28d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Режим</value>
+      <fields>
+        <field name="Описание">4 конт. • Readout J2. 1 DGND, 2 NEG, 3 FET, 4 LAB5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack4" description=""/>
+      <property name="Описание" value="4 конт. • Readout J2. 1 DGND, 2 NEG, 3 FET, 4 LAB5"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06a362ad-99eb-57e0-9b30-e5360ac5c87e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>V1</value>
+      <fields>
+        <field name="Описание">2 конт. • Readout J3. 1 E1_P, 2 E1_N</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack2" description=""/>
+      <property name="Описание" value="2 конт. • Readout J3. 1 E1_P, 2 E1_N"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c4f9f186-415f-5dc5-9dc5-abdb87ddaf8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>V2</value>
+      <fields>
+        <field name="Описание">2 конт. • Readout J4. 1 V2_P, 2 V2_N</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack2" description=""/>
+      <property name="Описание" value="2 конт. • Readout J4. 1 V2_P, 2 V2_N"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c161eb0f-7004-5a20-be3d-c274fad5ec8b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>A1</value>
+      <fields>
+        <field name="Описание">2 конт. • Readout J5. 1 F_P, 2 DRAIN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack2" description=""/>
+      <property name="Описание" value="2 конт. • Readout J5. 1 F_P, 2 DRAIN"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9451e8ac-8a47-52ee-b7e8-cb0e64320d66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>A2</value>
+      <fields>
+        <field name="Описание">2 конт. • Readout J6. 1 KAT, 2 SENSE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack2" description=""/>
+      <property name="Описание" value="2 конт. • Readout J6. 1 KAT, 2 SENSE"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>344dc6db-02b5-55a8-b5f8-a51f928c7b4e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>IGND</value>
+      <fields>
+        <field name="Описание">1 конт. • Readout J7. 1 E2_N</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Jack1" description=""/>
+      <property name="Описание" value="1 конт. • Readout J7. 1 E2_N"/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2cc5fde-a396-5c2f-b0ad-ce3af8030f59</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>LINK</value>
+      <fields>
+        <field name="Описание">Съёмная перемычка X14–X13. Два штекера 4 мм.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Cord" description=""/>
+      <property name="Описание" value="Съёмная перемычка X14–X13. Два штекера 4 мм."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c3c6534-dc27-567e-bafd-0823c0f451b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP2">
+      <value>LINK</value>
+      <fields>
+        <field name="Описание">Съёмная перемычка X19–X20. Два штекера 4 мм.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Cord" description=""/>
+      <property name="Описание" value="Съёмная перемычка X19–X20. Два штекера 4 мм."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>742609fa-6435-5a5d-8489-76ab156180a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1k</value>
+      <fields>
+        <field name="Описание">Съёмный резистор 1 кОм, 0,1 %, 0,5 Вт между X16 и X17.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Resistor" description=""/>
+      <property name="Описание" value="Съёмный резистор 1 кОм, 0,1 %, 0,5 Вт между X16 и X17."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1097686f-c996-527d-aede-008fb3569c25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <fields>
+        <field name="Описание">10 кОм, 1 %, 0,25 Вт. К неактивному шунту через S3.3.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Resistor" description=""/>
+      <property name="Описание" value="10 кОм, 1 %, 0,25 Вт. К неактивному шунту через S3.3."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>701af8b0-81fd-5295-ab6b-5831ecde7855</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100k</value>
+      <fields>
+        <field name="Описание">100 кОм, 1 %, 0,125 Вт. Между X1 и X3 только в работах 1 и 5.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Resistor" description=""/>
+      <property name="Описание" value="100 кОм, 1 %, 0,125 Вт. Между X1 и X3 только в работах 1 и 5."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7efdf62-a194-5622-b05b-0c64ca74a545</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S1">
+      <value>71A30-01-3-02N</value>
+      <fields>
+        <field name="Описание">Отдельный вал. 3 полюса, 2 положения. Выводы 3, 4, 7, 8, 11, 12 резерв.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Rotary2" description=""/>
+      <property name="Описание" value="Отдельный вал. 3 полюса, 2 положения. Выводы 3, 4, 7, 8, 11, 12 резерв."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9cbb726-34b7-566c-9d37-b2ce00924345</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="C1"/>
+            <pin num="C2"/>
+            <pin num="C3"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S2">
+      <value>71A30-03-3-03N</value>
+      <fields>
+        <field name="Описание">Один переключатель Grayhill с тремя галетами S2, S3, S4. 9 полюсов, 3 положения.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Rotary3" description=""/>
+      <property name="Описание" value="Один переключатель Grayhill с тремя галетами S2, S3, S4. 9 полюсов, 3 положения."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17c7fff5-6ed4-559e-a4e9-7fc5057d9f9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="C1"/>
+            <pin num="C2"/>
+            <pin num="C3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="12"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S3">
+      <value>71A30-03-3-03N</value>
+      <fields>
+        <field name="Описание">Средняя галета S2–S4. Переключение V2 и привязка неактивного шунта через R5. Входит в S2.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Rotary3" description=""/>
+      <property name="Описание" value="Средняя галета S2–S4. Переключение V2 и привязка неактивного шунта через R5. Входит в S2."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>888f3102-eb48-59f0-9623-70578ae9a663</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="C1"/>
+            <pin num="C2"/>
+            <pin num="C3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="12"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S4">
+      <value>71A30-03-3-03N</value>
+      <fields>
+        <field name="Описание">Задняя галета S2–S4. Подключение E1 и выбор номера работы. Входит в S2.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Rotary3" description=""/>
+      <property name="Описание" value="Задняя галета S2–S4. Подключение E1 и выбор номера работы. Входит в S2."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21ac4ff0-3527-5b98-a780-e4f1dcc1babd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="C1"/>
+            <pin num="C2"/>
+            <pin num="C3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="12"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X1">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь GATE.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь GATE."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f6827c81-795b-56c6-8473-00a0e9524735</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X2">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь DRAIN.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь DRAIN."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9b6bf63-f411-5b79-a236-6065c7b34c5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X3">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь SOURCE.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь SOURCE."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b228dd1f-4e88-51bf-9489-64151165f9a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X10">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь KAT.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь KAT."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59d04e5e-40b2-55e7-a062-d4be73508be8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X11">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь ANOD.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь ANOD."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f41ac4cb-34aa-5077-9ae5-24292f8ec11c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X12">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь ANOD.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь ANOD."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8689b07c-0948-558e-b7b1-98dde31f87db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X13">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь ANOD.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь ANOD."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e59773e5-6d08-5526-bcaa-2dc1ef3a5cce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X14">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь D_P.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь D_P."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9717ec7a-3267-5123-b190-bbdce8e4f0cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X15">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь SENSE.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь SENSE."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ed15805-c9e0-5a3d-95d4-6805306f5754</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X16">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь SENSE.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь SENSE."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>542bf257-c5e7-5dac-8098-064f1d0e526b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X17">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь R_RET.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь R_RET."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72def121-66ca-5866-8e8d-4c59214f59ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X18">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь R_RET.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь R_RET."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5cc3a3e8-86d0-5164-887e-21503e5d0eb3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X19">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь R_RET.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь R_RET."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>176251fb-9e60-5cca-9622-db2aa188fd64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X20">
+      <value>4 mm</value>
+      <fields>
+        <field name="Описание">Изолированное гнездо 4 мм. Цепь D_N.</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switching" part="Socket" description=""/>
+      <property name="Описание" value="Изолированное гнездо 4 мм. Цепь D_N."/>
+      <property name="Sheetname" value="Switching"/>
+      <property name="Sheetfile" value="Switching.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ffa9b5a-c37f-5e7c-8940-ccf9482bc59f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Switching" part="Cord">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Cord</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switching" part="Jack1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Jack1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switching" part="Jack2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Jack2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switching" part="Jack4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Jack4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switching" part="Resistor">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switching" part="Rotary2">
+      <fields>
+        <field name="Reference">S</field>
+        <field name="Value">Rotary2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+        <pin num="11" name="11" type="passive"/>
+        <pin num="12" name="12" type="passive"/>
+        <pin num="C1" name="C1" type="passive"/>
+        <pin num="C2" name="C2" type="passive"/>
+        <pin num="C3" name="C3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switching" part="Rotary3">
+      <fields>
+        <field name="Reference">S</field>
+        <field name="Value">Rotary3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+        <pin num="11" name="11" type="passive"/>
+        <pin num="12" name="12" type="passive"/>
+        <pin num="C1" name="C1" type="passive"/>
+        <pin num="C2" name="C2" type="passive"/>
+        <pin num="C3" name="C3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switching" part="Socket">
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">Socket</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Switching">
+      <uri>${KIPRJMOD}/Switching.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ANOD" class="Default">
+      <node ref="JP1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="X11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X13" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/DGND" class="Default">
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S1" pin="C3" pinfunction="C3_C3" pintype="passive"/>
+      <node ref="S4" pin="C3" pinfunction="C3_C3" pintype="passive"/>
+    </net>
+    <net code="3" name="/DRAIN" class="Default">
+      <node ref="J7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="X2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/D_N" class="Default">
+      <node ref="JP2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S2" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="S2" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="X20" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/D_P" class="Default">
+      <node ref="JP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S2" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="S3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S3" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="X14" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/E1_N" class="Default">
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S1" pin="6" pinfunction="6_6" pintype="passive"/>
+    </net>
+    <net code="7" name="/E1_P" class="Default">
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S1" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="8" name="/E2_N" class="Default">
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S2" pin="C2" pinfunction="C2_C2" pintype="passive"/>
+    </net>
+    <net code="9" name="/E2_P" class="Default">
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S2" pin="C1" pinfunction="C1_C1" pintype="passive"/>
+    </net>
+    <net code="10" name="/FET" class="Default">
+      <node ref="J4" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="S4" pin="10" pinfunction="10_10" pintype="passive"/>
+    </net>
+    <net code="11" name="/F_P" class="Default">
+      <node ref="J7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S3" pin="11" pinfunction="11_11" pintype="passive"/>
+      <node ref="S3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S3" pin="9" pinfunction="9_9" pintype="passive"/>
+    </net>
+    <net code="12" name="/GATE" class="Default">
+      <node ref="S4" pin="C1" pinfunction="C1_C1" pintype="passive"/>
+      <node ref="X1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="13" name="/G_OFF" class="Default">
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S4" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="14" name="/G_SEL" class="Default">
+      <node ref="S1" pin="C1" pinfunction="C1_C1" pintype="passive"/>
+      <node ref="S4" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="15" name="/KAT" class="Default">
+      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X10" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="16" name="/LAB5" class="Default">
+      <node ref="J4" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="S4" pin="11" pinfunction="11_11" pintype="passive"/>
+    </net>
+    <net code="17" name="/NEG" class="Default">
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S1" pin="9" pinfunction="9_9" pintype="passive"/>
+    </net>
+    <net code="18" name="/PARK" class="Default">
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S3" pin="C3" pinfunction="C3_C3" pintype="passive"/>
+    </net>
+    <net code="19" name="/RANGE" class="Default">
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S2" pin="C3" pinfunction="C3_C3" pintype="passive"/>
+    </net>
+    <net code="20" name="/RNG_N" class="Default">
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S2" pin="11" pinfunction="11_11" pintype="passive"/>
+      <node ref="S2" pin="9" pinfunction="9_9" pintype="passive"/>
+    </net>
+    <net code="21" name="/R_RET" class="Default">
+      <node ref="JP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="X17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X19" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="22" name="/SENSE" class="Default">
+      <node ref="J8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S3" pin="10" pinfunction="10_10" pintype="passive"/>
+      <node ref="S3" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="S3" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="X15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X16" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="/SOURCE" class="Default">
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S2" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="S3" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="S4" pin="C2" pinfunction="C2_C2" pintype="passive"/>
+      <node ref="X3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="24" name="/S_SEL" class="Default">
+      <node ref="S1" pin="C2" pinfunction="C2_C2" pintype="passive"/>
+      <node ref="S4" pin="6" pinfunction="6_6" pintype="passive"/>
+    </net>
+    <net code="25" name="/V2_N" class="Default">
+      <node ref="J6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="S3" pin="C2" pinfunction="C2_C2" pintype="passive"/>
+    </net>
+    <net code="26" name="/V2_P" class="Default">
+      <node ref="J6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="S3" pin="C1" pinfunction="C1_C1" pintype="passive"/>
+    </net>
+    <net code="27" name="unconnected-(S1-Pad3)" class="Default">
+      <node ref="S1" pin="3" pinfunction="3_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(S1-Pad4)" class="Default">
+      <node ref="S1" pin="4" pinfunction="4_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(S1-Pad7)" class="Default">
+      <node ref="S1" pin="7" pinfunction="7_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(S1-Pad8)" class="Default">
+      <node ref="S1" pin="8" pinfunction="8_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(S1-Pad10)" class="Default">
+      <node ref="S1" pin="10" pinfunction="10_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(S1-Pad11)" class="Default">
+      <node ref="S1" pin="11" pinfunction="11_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(S1-Pad12)" class="Default">
+      <node ref="S1" pin="12" pinfunction="12_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(S2-Pad4)" class="Default">
+      <node ref="S2" pin="4" pinfunction="4_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(S2-Pad8)" class="Default">
+      <node ref="S2" pin="8" pinfunction="8_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(S2-Pad10)" class="Default">
+      <node ref="S2" pin="10" pinfunction="10_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(S2-Pad12)" class="Default">
+      <node ref="S2" pin="12" pinfunction="12_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(S3-Pad4)" class="Default">
+      <node ref="S3" pin="4" pinfunction="4_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(S3-Pad8)" class="Default">
+      <node ref="S3" pin="8" pinfunction="8_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(S3-Pad12)" class="Default">
+      <node ref="S3" pin="12" pinfunction="12_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(S4-Pad4)" class="Default">
+      <node ref="S4" pin="4" pinfunction="4_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(S4-Pad5)" class="Default">
+      <node ref="S4" pin="5" pinfunction="5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(S4-Pad7)" class="Default">
+      <node ref="S4" pin="7" pinfunction="7_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(S4-Pad8)" class="Default">
+      <node ref="S4" pin="8" pinfunction="8_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(S4-Pad9)" class="Default">
+      <node ref="S4" pin="9" pinfunction="9_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(S4-Pad12)" class="Default">
+      <node ref="S4" pin="12" pinfunction="12_12" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

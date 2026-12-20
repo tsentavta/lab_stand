@@ -1,0 +1,26 @@
+﻿Контакт PCB2;Цепь на PCB2;Контакт стенда;Сигнал в Assembly;Соединитель на PCB2
+J301.1;/5V_IN;J10.1;5V_IN;Phoenix Contact MSTBVA 2,5/2-G-5,08
+J301.2;/DGND;J10.2;DGND;Phoenix Contact MSTBVA 2,5/2-G-5,08
+J302.1;/DGND;J4.1;DGND;JST B4B-XH-A
+J302.2;/NEG;J4.2;NEG;JST B4B-XH-A
+J302.3;/FET;J4.3;FET;JST B4B-XH-A
+J302.4;/LAB5;J4.4;LAB5;JST B4B-XH-A
+J303.1;/V1P;J5.1;E1_P;Phoenix Contact MKDS 1,5/2-5,08
+J303.2;/V1N;J5.2;E1_N;Phoenix Contact MKDS 1,5/2-5,08
+J304.1;/V2P;J6.1;V2_P;Phoenix Contact MKDS 1,5/2-5,08
+J304.2;/V2N;J6.2;V2_N;Phoenix Contact MKDS 1,5/2-5,08
+J305.1;/I1P;J7.1;F_P;JST B2B-XH-A
+J305.2;/I1N;J7.2;DRAIN;JST B2B-XH-A
+J306.1;/I2P;J8.1;KAT;JST B2B-XH-A
+J306.2;/I2N;J8.2;SENSE;JST B2B-XH-A
+J307.1;/IGND;J9.1;E2_N;Провод 0,5 мм² под пайку
+J308.1;/3V3;J401.1;3V3;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.2;/DGND;J401.2;DGND;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.3;/SCK;J401.3;SCK;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.4;/MOSI;J401.4;MOSI;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.5;/DC;J401.5;DC;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.6;/RST;J401.6;RST;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.7;/CS_V1;J401.7;CS_V1;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.8;/CS_V2;J401.8;CS_V2;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.9;/CS_A1;J401.9;CS_A1;IDC 2×5, 2,54 мм, вертикальный с ключом
+J308.10;/CS_A2;J401.10;CS_A2;IDC 2×5, 2,54 мм, вертикальный с ключом

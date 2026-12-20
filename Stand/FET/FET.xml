@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\FET\FET.kicad_sch</source>
+    <date>2026-12-15T10:00:34</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Полевые транзисторы   /   A4</title>
+        <company>Электроника</company>
+        <rev>04</rev>
+        <date/>
+        <source>FET.kicad_sch</source>
+        <comment number="1" value="Выбор образца SA1"/>
+        <comment number="2" value="Лабораторная работа 2"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="R1">
+      <value>10 МОм</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="R" model="10Meg" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Bias" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;R&quot; model=&quot;10Meg&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7b89234-cc4d-551f-84c5-0717a57619c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10 МОм</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="R" model="10Meg" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Bias" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;R&quot; model=&quot;10Meg&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb3f1b26-25fc-5abd-8d3b-e5ed86fb36ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10 МОм</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="R" model="10Meg" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Bias" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;R&quot; model=&quot;10Meg&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb9935e5-6c02-5b83-87ca-05ffbdc7f668</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SA1">
+      <value>2P3T</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="PICK_FET" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Select" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;PICK_FET&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb192820-ea8f-5470-b383-633c06f06a81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="VT1">
+      <value>КП303</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="J303" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="JFET" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;J303&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3"/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1550517b-e009-5b60-9c7f-77115d24daf0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="VT2">
+      <value>КП305</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="M305" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Depletion" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;M305&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3"/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b76f4d51-c6c9-5f04-b767-ce6542e81f2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="VT3">
+      <value>2N7000</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="M7000" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Enhancement" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;M7000&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3"/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55792d9f-5217-539f-88c1-07beafdac758</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP1">
+      <value>X1   /   Затвор</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Lead" description=""/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>623c48de-79f4-5474-9de2-7ec004ccff94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP2">
+      <value>X2   /   Сток</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Lead" description=""/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de3e6518-b614-54ce-8801-7600e39c31f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP3">
+      <value>X3   /   Исток</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FET" part="Lead" description=""/>
+      <property name="Sheetname" value="FET"/>
+      <property name="Sheetfile" value="FET.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ebb1ab67-d0fe-54f5-8667-9bf0c69e78a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="FET" part="Bias">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Bias</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FET" part="Depletion">
+      <fields>
+        <field name="Reference">VT</field>
+        <field name="Value">Depletion</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D" type="passive"/>
+        <pin num="2" name="G" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FET" part="Enhancement">
+      <fields>
+        <field name="Reference">VT</field>
+        <field name="Value">Enhancement</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D" type="passive"/>
+        <pin num="2" name="G" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FET" part="JFET">
+      <fields>
+        <field name="Reference">VT</field>
+        <field name="Value">JFET</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D" type="passive"/>
+        <pin num="2" name="G" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FET" part="Lead">
+      <fields>
+        <field name="Reference">XP</field>
+        <field name="Value">Lead</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PLUG" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FET" part="Select">
+      <fields>
+        <field name="Reference">SA</field>
+        <field name="Value">Select</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="G1" type="passive"/>
+        <pin num="3" name="G2" type="passive"/>
+        <pin num="4" name="G3" type="passive"/>
+        <pin num="5" name="D" type="passive"/>
+        <pin num="6" name="D1" type="passive"/>
+        <pin num="7" name="D2" type="passive"/>
+        <pin num="8" name="D3" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="FET">
+      <uri>${KIPRJMOD}/FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/D" class="Default">
+      <node ref="SA1" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="XP2" pin="1" pinfunction="PLUG_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/D1" class="Default">
+      <node ref="SA1" pin="6" pinfunction="D1_6" pintype="passive"/>
+      <node ref="VT1" pin="1" pinfunction="D_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/D2" class="Default">
+      <node ref="SA1" pin="7" pinfunction="D2_7" pintype="passive"/>
+      <node ref="VT2" pin="1" pinfunction="D_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/D3" class="Default">
+      <node ref="SA1" pin="8" pinfunction="D3_8" pintype="passive"/>
+      <node ref="VT3" pin="1" pinfunction="D_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/G" class="Default">
+      <node ref="SA1" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="XP1" pin="1" pinfunction="PLUG_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/G1" class="Default">
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SA1" pin="2" pinfunction="G1_2" pintype="passive"/>
+      <node ref="VT1" pin="2" pinfunction="G_2" pintype="passive"/>
+    </net>
+    <net code="7" name="/G2" class="Default">
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SA1" pin="3" pinfunction="G2_3" pintype="passive"/>
+      <node ref="VT2" pin="2" pinfunction="G_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/G3" class="Default">
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SA1" pin="4" pinfunction="G3_4" pintype="passive"/>
+      <node ref="VT3" pin="2" pinfunction="G_2" pintype="passive"/>
+    </net>
+    <net code="9" name="/S" class="Default">
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="VT1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="VT2" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="VT3" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="XP3" pin="1" pinfunction="PLUG_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

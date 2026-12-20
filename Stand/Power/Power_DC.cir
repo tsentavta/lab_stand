@@ -1,0 +1,86 @@
+Power DC from KiCad XML
+.temp 25
+.op
+.options itl1=500 reltol=1e-6 abstol=1e-12 vntol=1e-8
+* Secondary E1. Floating supply with a numerical DC reference.
+Vh1 h1 net__ps1_com_ 15.0
+Vl1 net__ps1_com_ l1 15.0
+Rref1 l1 0 1Meg
+R101 h1 ref1 15000
+R102 net__u103_out_ reg1 24.9
+R103 net__u103_set_ net__r103_pad2_ 22100
+R104 net__u103_set_ net__jp101_pad1_ 6190
+R105 net__rv102_w_ e1_n 2200000
+R106 net__rv102_w_ net__u104_in__ 4700
+R107 e1_n fb1 100000
+R108 fb1 reg1 300000
+R111 net__u104_out_ net__d101_k_ 33
+R112 net__sw101_off_ e1_n 100
+C103 h1 net__ps1_com_ 4.7e-06
+C104 net__ps1_com_ l1 4.7e-06
+C105 ref1 e1_n 1e-07
+C106 e1_n l1 1e-07
+C107 h1 l1 1e-07
+C108 net__u104_in__ e1_n 1e-06
+C109 fb1 net__u104_out_ 4.7e-11
+C110 h1 l1 1e-07
+C111 reg1 e1_n 1e-09
+BD101 reg1 net__d101_k_ I=max(0,(v(reg1,net__d101_k_)-.7)/5)
+BD102 e1_n e1_p I=max(0,(v(e1_n,e1_p)-.7)/5)
+Vz11 ref1 e1_n 2.5
+Vz12 e1_n l1 2.048
+Iset1 h1 net__u103_set_ 10u
+Ecs1 net__u103_out_ h1 net__u103_set_ h1 1
+Rcal1 net__r103_pad2_ reg1 2277.1
+Rlow1 net__jp101_pad1_ reg1 1T
+Rpot1a e1_n net__rv102_w_ 10000.0
+Rpot1b net__rv102_w_ ref1 0.001
+Bamp1 oa1 l1 V=min(29.8,1e6*v(net__u104_in__,fb1))
+Ro1 oa1 net__u104_out_ 10
+Iq1 h1 l1 1m
+Rsw11 e1_p reg1 10m
+Rsw13 e1_p net__sw101_off_ 1T
+Rload1 e1_p e1_n 2000
+* Secondary E2. Floating supply with a numerical DC reference.
+Vh2 h2 net__ps2_com_ 15.0
+Vl2 net__ps2_com_ l2 15.0
+Rref2 l2 0 1Meg
+R201 h2 ref2 15000
+R202 net__u203_out_ reg2 24.9
+R203 net__u203_set_ net__r203_pad2_ 22100
+R204 net__u203_set_ net__jp201_pad1_ 6190
+R205 net__rv202_w_ e2_n 2200000
+R206 net__rv202_w_ net__u204_in__ 4700
+R207 e2_n fb2 100000
+R208 fb2 reg2 300000
+R209 fb2 net__j4_pad1_ 100000
+R210 fb2 net__j4_pad1_ 100000
+R211 net__u204_out_ net__d201_k_ 33
+R212 net__sw201_off_ e2_n 100
+C203 h2 net__ps2_com_ 4.7e-06
+C204 net__ps2_com_ l2 4.7e-06
+C205 ref2 e2_n 1e-07
+C206 e2_n l2 1e-07
+C207 h2 l2 1e-07
+C208 net__u204_in__ e2_n 1e-06
+C209 fb2 net__u204_out_ 4.7e-11
+C210 h2 l2 1e-07
+C211 reg2 e2_n 1e-09
+BD201 reg2 net__d201_k_ I=max(0,(v(reg2,net__d201_k_)-.7)/5)
+BD202 e2_n e2_p I=max(0,(v(e2_n,e2_p)-.7)/5)
+Vz21 ref2 e2_n 2.5
+Vz22 e2_n l2 2.048
+Iset2 h2 net__u203_set_ 10u
+Ecs2 net__u203_out_ h2 net__u203_set_ h2 1
+Rcal2 net__r203_pad2_ reg2 2277.1
+Rlow2 net__jp201_pad1_ reg2 1T
+Rpot2a e2_n net__rv202_w_ 10000.0
+Rpot2b net__rv202_w_ ref2 0.001
+Rrange net__j4_pad1_ e2_n 1m
+Bamp2 oa2 l2 V=min(29.8,1e6*v(net__u204_in__,fb2))
+Ro2 oa2 net__u204_out_ 10
+Iq2 h2 l2 1m
+Rsw21 e2_p reg2 10m
+Rsw23 e2_p net__sw201_off_ 1T
+Rload2 e2_p e2_n 2700
+.end

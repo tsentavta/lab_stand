@@ -1,0 +1,10 @@
+﻿Позиция;Тип;Количество;Сторона;Посадочное место;Примечание
+C3;1 мкФ X7R, ≥10 В, 1206;1;B;Capacitor_SMD:C_1206_3216Metric;Рядом с DS1
+C4;1 мкФ X7R, ≥10 В, 1206;1;B;Capacitor_SMD:C_1206_3216Metric;Рядом с DS2
+C5;1 мкФ X7R, ≥10 В, 1206;1;B;Capacitor_SMD:C_1206_3216Metric;Рядом с DS3
+C6;1 мкФ X7R, ≥10 В, 1206;1;B;Capacitor_SMD:C_1206_3216Metric;Рядом с DS4
+DS1;Waveshare 0.96inch OLED Module (D), SSD1315;1;F;PCB3:Waveshare_OLED_096_D;V1. 128×64, белый. Гнёзда и крепёж учтены в Hardware.csv.
+DS2;Waveshare 0.96inch OLED Module (D), SSD1315;1;F;PCB3:Waveshare_OLED_096_D;V2. 128×64, белый. Гнёзда и крепёж учтены в Hardware.csv.
+DS3;Waveshare 0.96inch OLED Module (D), SSD1315;1;F;PCB3:Waveshare_OLED_096_D;A1. 128×64, белый. Гнёзда и крепёж учтены в Hardware.csv.
+DS4;Waveshare 0.96inch OLED Module (D), SSD1315;1;F;PCB3:Waveshare_OLED_096_D;A2. 128×64, белый. Гнёзда и крепёж учтены в Hardware.csv.
+J401;IDC 2×5, шаг 2,54 мм, вертикальный с ключом;1;B;Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical;Прямой шлейф с J308. Совместить обозначения контакта 1.

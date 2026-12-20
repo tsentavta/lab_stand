@@ -1,0 +1,26 @@
+﻿Вставка;Цепь;Контакты для монтажа;Исходная цепь KiCad
+A3;GE;VD2.A   SA1.3;/GE
+A3;H;XP1   SA1.1   SA1.5;/H
+A3;L;VD1.K   VD2.K   XP2   SA2.5;/L
+A3;NC;SA1.6   SA1.7   SA1.8   SA1.9   SA1.10;Оставить каждый контакт свободным
+A3;SI;VD1.A   SA1.2;/SI
+A3;Z;SA1.4   SA2.2;/Z
+A3;ZA;VD3.A   SA2.1   SA2.6;/ZA
+A3;ZK;VD3.K   SA2.3   SA2.4;/ZK
+A4;D;XP2   SA1.6   SA1.10;/D
+A4;D1;VT1.D   SA1.7;/D1
+A4;D2;VT2.D   SA1.8;/D2
+A4;D3;VT3.D   SA1.9;/D3
+A4;G;XP1   SA1.1   SA1.5;/G
+A4;G1;R1.1   VT1.G   SA1.2;/G1
+A4;G2;R2.1   VT2.G   SA1.3;/G2
+A4;G3;R3.1   VT3.G   SA1.4;/G3
+A4;S;R1.2   R2.2   R3.2   VT1.S   VT2.S   VT3.S   XP3;/S
+A5;BUS;DA1.10   DA1.11   DA1.3   DA1.6   DA1.8   DA1.9   XP1;/BUS
+A5;NC;DA1.13   DA1.14;Оставить каждый контакт свободным
+A5;P12;DA1.12   J5;/P12
+A5;P1_2;DA1.1   DA1.2   J4;/P1_2
+A5;P4;DA1.4   J3;/P4
+A5;P5;DA1.5   J2;/P5
+A5;P7;DA1.7   J1;/P7
+A5;PROBE;XP3   XP2;/PROBE

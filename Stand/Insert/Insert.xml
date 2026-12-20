@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\1_GPT_Projects\РЭС\lab_stend\Stand\Insert\Insert.kicad_sch</source>
+    <date>2026-12-15T10:00:37</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Диодная вставка   /   X11, X10</title>
+        <company>Электроника</company>
+        <rev>03</rev>
+        <date/>
+        <source>Insert.kicad_sch</source>
+        <comment number="1" value="Переключатели SA1 и SA2"/>
+        <comment number="2" value="Лабораторная работа 1"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="SA1">
+      <value>1P3T</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="PICK" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Insert" part="Select" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;PICK&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4"/>
+      <property name="Sheetname" value="Insert"/>
+      <property name="Sheetfile" value="Insert.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63c9c16d-3d83-5d26-bc0e-96cfd40bd513</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SA2">
+      <value>2P2T</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="X" model="FLIP" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2 3=3 4=4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Insert" part="Reverse" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;X&quot; model=&quot;FLIP&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2 3=3 4=4"/>
+      <property name="Sheetname" value="Insert"/>
+      <property name="Sheetfile" value="Insert.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d342ec0-59e6-5319-97ff-c8f675754b17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="VD1">
+      <value>Д223</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="D" model="D223_EDU" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Insert" part="Diode" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;D&quot; model=&quot;D223_EDU&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Insert"/>
+      <property name="Sheetfile" value="Insert.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c2efb0ab-354b-59da-98a2-768bf57b5900</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="VD2">
+      <value>Д9Б</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="D" model="D9B_EDU" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Insert" part="Diode" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;D&quot; model=&quot;D9B_EDU&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Insert"/>
+      <property name="Sheetfile" value="Insert.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed222966-eb03-5bbf-9abf-e3f325326d72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="VD3">
+      <value>Д814Д</value>
+      <fields>
+        <field name="Sim.Device">SPICE</field>
+        <field name="Sim.Params">type="D" model="D814D_EDU" lib=""</field>
+        <field name="Sim.Pins">1=1 2=2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Insert" part="Zener" description=""/>
+      <property name="Sim.Device" value="SPICE"/>
+      <property name="Sim.Params" value="type=&quot;D&quot; model=&quot;D814D_EDU&quot; lib=&quot;&quot;"/>
+      <property name="Sim.Pins" value="1=1 2=2"/>
+      <property name="Sheetname" value="Insert"/>
+      <property name="Sheetfile" value="Insert.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>408b26b8-c239-53d2-a909-d56d283f7c95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP1">
+      <value>X11</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Insert" part="Lead" description=""/>
+      <property name="Sheetname" value="Insert"/>
+      <property name="Sheetfile" value="Insert.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>637264bc-7abb-5062-9f63-2ebf9290ae1c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP2">
+      <value>X10</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Insert" part="Lead" description=""/>
+      <property name="Sheetname" value="Insert"/>
+      <property name="Sheetfile" value="Insert.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aa40d867-c756-5855-95cd-9f3b03f53334</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Insert" part="Diode">
+      <fields>
+        <field name="Reference">VD</field>
+        <field name="Value">Diode</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="K" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Insert" part="Lead">
+      <fields>
+        <field name="Reference">XP</field>
+        <field name="Value">Lead</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PLUG" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Insert" part="Reverse">
+      <fields>
+        <field name="Reference">SA</field>
+        <field name="Value">Reverse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="H" type="passive"/>
+        <pin num="2" name="L" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+        <pin num="4" name="K" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Insert" part="Select">
+      <fields>
+        <field name="Reference">SA</field>
+        <field name="Value">Select</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COM" type="passive"/>
+        <pin num="2" name="SI" type="passive"/>
+        <pin num="3" name="GE" type="passive"/>
+        <pin num="4" name="Z" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Insert" part="Zener">
+      <fields>
+        <field name="Reference">VD</field>
+        <field name="Value">Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="K" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Insert">
+      <uri>${KIPRJMOD}/Insert.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/GE" class="Default">
+      <node ref="SA1" pin="3" pinfunction="GE_3" pintype="passive"/>
+      <node ref="VD2" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/H" class="Default">
+      <node ref="SA1" pin="1" pinfunction="COM_1" pintype="passive"/>
+      <node ref="XP1" pin="1" pinfunction="PLUG_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/L" class="Default">
+      <node ref="SA2" pin="2" pinfunction="L_2" pintype="passive"/>
+      <node ref="VD1" pin="2" pinfunction="K_2" pintype="passive"/>
+      <node ref="VD2" pin="2" pinfunction="K_2" pintype="passive"/>
+      <node ref="XP2" pin="1" pinfunction="PLUG_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/SI" class="Default">
+      <node ref="SA1" pin="2" pinfunction="SI_2" pintype="passive"/>
+      <node ref="VD1" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/Z" class="Default">
+      <node ref="SA1" pin="4" pinfunction="Z_4" pintype="passive"/>
+      <node ref="SA2" pin="1" pinfunction="H_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/ZA" class="Default">
+      <node ref="SA2" pin="3" pinfunction="A_3" pintype="passive"/>
+      <node ref="VD3" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="7" name="/ZK" class="Default">
+      <node ref="SA2" pin="4" pinfunction="K_4" pintype="passive"/>
+      <node ref="VD3" pin="2" pinfunction="K_2" pintype="passive"/>
+    </net>
+  </nets>
+</export>
