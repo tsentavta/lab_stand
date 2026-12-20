@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "filename": "Mono.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "107b23be-fec4-55b1-97a0-733e543eae35",
+      "Mono"
+    ],
+    [
+      "c2d51026-dff6-5460-92fc-65a277a5e5b9",
+      "Power"
+    ],
+    [
+      "7a6a1d7d-19e1-5f72-a112-39b645106886",
+      "Meters"
+    ],
+    [
+      "4d4f3e13-ccd6-5482-bd72-ba0258ce7fcb",
+      "Display"
+    ],
+    [
+      "fc8bef85-af0b-55b0-8a13-74936bb15c77",
+      "Switching"
+    ]
+  ],
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.16,
+        "min_track_width": 0.18,
+        "min_via_diameter": 0.6,
+        "min_via_annular_width": 0.14,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.5,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.3,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 0.75,
+        "min_text_thickness": 0.12
+      },
+      "track_widths": [
+        0,
+        0.2,
+        0.22,
+        0.25,
+        0.3,
+        0.4,
+        0.55,
+        0.8,
+        1.2
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0,
+          "drill": 0
+        },
+        {
+          "diameter": 0.65,
+          "drill": 0.3
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.18,
+        "track_width": 0.25,
+        "via_diameter": 0.65,
+        "via_drill": 0.3
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  }
+}
