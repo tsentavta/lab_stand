@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="690" viewBox="0 0 1180 690">
+<rect width="1180" height="690" fill="#f3f6f7"/>
+<g font-family="Arial, sans-serif" fill="#17344a">
+<text x="42" y="52" fill="#17344a" font-size="32" font-weight="700" text-anchor="start">Подключение четырёх индикаторов OLED</text>
+<text x="1136" y="50" fill="#086d72" font-size="18" font-weight="700" text-anchor="end">COMPACT   /   16</text>
+<rect x="42" y="78" width="265" height="54" rx="6" fill="#17344a"/>
+<text x="58" y="113" fill="#95efe1" font-size="23" font-weight="700" text-anchor="start">V1</text>
+<text x="119" y="112" fill="white" font-size="21" font-weight="600" text-anchor="start">J402   →   DS1</text>
+<rect x="319" y="78" width="265" height="54" rx="6" fill="#17344a"/>
+<text x="335" y="113" fill="#95efe1" font-size="23" font-weight="700" text-anchor="start">V2</text>
+<text x="396" y="112" fill="white" font-size="21" font-weight="600" text-anchor="start">J403   →   DS2</text>
+<rect x="596" y="78" width="265" height="54" rx="6" fill="#17344a"/>
+<text x="612" y="113" fill="#95efe1" font-size="23" font-weight="700" text-anchor="start">A1</text>
+<text x="673" y="112" fill="white" font-size="21" font-weight="600" text-anchor="start">J404   →   DS3</text>
+<rect x="873" y="78" width="265" height="54" rx="6" fill="#17344a"/>
+<text x="889" y="113" fill="#95efe1" font-size="23" font-weight="700" text-anchor="start">A2</text>
+<text x="950" y="112" fill="white" font-size="21" font-weight="600" text-anchor="start">J405   →   DS4</text>
+<rect x="42" y="153" width="666" height="442" rx="6" fill="white"/>
+<text x="66" y="191" fill="#17344a" font-size="22" font-weight="700" text-anchor="start">Один жгут на каждый модуль</text>
+<text x="66" y="224" fill="#40627b" font-size="16" font-weight="600" text-anchor="start">Плата · XHP-7, 2,50 мм</text>
+<text x="684" y="224" fill="#40627b" font-size="16" font-weight="600" text-anchor="end">Модуль · гнездо 1×7, 2,54 мм</text>
+<text x="66" y="267" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">3V3</text>
+<text x="684" y="267" fill="#17344a" font-size="19" font-weight="600" text-anchor="end">VCC</text>
+<rect x="189" y="259" width="372" height="4" rx="0" fill="#c43438"/>
+<rect x="174" y="246" width="30" height="30" rx="6" fill="#c43438"/>
+<text x="189" y="267" fill="white" font-size="18" font-weight="700" text-anchor="middle">1</text>
+<rect x="546" y="246" width="30" height="30" rx="6" fill="#c43438"/>
+<text x="561" y="267" fill="white" font-size="18" font-weight="700" text-anchor="middle">1</text>
+<text x="66" y="312" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">DGND</text>
+<text x="684" y="312" fill="#17344a" font-size="19" font-weight="600" text-anchor="end">GND</text>
+<rect x="189" y="304" width="372" height="4" rx="0" fill="#24374b"/>
+<rect x="174" y="291" width="30" height="30" rx="6" fill="#24374b"/>
+<text x="189" y="312" fill="white" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<rect x="546" y="291" width="30" height="30" rx="6" fill="#24374b"/>
+<text x="561" y="312" fill="white" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="66" y="357" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">MOSI</text>
+<text x="684" y="357" fill="#17344a" font-size="19" font-weight="600" text-anchor="end">DIN</text>
+<rect x="189" y="349" width="372" height="4" rx="0" fill="#1369ac"/>
+<rect x="174" y="336" width="30" height="30" rx="6" fill="#1369ac"/>
+<text x="189" y="357" fill="white" font-size="18" font-weight="700" text-anchor="middle">3</text>
+<rect x="546" y="336" width="30" height="30" rx="6" fill="#1369ac"/>
+<text x="561" y="357" fill="white" font-size="18" font-weight="700" text-anchor="middle">3</text>
+<text x="66" y="402" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">SCK</text>
+<text x="684" y="402" fill="#17344a" font-size="19" font-weight="600" text-anchor="end">CLK</text>
+<rect x="189" y="394" width="372" height="4" rx="0" fill="#c2760e"/>
+<rect x="174" y="381" width="30" height="30" rx="6" fill="#c2760e"/>
+<text x="189" y="402" fill="white" font-size="18" font-weight="700" text-anchor="middle">4</text>
+<rect x="546" y="381" width="30" height="30" rx="6" fill="#c2760e"/>
+<text x="561" y="402" fill="white" font-size="18" font-weight="700" text-anchor="middle">4</text>
+<text x="66" y="447" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">CS</text>
+<text x="684" y="447" fill="#17344a" font-size="19" font-weight="600" text-anchor="end">CS</text>
+<rect x="189" y="439" width="372" height="4" rx="0" fill="#6939a1"/>
+<rect x="174" y="426" width="30" height="30" rx="6" fill="#6939a1"/>
+<text x="189" y="447" fill="white" font-size="18" font-weight="700" text-anchor="middle">5</text>
+<rect x="546" y="426" width="30" height="30" rx="6" fill="#6939a1"/>
+<text x="561" y="447" fill="white" font-size="18" font-weight="700" text-anchor="middle">5</text>
+<text x="66" y="492" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">DC</text>
+<text x="684" y="492" fill="#17344a" font-size="19" font-weight="600" text-anchor="end">DC</text>
+<rect x="189" y="484" width="372" height="4" rx="0" fill="#087f79"/>
+<rect x="174" y="471" width="30" height="30" rx="6" fill="#087f79"/>
+<text x="189" y="492" fill="white" font-size="18" font-weight="700" text-anchor="middle">6</text>
+<rect x="546" y="471" width="30" height="30" rx="6" fill="#087f79"/>
+<text x="561" y="492" fill="white" font-size="18" font-weight="700" text-anchor="middle">6</text>
+<text x="66" y="537" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">RST</text>
+<text x="684" y="537" fill="#17344a" font-size="19" font-weight="600" text-anchor="end">RES</text>
+<rect x="189" y="529" width="372" height="4" rx="0" fill="#624233"/>
+<rect x="174" y="516" width="30" height="30" rx="6" fill="#624233"/>
+<text x="189" y="537" fill="white" font-size="18" font-weight="700" text-anchor="middle">7</text>
+<rect x="546" y="516" width="30" height="30" rx="6" fill="#624233"/>
+<text x="561" y="537" fill="white" font-size="18" font-weight="700" text-anchor="middle">7</text>
+<text x="66" y="571" fill="#17344a" font-size="16" font-weight="400" text-anchor="start">Цвета условные. Контакт 5 каждого жгута имеет свою линию CS.</text>
+<rect x="727" y="153" width="411" height="442" rx="6" fill="white"/>
+<text x="749" y="191" fill="#17344a" font-size="22" font-weight="700" text-anchor="start">Вид со стороны экрана</text>
+<text x="749" y="224" fill="#17344a" font-size="17" font-weight="400" text-anchor="start">Waveshare 0,96″ D   /   SSD1315</text>
+<rect x="756" y="254" width="354" height="224" rx="12" fill="#133b53"/>
+<text x="1080" y="281" fill="white" font-size="15" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="1067" y="292" width="26" height="26" rx="4" fill="#c43438"/>
+<text x="1080" y="311" fill="white" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<text x="1031" y="281" fill="white" font-size="15" font-weight="600" text-anchor="middle">GND</text>
+<rect x="1018" y="292" width="26" height="26" rx="4" fill="#24374b"/>
+<text x="1031" y="311" fill="white" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<text x="982" y="281" fill="white" font-size="15" font-weight="600" text-anchor="middle">DIN</text>
+<rect x="969" y="292" width="26" height="26" rx="4" fill="#1369ac"/>
+<text x="982" y="311" fill="white" font-size="17" font-weight="700" text-anchor="middle">3</text>
+<text x="933" y="281" fill="white" font-size="15" font-weight="600" text-anchor="middle">CLK</text>
+<rect x="920" y="292" width="26" height="26" rx="4" fill="#c2760e"/>
+<text x="933" y="311" fill="white" font-size="17" font-weight="700" text-anchor="middle">4</text>
+<text x="884" y="281" fill="white" font-size="15" font-weight="600" text-anchor="middle">CS</text>
+<rect x="871" y="292" width="26" height="26" rx="4" fill="#6939a1"/>
+<text x="884" y="311" fill="white" font-size="17" font-weight="700" text-anchor="middle">5</text>
+<text x="835" y="281" fill="white" font-size="15" font-weight="600" text-anchor="middle">DC</text>
+<rect x="822" y="292" width="26" height="26" rx="4" fill="#087f79"/>
+<text x="835" y="311" fill="white" font-size="17" font-weight="700" text-anchor="middle">6</text>
+<text x="786" y="281" fill="white" font-size="15" font-weight="600" text-anchor="middle">RES</text>
+<rect x="773" y="292" width="26" height="26" rx="4" fill="#624233"/>
+<text x="786" y="311" fill="white" font-size="17" font-weight="700" text-anchor="middle">7</text>
+<rect x="789" y="336" width="287" height="125" rx="4" fill="#071e31"/>
+<text x="932" y="410" fill="#99f5ea" font-size="26" font-weight="600" text-anchor="middle">128 × 64</text>
+<text x="749" y="518" fill="#aa3538" font-size="19" font-weight="700" text-anchor="start">VCC справа у края модуля.</text>
+<text x="749" y="550" fill="#17344a" font-size="16" font-weight="400" text-anchor="start">С тыльной стороны порядок обратный.</text>
+<text x="749" y="573" fill="#17344a" font-size="16" font-weight="400" text-anchor="start">Сверить надписи на конкретном OLED.</text>
+<text x="42" y="643" fill="#17344a" font-size="19" font-weight="600" text-anchor="start">При отключённом питании прозвонить каждую жилу по номерам. Питание OLED от платы — 3,3 В.</text>
+</g></svg>

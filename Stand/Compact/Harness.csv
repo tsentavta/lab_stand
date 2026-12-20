@@ -1,0 +1,99 @@
+﻿Контакт на плате;Цепь;Внешний контакт;Назначение;Разъём
+J101.1;/Power/VIN;J10.1;5V_IN;Phoenix Contact MSTBVA 2,5/2-G-5,08
+J101.2;/Power/P0;J10.2;DGND;Phoenix Contact MSTBVA 2,5/2-G-5,08
+J105.1;E1_N;RV102.1;E1_N, начало;JST B3B-XH-A
+J105.2;Net-(J105-W);RV102.2;Движок;JST B3B-XH-A
+J105.3;/Power/REF1;RV102.3;REF1, конец;JST B3B-XH-A
+J106.1;/Power/REG1;SW101.1;REG1, работа;JST B3P-VH
+J106.2;E1_P;SW101.2;E1_P, общий;JST B3P-VH
+J106.3;Net-(J106-OFF);SW101.3;Разряд через R112;JST B3P-VH
+J107.1;E2_N;RV202.1;E2_N, начало;JST B3B-XH-A
+J107.2;Net-(J107-W);RV202.2;Движок;JST B3B-XH-A
+J107.3;/Power/REF2;RV202.3;REF2, конец;JST B3B-XH-A
+J108.1;/Power/REG2;SW201.1;REG2, работа;JST B3P-VH
+J108.2;E2_P;SW201.2;E2_P, общий;JST B3P-VH
+J108.3;Net-(J108-OFF);SW201.3;Разряд через R212;JST B3P-VH
+J301.1;/Meters/5V_IN;J10.1;5V_IN;Phoenix Contact MSTBVA 2,5/2-G-5,08
+J301.2;DGND;J10.2;DGND;Phoenix Contact MSTBVA 2,5/2-G-5,08
+J501.1;E1_P;S1[2];S1, знак / Полярность E1;XHP-6
+J501.2;E1_P;S1[5];S1, знак / Полярность E1;XHP-6
+J501.3;E1_N;S1[1];S1, знак / Полярность E1;XHP-6
+J501.4;E1_N;S1[6];S1, знак / Полярность E1;XHP-6
+J501.5;/Switching/G_SEL;S1[C1];S1, знак / Полярность E1;XHP-6
+J501.6;/Switching/S_SEL;S1[C2];S1, знак / Полярность E1;XHP-6
+J502.1;/Switching/G_SEL;S4[2];S4, галета C / Затвор и исток;XHP-6
+J502.2;/Switching/S_SEL;S4[6];S4, галета C / Затвор и исток;XHP-6
+J502.3;/Switching/GATE;S4[C1];S4, галета C / Затвор и исток;XHP-6
+J502.4;/Switching/G_OFF;S4[1];S4, галета C / Затвор и исток;XHP-6
+J502.5;/Switching/G_OFF;S4[3];S4, галета C / Затвор и исток;XHP-6
+J502.6;/Switching/SOURCE;S4[C2];S4, галета C / Затвор и исток;XHP-6
+J503.1;DGND;S1[C3];S1, знак / Знак для STM32;XHP-2
+J503.2;NEG;S1[9];S1, знак / Знак для STM32;XHP-2
+J504.1;DGND;S4[C3];S4, галета C / Код работы;XHP-3
+J504.2;FET;S4[10];S4, галета C / Код работы;XHP-3
+J504.3;LAB5;S4[11];S4, галета C / Код работы;XHP-3
+J505.1;/Switching/SOURCE;S2[6];S2, галета A / Подача E2;XHP-8
+J505.2;F_P;S2[2];S2, галета A / Подача E2;XHP-8
+J505.3;/Switching/D_P;S2[1];S2, галета A / Подача E2;XHP-8
+J505.4;/Switching/D_P;S2[3];S2, галета A / Подача E2;XHP-8
+J505.5;E2_P;S2[C1];S2, галета A / Подача E2;XHP-8
+J505.6;E2_N;S2[C2];S2, галета A / Подача E2;XHP-8
+J505.7;/Switching/D_N;S2[5];S2, галета A / Подача E2;XHP-8
+J505.8;/Switching/D_N;S2[7];S2, галета A / Подача E2;XHP-8
+J506.1;RANGE;S2[C3];S2, галета A / Диапазон E2;XHP-3
+J506.2;E2_N;S2[9];S2, галета A / Диапазон E2;XHP-3
+J506.3;E2_N;S2[11];S2, галета A / Диапазон E2;XHP-3
+J507.1;/Switching/SOURCE;S3[6];S3, галета B / Измерение V2;XHP-8
+J507.2;F_P;S3[2];S3, галета B / Измерение V2;XHP-8
+J507.3;/Switching/D_P;S3[1];S3, галета B / Измерение V2;XHP-8
+J507.4;/Switching/D_P;S3[3];S3, галета B / Измерение V2;XHP-8
+J507.5;SENSE;S3[5];S3, галета B / Измерение V2;XHP-8
+J507.6;SENSE;S3[7];S3, галета B / Измерение V2;XHP-8
+J507.7;V2_P;S3[C1];S3, галета B / Измерение V2;XHP-8
+J507.8;V2_N;S3[C2];S3, галета B / Измерение V2;XHP-8
+J508.1;F_P;S3[9];S3, галета B / Свободный шунт;XHP-4
+J508.2;F_P;S3[11];S3, галета B / Свободный шунт;XHP-4
+J508.3;SENSE;S3[10];S3, галета B / Свободный шунт;XHP-4
+J508.4;/Switching/PARK;S3[C3];S3, галета B / Свободный шунт;XHP-4
+J510.1;/Switching/GATE;X1;Гнездо 4 мм / Вставка A4;XHP-3
+J510.2;DRAIN;X2;Гнездо 4 мм / Вставка A4;XHP-3
+J510.3;/Switching/SOURCE;X3;Гнездо 4 мм / Вставка A4;XHP-3
+J511.1;KAT;X10;Гнездо 4 мм / Вставки A3, A5 и JP1;XHP-5
+J511.2;/Switching/ANOD;X11;Гнездо 4 мм / Вставки A3, A5 и JP1;XHP-5
+J511.3;/Switching/ANOD;X12;Гнездо 4 мм / Вставки A3, A5 и JP1;XHP-5
+J511.4;/Switching/ANOD;X13;Гнездо 4 мм / Вставки A3, A5 и JP1;XHP-5
+J511.5;/Switching/D_P;X14;Гнездо 4 мм / Вставки A3, A5 и JP1;XHP-5
+J512.1;SENSE;X15;Гнездо 4 мм / R1 и JP2;XHP-6
+J512.2;SENSE;X16;Гнездо 4 мм / R1 и JP2;XHP-6
+J512.3;/Switching/R_RET;X17;Гнездо 4 мм / R1 и JP2;XHP-6
+J512.4;/Switching/R_RET;X18;Гнездо 4 мм / R1 и JP2;XHP-6
+J512.5;/Switching/R_RET;X19;Гнездо 4 мм / R1 и JP2;XHP-6
+J512.6;/Switching/D_N;X20;Гнездо 4 мм / R1 и JP2;XHP-6
+J402.1;3V3;DS1.1;V1 / VCC;XHP-7 → 1×7, шаг 2,54 мм
+J402.2;DGND;DS1.2;V1 / GND;XHP-7 → 1×7, шаг 2,54 мм
+J402.3;/Display/V1_DIN;DS1.3;V1 / DIN;XHP-7 → 1×7, шаг 2,54 мм
+J402.4;/Display/V1_CLK;DS1.4;V1 / CLK;XHP-7 → 1×7, шаг 2,54 мм
+J402.5;/Display/V1_CS;DS1.5;V1 / CS;XHP-7 → 1×7, шаг 2,54 мм
+J402.6;/Display/V1_DC;DS1.6;V1 / DC;XHP-7 → 1×7, шаг 2,54 мм
+J402.7;/Display/V1_RES;DS1.7;V1 / RES;XHP-7 → 1×7, шаг 2,54 мм
+J403.1;3V3;DS2.1;V2 / VCC;XHP-7 → 1×7, шаг 2,54 мм
+J403.2;DGND;DS2.2;V2 / GND;XHP-7 → 1×7, шаг 2,54 мм
+J403.3;/Display/V2_DIN;DS2.3;V2 / DIN;XHP-7 → 1×7, шаг 2,54 мм
+J403.4;/Display/V2_CLK;DS2.4;V2 / CLK;XHP-7 → 1×7, шаг 2,54 мм
+J403.5;/Display/V2_CS;DS2.5;V2 / CS;XHP-7 → 1×7, шаг 2,54 мм
+J403.6;/Display/V2_DC;DS2.6;V2 / DC;XHP-7 → 1×7, шаг 2,54 мм
+J403.7;/Display/V2_RES;DS2.7;V2 / RES;XHP-7 → 1×7, шаг 2,54 мм
+J404.1;3V3;DS3.1;A1 / VCC;XHP-7 → 1×7, шаг 2,54 мм
+J404.2;DGND;DS3.2;A1 / GND;XHP-7 → 1×7, шаг 2,54 мм
+J404.3;/Display/A1_DIN;DS3.3;A1 / DIN;XHP-7 → 1×7, шаг 2,54 мм
+J404.4;/Display/A1_CLK;DS3.4;A1 / CLK;XHP-7 → 1×7, шаг 2,54 мм
+J404.5;/Display/A1_CS;DS3.5;A1 / CS;XHP-7 → 1×7, шаг 2,54 мм
+J404.6;/Display/A1_DC;DS3.6;A1 / DC;XHP-7 → 1×7, шаг 2,54 мм
+J404.7;/Display/A1_RES;DS3.7;A1 / RES;XHP-7 → 1×7, шаг 2,54 мм
+J405.1;3V3;DS4.1;A2 / VCC;XHP-7 → 1×7, шаг 2,54 мм
+J405.2;DGND;DS4.2;A2 / GND;XHP-7 → 1×7, шаг 2,54 мм
+J405.3;/Display/A2_DIN;DS4.3;A2 / DIN;XHP-7 → 1×7, шаг 2,54 мм
+J405.4;/Display/A2_CLK;DS4.4;A2 / CLK;XHP-7 → 1×7, шаг 2,54 мм
+J405.5;/Display/A2_CS;DS4.5;A2 / CS;XHP-7 → 1×7, шаг 2,54 мм
+J405.6;/Display/A2_DC;DS4.6;A2 / DC;XHP-7 → 1×7, шаг 2,54 мм
+J405.7;/Display/A2_RES;DS4.7;A2 / RES;XHP-7 → 1×7, шаг 2,54 мм
